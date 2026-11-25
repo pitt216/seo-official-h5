@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="180.973" height="37.0062" viewBox="0 0 180.973 37.0062" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="&#231;&#159;&#169;&#229;&#189;&#162; 3061 &#230;&#139;&#183;&#232;&#180;&#157; 6">
+<use xlink:href="#stroke0_0_6" fill="#F8F5FA"/>
+<use xlink:href="#stroke0_0_6" fill="url(#paint0_linear_0_6)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_6" x1="90.4864" y1="-0.740125" x2="90.4864" y2="37.7464" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.001221" stop-color="white"/>
+<stop offset="1" stop-color="#CCD4F8"/>
+</linearGradient>
+<path id="stroke0_0_6" d="M18.5029 0H162.47C172.689 0 180.973 8.2845 180.973 18.5031C180.973 28.7217 172.689 37.0062 162.47 37.0062H18.5029C8.28403 37.0062 0 28.7217 0 18.5031C0 8.2845 8.28403 0 18.5029 0Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</defs>
+</svg>

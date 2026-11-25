@@ -1,0 +1,1842 @@
+{
+  "zh-CN": {
+    "privacy": {
+      "title": "隐私政策",
+      "intro": "本页面说明 Bridyra 隐私政策。",
+      "sections": [
+        {
+          "title": "适用范围与接受",
+          "body": "本政策说明 Bridyra 如何在您使用网站、应用、H5 页面、账户系统、机构接口和数字结算服务时收集、使用、保存、共享、跨境传输和保护个人信息。"
+        },
+        {
+          "title": "公司与数据处理角色",
+          "body": "根据具体业务关系，Bridyra 可能作为独立的数据控制者，或根据合作机构指示作为数据处理服务提供方。"
+        },
+        {
+          "title": "业务边界与信息来源",
+          "body": "信息可能来自您、合作机构、KYC/KYB 与 AML 服务商、公开来源和区块链账本，以及系统自动生成的日志、设备和交易信息。"
+        },
+        {
+          "title": "我们收集的信息",
+          "body": "包括身份与账户、KYC/KYB、AML 与风险、债务订单与信用、资金与结算、设备网络、Cookie、客户服务和通信信息。"
+        },
+        {
+          "title": "我们如何使用信息",
+          "body": "用于账户验证、合规审查、订单管理、信用与风险评估、资金匹配、数字结算、客户支持、安全防护、产品改进、审计和履行法律义务。"
+        },
+        {
+          "title": "KYC/KYB、反洗钱与合规筛查",
+          "body": "我们可能要求身份或企业验证、资金来源审查、制裁和 PEP 筛查、钱包风险筛查及交易监控。"
+        },
+        {
+          "title": "自动化分析与风险评估",
+          "body": "规则、算法、统计模型或人工智能可能用于真实性检查、风险分层、资金匹配、反欺诈和异常活动识别。"
+        },
+        {
+          "title": "信息共享与披露",
+          "body": "我们不会出售个人信息，必要时可向合作机构、服务商、资本与债权参与方、专业顾问或交易方披露必要信息。"
+        },
+        {
+          "title": "跨境数据传输",
+          "body": "个人信息可能在澳大利亚及其他提供技术、合规、支付、云服务或机构合作的国家和地区处理或存储。"
+        },
+        {
+          "title": "区块链与公开链数据",
+          "body": "钱包地址、交易哈希、金额、网络、区块高度和时间可能记录在公开或半公开账本中，确认后的记录可能长期公开且无法删除。"
+        },
+        {
+          "title": "数据保存",
+          "body": "我们仅在实现收集目的、履行合同、满足法律监管义务、风险管理、审计和争议解决所必要的期限内保存信息。"
+        },
+        {
+          "title": "信息安全",
+          "body": "我们采用加密、身份验证、2FA、权限管理、审计日志、监控、备份、恢复、漏洞管理和供应商审查等合理措施。"
+        },
+        {
+          "title": "Cookie 与类似技术",
+          "body": "网站、App 或 H5 页面可能使用 Cookie、SDK、本地存储或类似技术，用于登录、安全、偏好、分析、排障、反欺诈和服务改进。"
+        },
+        {
+          "title": "营销与通知",
+          "body": "服务、交易、安全、合规和条款更新通知属于必要通信；非必要营销信息将依法提供退订或偏好管理方式。"
+        },
+        {
+          "title": "您的数据权利",
+          "body": "根据适用法律，您可能享有访问、更正、删除、限制、反对、携带、撤回同意、人工复核和投诉等权利。"
+        },
+        {
+          "title": "未成年人",
+          "body": "相关金融和数字资产服务不面向未达到法定年龄或不具备独立订约能力的人员，一般情况下用户应年满 18 周岁。"
+        },
+        {
+          "title": "第三方网站、钱包与服务",
+          "body": "第三方独立决定数据处理方式时，应适用其自身的隐私政策和服务条款。"
+        },
+        {
+          "title": "投诉与监管机关",
+          "body": "如有隐私问题，请先通过 business@bridyra.com 联系我们；在适用法律允许时，也可向有管辖权的监管机构投诉。"
+        },
+        {
+          "title": "本政策的更新",
+          "body": "我们可能因法律、监管、产品、技术、安全、业务或合作安排变化更新本政策，并通过合理方式通知重大变化。"
+        },
+        {
+          "title": "联系我们",
+          "body": "隐私问题或数据权利请求请发送至 business@bridyra.com。"
+        }
+      ]
+    },
+    "terms": {
+      "title": "服务条款",
+      "intro": "本页面说明 Bridyra 服务条款。",
+      "sections": [
+        {
+          "title": "条款接受",
+          "body": "创建账户、点击接受、签署文件、访问或使用服务，即表示您已阅读、理解并同意本条款及通过引用纳入的政策。"
+        },
+        {
+          "title": "公司主体",
+          "body": "服务由 BRIDYRA PTY LTD 运营。"
+        },
+        {
+          "title": "定义",
+          "body": "Bridyra、合作机构、债务订单、资金提供方、长期资本、长期债权和数字结算等术语按本条款所述含义解释。"
+        },
+        {
+          "title": "服务定位与业务边界",
+          "body": "Bridyra 是围绕机构债务订单、订单复核、风险分层、标准化、流动性匹配、数字结算和长期债权管理构建的金融科技平台。"
+        },
+        {
+          "title": "服务可用性与地区限制",
+          "body": "产品、订单、资金服务、债权管理及数字结算不保证在所有国家或地区可用，平台可依法限制、暂停或停止服务。"
+        },
+        {
+          "title": "用户资格",
+          "body": "用户须达到法定年龄并具备订约能力，提供真实资料，完成 KYC/KYB、AML 和风险审核，并仅为合法目的使用服务。"
+        },
+        {
+          "title": "账户、身份验证与安全",
+          "body": "您应妥善保管密码、验证码、2FA、API 凭证、钱包及其他安全凭证，不得出售、出租、出借或转让账户。"
+        },
+        {
+          "title": "机构合作与债务订单",
+          "body": "合作机构负责客户获取、必要授权、资料收集和约定的服务，并应保证其提交订单具有合法权利和授权。"
+        },
+        {
+          "title": "订单复核、标准化与风险分层",
+          "body": "平台可复核真实性、身份、还款能力、风险和完整性，并拒绝、暂停或要求补充不符合标准的订单。"
+        },
+        {
+          "title": "智能匹配与多层资本",
+          "body": "合格订单可能根据金额、风险、期限、成本、额度、资产质量和流动性与合规资金来源匹配，但不保证一定获得资金。"
+        },
+        {
+          "title": "短期流动性与长期债权",
+          "body": "短期资金可支持约定条件下的债务处理，完成后结算；正式协议可能形成新的长期债权。"
+        },
+        {
+          "title": "债务处理与长期债权管理",
+          "body": "订单满足前置条件后，资金可用于原债务处理或其他约定安排，并建立包含本金、期限、费用和还款义务的结构。"
+        },
+        {
+          "title": "USDT/USDC 数字结算",
+          "body": "USDT、USDC 或其他支持的合规数字工具可用于跨区域、全天候和可追踪的资金结算。"
+        },
+        {
+          "title": "区块链交易与钱包地址",
+          "body": "充值、提现或转账前必须核对资产、网络、钱包地址、Memo/Tag 和金额；错误信息造成的损失可能无法恢复。"
+        },
+        {
+          "title": "费用与成本",
+          "body": "订单、平台、结算、网络、提现、资产管理或机构合作等费用以服务页面、订单确认、专项协议或当期规则为准。"
+        },
+        {
+          "title": "收益、报酬及示例数据",
+          "body": "白皮书、网站和产品页面中的模型、比例、收益区间、历史表现或示例不构成固定收益、保证收益或未来表现保证。"
+        },
+        {
+          "title": "用户陈述与义务",
+          "body": "您声明资料和资金来源真实合法，会配合 KYC/KYB、AML、安全审核并自行评估债务、信贷、流动性和数字资产风险。"
+        },
+        {
+          "title": "禁止行为",
+          "body": "不得使用虚假或未经授权的身份和资金，不得操纵订单、绕过风控、攻击或抓取系统、利用漏洞或侵犯他人权利。"
+        },
+        {
+          "title": "风险披露",
+          "body": "相关业务涉及信用、流动性与期限、数字资产与稳定币、监管、操作、技术、第三方、市场和经济风险。"
+        },
+        {
+          "title": "账户限制、暂停与调查",
+          "body": "出于安全、欺诈、AML、制裁、资金来源、法律或其他重大风险，平台可要求资料、延迟交易、限制功能或暂停账户。"
+        },
+        {
+          "title": "第三方服务",
+          "body": "金融机构、银行、稳定币发行方、区块链网络、钱包、云服务、支付和安全服务商可能影响平台可用性，其自身条款也可能适用。"
+        },
+        {
+          "title": "知识产权",
+          "body": "Bridyra 的名称、商标、Logo、网站、应用、界面、软件、代码、算法、数据库和内容归 Bridyra 或相关权利人所有。"
+        },
+        {
+          "title": "服务变更、维护与中断",
+          "body": "平台可因安全、技术、法律、监管、风险、市场或商业原因修改、限制、暂停或停止部分服务。"
+        },
+        {
+          "title": "不构成金融、投资、税务或法律建议",
+          "body": "网站、白皮书、研究、数据、图表、产品说明和风险信息仅供参考，不构成专业建议、贷款承诺、债权购买承诺或收益保证。"
+        },
+        {
+          "title": "陈述与保证限制",
+          "body": "在法律允许的最大范围内，服务按可用状态提供，平台不保证无错误、不中断、绝对安全或任何订单、债务、债权和网络结果。"
+        },
+        {
+          "title": "责任限制",
+          "body": "在法律允许的最大范围内，平台不对市场、信用、第三方、区块链、稳定币、用户操作、不可抗力或监管变化造成的间接或后果性损失负责。"
+        },
+        {
+          "title": "赔偿",
+          "body": "在适用法律允许范围内，因您违反条款、违法、欺诈、滥用平台或侵犯第三方权利造成的合理损失由您承担。"
+        },
+        {
+          "title": "不可抗力",
+          "body": "超出合理控制范围的灾害、战争、政府行动、网络攻击、基础设施或区块链故障等导致的延迟或不能履行，依法适用不可抗力规则。"
+        },
+        {
+          "title": "终止与账户关闭",
+          "body": "您可按流程申请关闭账户；平台也可因条款违反、风险、法律、欺诈、制裁、不活跃或业务停止限制、暂停或终止服务。"
+        },
+        {
+          "title": "通知与电子通信",
+          "body": "平台可通过账户通知、网站/App/H5 公告、电子邮件、短信或其他联系方式发送服务、交易、安全、合规和法律通知。"
+        },
+        {
+          "title": "隐私",
+          "body": "个人信息处理受 Bridyra 隐私政策约束，隐私政策与本条款共同构成平台使用规则。"
+        },
+        {
+          "title": "适用法律与争议解决",
+          "body": "除强制性法律另有规定外，本条款原则上适用澳大利亚维多利亚州及澳大利亚联邦法律，争议应先通过客户支持善意协商。"
+        },
+        {
+          "title": "一般条款",
+          "body": "本条款、隐私政策、订单条款、风险披露和专项协议共同构成相关协议；专项协议通常优先，条款可分割且更新将依法通知。"
+        },
+        {
+          "title": "联系我们",
+          "body": "服务条款问题请发送至 business@bridyra.com。"
+        }
+      ]
+    }
+  },
+  "en-US": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This page sets out Bridyra's Privacy Policy.",
+      "sections": [
+        {
+          "title": "Scope and acceptance",
+          "body": "This Privacy Policy explains how BRIDYRA PTY LTD (Bridyra, we, us or the Platform) collects, uses, stores, shares, transfers and protects personal information when you access or use our website, applications, H5 pages, account systems, institutional interfaces, digital settlement features and related services. It applies to users, capital providers, institutional contacts, directors, beneficial owners and authorised representatives. By using the Services, you confirm that you have read and understood this Policy. Where separate consent is required, we will obtain it."
+        },
+        {
+          "title": "Our role as data processor",
+          "body": "Depending on the relationship, Bridyra may act as an independent controller or as a service provider processing information on an institution’s instructions. For institutional debt-order data, responsibilities, lawful bases, authorisation chains and security duties are governed by applicable law and the relevant agreement."
+        },
+        {
+          "title": "Business boundaries and information sources",
+          "body": "Bridyra receives genuine debt orders through partner institutions. Partners generally handle customer contact, document collection, preliminary review, authorisation and parts of ongoing service; Bridyra performs order review, standardisation, risk tiering, capital matching, digital settlement and long-term receivables management. Information may come from you, partners, KYC/KYB and AML providers, public sources and ledgers, regulators, sanctions lists, and systems that generate device, transaction and usage logs."
+        },
+        {
+          "title": "Information we collect",
+          "body": "We may collect identity and account details; identity documents and verification or liveness data where lawful; tax residence and occupation; proof of address, source of funds and wealth; company, director, shareholder, beneficial-owner and authorisation data; sanctions, PEP, fraud and risk results; debt-order, credit, repayment and servicing information; balances, deposits, withdrawals, settlement, wallet, network, transaction-hash and confirmation data; IP, device, browser, language, timezone, cookie, SDK, access and error logs; and support tickets, emails, chats, calls and submitted files where lawful."
+        },
+        {
+          "title": "How we use information",
+          "body": "With an appropriate legal, contractual or legitimate basis, or consent where required, we use information to create and verify accounts; perform KYC, KYB, AML, sanctions and fraud checks; receive and manage institutional debt orders; assess credit, risk and order integrity; match capital and orders; provide settlement and receivables management; process transactions and fees; provide support and notices; protect users and the Platform; improve products and models; conduct audit, tax, regulatory and dispute work; comply with lawful requests; and send product or brand information where permitted."
+        },
+        {
+          "title": "KYC, AML and screening",
+          "body": "We may require identity or business verification, source-of-funds checks, sanctions and PEP screening, wallet-risk screening and transaction monitoring. We may use specialist providers. Refusing information required by law or our risk policy may prevent or suspend some Services."
+        },
+        {
+          "title": "Automated analysis and risk assessment",
+          "body": "Rules, algorithms, statistical models, artificial intelligence and other automated tools may analyse identity, account activity, debt orders, credit attributes, funds and transactions for authenticity checks, risk tiering, matching, fraud and AML detection, or decisions requiring human review. Where law provides a right to challenge a significant solely automated decision, you may request human review through the contact details below."
+        },
+        {
+          "title": "Sharing and disclosure",
+          "body": "We do not sell personal information as a business model. Subject to lawful purpose and data minimisation, we may share necessary information with partner institutions; KYC, AML, blockchain, cloud, payment, wallet, security, audit, legal and support providers; capital and receivables participants; and professional advisers or transaction parties in a financing, restructuring, merger, acquisition or asset sale. Identity data will be limited, de-identified or disclosed only as necessary where feasible."
+        },
+        {
+          "title": "International transfers",
+          "body": "Information may be processed or stored in Australia and other countries supporting technology, compliance, payments, cloud services or institutional partnerships. Where required, we use contractual safeguards, access controls, encryption, minimisation and supplier review. Specific arrangements may be refined as systems and suppliers are finalised."
+        },
+        {
+          "title": "Blockchain and public-ledger data",
+          "body": "USDT, USDC and related networks may record wallet addresses, transaction hashes, amounts, networks, block heights and times on public or semi-public ledgers. Confirmed records may be permanent, public and immutable; Bridyra cannot delete data written to third-party networks. Do not place unnecessary sensitive information in a memo or public field."
+        },
+        {
+          "title": "Data retention",
+          "body": "We retain information only as long as needed for the collection purpose, contracts, legal and regulatory duties, risk management, audit, disputes and legitimate interests. Closing an account does not immediately delete KYC, AML, transaction, debt-order, contract or regulatory records, and public-ledger data is outside our control."
+        },
+        {
+          "title": "Information security",
+          "body": "We use reasonable technical and organisational safeguards appropriate to our scale and risks, including encryption, secure storage, authentication, 2FA, transaction verification, least-privilege access, audit logs, monitoring, backups, recovery, vulnerability management and supplier assessments. No internet, financial or blockchain system is absolutely secure."
+        },
+        {
+          "title": "Cookies and similar technologies",
+          "body": "Websites, Apps and H5 pages may use cookies, SDKs, local storage and similar technologies for login, security, preferences, performance, troubleshooting, fraud prevention and service improvement. Where required, choices are provided before non-essential analytics or advertising technologies are used."
+        },
+        {
+          "title": "Marketing and notices",
+          "body": "Service, transaction, security, compliance and terms-update notices are necessary communications and may not be fully disabled. For non-essential marketing, we provide unsubscribe or preference controls where required."
+        },
+        {
+          "title": "Your data rights",
+          "body": "Depending on local law, you may request access, a copy, correction, deletion, restriction, objection, portability, withdrawal of consent, human review of an automated decision, or make a complaint to a competent regulator. Rights are not absolute and may be limited by AML, regulatory, retention, contract, dispute, fraud-prevention or security duties. We may verify your identity before responding."
+        },
+        {
+          "title": "Children",
+          "body": "Our financial and digital-asset Services are not intended for people below the applicable legal age or unable to enter a contract. Unless law or a specific product provides otherwise, users should be at least 18. We may restrict or close access where age requirements are not met."
+        },
+        {
+          "title": "Third-party services",
+          "body": "Links or connections to identity, wallet, blockchain, payment, financial, cloud and other third-party services are governed by those providers’ own privacy policies and terms when they independently determine processing."
+        },
+        {
+          "title": "Complaints and regulators",
+          "body": "Contact business@bridyra.com first with enough information to identify the account and issue. We will investigate and respond within a reasonable period. You may also complain to an appropriate data-protection or regulatory authority where law permits."
+        },
+        {
+          "title": "Policy updates",
+          "body": "We may update this Policy for legal, regulatory, product, technology, security, business or partnership changes. Material changes may be notified through the website, App, H5, account notices or email. The latest version will show its effective date."
+        },
+        {
+          "title": "Contact us",
+          "body": "For privacy questions or rights requests, contact Bridyra at business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "intro": "This page sets out Bridyra's Terms of Service.",
+      "sections": [
+        {
+          "title": "Acceptance",
+          "body": "These Terms govern your access to and use of Bridyra websites, applications, H5 pages, accounts, institutional interfaces, order systems, digital settlement and related Services. Creating an account, accepting, signing documents, accessing or using Services means you agree. Specific agreements prevail over these Terms for the same subject."
+        },
+        {
+          "title": "Company",
+          "body": "The Services are operated by BRIDYRA PTY LTD."
+        },
+        {
+          "title": "Definitions",
+          "body": "Bridyra means the Platform and available technology; Partner Institution means an institution supplying orders or related services; Debt Order means a genuine credit-card debt or related credit-asset order submitted under Platform standards; Capital Provider means an eligible source of short-term or other funding; Long-Term Capital means capital matched to long-term receivables; Digital Settlement means transfer, settlement or recording using USDT, USDC or another supported compliant tool."
+        },
+        {
+          "title": "Service positioning and boundaries",
+          "body": "Bridyra is a financial-technology platform for institutional order intake, review, standardisation, risk tiering, liquidity matching, digital settlement and long-term receivables management. It is not principally a direct customer-acquisition service for individual debt users and is not defined as a single peer-to-peer model. Legal roles and features vary by jurisdiction, licence, structure and contract."
+        },
+        {
+          "title": "Availability and regional limits",
+          "body": "Products, orders, funding, receivables management and USDT/USDC settlement are not guaranteed in every country. We may restrict, suspend or stop Services based on location, law, licences, risk policy, technology or commercial arrangements. You must ensure your use is lawful."
+        },
+        {
+          "title": "Eligibility",
+          "body": "You must meet the legal age and capacity requirements, not be prohibited by law or sanctions, provide accurate current information, complete required KYC/KYB, AML, sanctions, source-of-funds and risk reviews, and use Services only lawfully. Additional conditions may apply."
+        },
+        {
+          "title": "Accounts and security",
+          "body": "Keep credentials, 2FA, API keys, wallets and other security factors safe. Do not sell, rent, lend, transfer or misuse an account. Notify Bridyra immediately of suspected compromise. We may require additional verification, confirmations, waiting periods or human review."
+        },
+        {
+          "title": "Institutional partnerships and debt orders",
+          "body": "Partner Institutions are responsible for customer acquisition, authorisation, records, communications and agreed servicing. They must have lawful rights and authorisations. Bridyra review does not remove their legal or contractual responsibilities."
+        },
+        {
+          "title": "Review, standardisation and risk tiering",
+          "body": "We may review authenticity, identity, repayment ability, risk, completeness and other factors, and reject, suspend or request information for orders that fail our standards. Initial review is not a promise of funding, debt treatment or repayment performance."
+        },
+        {
+          "title": "Matching and multi-tier capital",
+          "body": "Eligible orders may be matched to Platform, institutional or other compliant funding based on amount, risk, term, cost, availability, quality and liquidity. We do not guarantee funding or a successful match."
+        },
+        {
+          "title": "Short-term liquidity and long-term receivables",
+          "body": "Short-term funds may support debt treatment under agreed conditions and settle after completion. A new long-term receivable may be created under a formal agreement and managed by Bridyra, partners and suitable long-term capital."
+        },
+        {
+          "title": "Debt treatment and receivables management",
+          "body": "After matching and conditions are met, funds may treat the original debt or other agreed arrangement. New repayment structures may state principal, term, fees and obligations. Ongoing servicing may include tracking, support, monitoring, accounting and exception handling."
+        },
+        {
+          "title": "USDT/USDC digital settlement",
+          "body": "USDT and USDC may support cross-region, continuous and traceable settlement. Digital assets perform a settlement role and do not change the legal character of the underlying debt or receivable. Supported assets, networks and wallets may be changed or paused."
+        },
+        {
+          "title": "Blockchain transactions and wallet addresses",
+          "body": "Blockchain transactions are generally irreversible. Check the asset, network, address, Memo/Tag and amount before sending. Losses caused by wrong details, unsupported assets, lost keys or third-party wallets may be unrecoverable. Network, custody and smart-contract events may affect timing."
+        },
+        {
+          "title": "Fees and costs",
+          "body": "Service, Platform, settlement, network, withdrawal, asset-management and institutional fees may apply under the relevant agreement. Rates, bases, deductions and timing are shown in the Service, order confirmation or applicable rules and may change prospectively with reasonable notice."
+        },
+        {
+          "title": "Returns, compensation and examples",
+          "body": "Business models, costs, ranges, historical results, simulations and examples are illustrative unless expressly agreed. They are not fixed or guaranteed returns, interest, investment promises, lending rates, profit guarantees or future-performance guarantees."
+        },
+        {
+          "title": "User representations and obligations",
+          "body": "You confirm that information and funds are lawful and accurate, you may use your wallets and accounts, you will keep information current and cooperate with reviews, you understand the risks, and you will not use the Platform for unlawful, fraudulent, money-laundering, terrorist-financing or sanctions-evasion purposes."
+        },
+        {
+          "title": "Prohibited conduct",
+          "body": "Do not use false or unauthorised identities or funds; manipulate orders; bypass KYC, AML, limits, controls or regional restrictions; attack, scrape, reverse-engineer or disrupt systems; exploit vulnerabilities; infringe rights; or engage in conduct reasonably harmful to users, institutions, market integrity, reputation or security."
+        },
+        {
+          "title": "Risk disclosure",
+          "body": "Participation involves credit, liquidity and term, digital-asset and stablecoin, regulatory, operational, technology, third-party, market and economic risks. Recovery may be below expectations and matching, transfer, refinancing, exit or settlement may be delayed or unavailable."
+        },
+        {
+          "title": "Account restrictions and investigations",
+          "body": "For security, fraud, AML, sanctions, source-of-funds, legal, takeover, abnormal-activity or Terms risks, we may request information, delay or reject transactions, limit features, suspend orders, hold activity for review, report to authorities, or suspend or terminate an account where lawful."
+        },
+        {
+          "title": "Third-party services",
+          "body": "Partner institutions, banks, stablecoin issuers, networks, wallets, KYC/AML, cloud, payment and security providers may affect availability, rules and compliance. Their own terms and policies may apply."
+        },
+        {
+          "title": "Intellectual property",
+          "body": "Bridyra names, marks, logos, websites, applications, interfaces, software, code, algorithms, databases, text, graphics, video and documents belong to Bridyra or their owners. Use is limited, revocable and non-exclusive unless expressly stated."
+        },
+        {
+          "title": "Changes, maintenance and interruption",
+          "body": "We may modify, add, restrict, suspend or stop Services for security, technology, legal, regulatory, risk, market or business reasons and may perform maintenance, migration or emergency fixes."
+        },
+        {
+          "title": "No financial, investment, tax or legal advice",
+          "body": "Website, whitepaper, research, data, charts, product descriptions and risk information are informational and do not constitute professional advice, lending or receivables-purchase commitments, or guarantees. Obtain independent advice."
+        },
+        {
+          "title": "Representations and warranty limits",
+          "body": "To the maximum extent permitted by law, Services are provided as available. We do not guarantee error-free, uninterrupted or absolutely secure operation, successful matching, debt treatment, recovery or network availability. Non-excludable statutory rights remain."
+        },
+        {
+          "title": "Limitation of liability",
+          "body": "To the maximum extent permitted by law, Bridyra is not liable for indirect, incidental, special, punitive or consequential loss caused by market, credit, third-party, blockchain, stablecoin, user, force-majeure or regulatory events beyond reasonable control."
+        },
+        {
+          "title": "Indemnity",
+          "body": "Where lawful, you are responsible for reasonable losses, costs, claims or liabilities caused by your breach, unlawful conduct, fraud, misuse or infringement of third-party rights, subject to non-transferable consumer protections."
+        },
+        {
+          "title": "Force majeure",
+          "body": "A party is not responsible for delay or failure directly caused by events beyond reasonable control, including disasters, war, government action, sanctions, major cyberattack, outages, blockchain or financial-infrastructure failures, provided reasonable mitigation is taken."
+        },
+        {
+          "title": "Termination and account closure",
+          "body": "You may request closure through the available process, subject to unsettled transactions and continuing obligations. Bridyra may restrict, suspend or terminate for breach, risk, law, security, fraud, sanctions, inactivity or business cessation. Accrued obligations survive."
+        },
+        {
+          "title": "Notices and electronic communications",
+          "body": "You agree that account notices, website/App/H5 announcements, email, SMS and other provided contact methods may be used for service, transaction, security, compliance and legal notices. Electronic notices and signatures may have written effect where lawful."
+        },
+        {
+          "title": "Privacy",
+          "body": "Processing of personal information is governed by the Bridyra Privacy Policy, which forms an important part of these Terms."
+        },
+        {
+          "title": "Governing law and disputes",
+          "body": "Unless mandatory law provides otherwise, these Terms are principally governed by the laws of Victoria and the Commonwealth of Australia. Parties should first seek good-faith resolution through Bridyra support; unresolved disputes may proceed under applicable law, service agreements and the final legal mechanism."
+        },
+        {
+          "title": "General terms",
+          "body": "These Terms, the Privacy Policy, order terms, risk disclosures and specific agreements form the agreement for the relevant subject. Specific agreements generally prevail. Invalid provisions are severed, delay is not waiver, and transfers require consent except for lawful business succession. Updates may be notified and language versions will state the controlling language."
+        },
+        {
+          "title": "Contact us",
+          "body": "For questions about these Terms, contact business@bridyra.com."
+        }
+      ]
+    }
+  },
+  "de-DE": {
+    "privacy": {
+      "title": "Datenschutzrichtlinie",
+      "intro": "Auf dieser Seite finden Sie die Datenschutzrichtlinie von Bridyra.",
+      "sections": [
+        {
+          "title": "Umfang und Akzeptanz",
+          "body": "In dieser Datenschutzrichtlinie wird erläutert, wie BRIDYRA PTY LTD (Bridyra, wir, uns oder die Plattform) personenbezogene Daten erhebt, verwendet, speichert, teilt, überträgt und schützt, wenn Sie auf unsere Website, Anwendungen, H5-Seiten, Kontosysteme, institutionellen Schnittstellen, digitalen Abrechnungsfunktionen und zugehörigen Dienste zugreifen oder diese nutzen. Sie gilt für Nutzer, Kapitalgeber, institutionelle Kontakte, Direktoren, wirtschaftliche Eigentümer und bevollmächtigte Vertreter. Durch die Nutzung der Dienste bestätigen Sie, dass Sie diese Richtlinie gelesen und verstanden haben. Sofern eine gesonderte Einwilligung erforderlich ist, werden wir diese einholen."
+        },
+        {
+          "title": "Unsere Rolle als Datenverarbeiter",
+          "body": "Abhängig von der Beziehung kann Bridyra als unabhängiger Verantwortlicher oder als Dienstleister fungieren, der Informationen im Auftrag einer Institution verarbeitet. Für institutionelle Schuldverschreibungsdaten richten sich Verantwortlichkeiten, Rechtsgrundlagen, Berechtigungsketten und Sicherungspflichten nach geltendem Recht und der jeweiligen Vereinbarung."
+        },
+        {
+          "title": "Geschäftsgrenzen und Informationsquellen",
+          "body": "Echte Schuldverschreibungen erhält Bridyra über Partnerinstitute. Partner kümmern sich im Allgemeinen um den Kundenkontakt, die Dokumentensammlung, die Vorprüfung, die Autorisierung und Teile des laufenden Service. Bridyra führt Auftragsprüfung, Standardisierung, Risikoeinstufung, Kapitalabgleich, digitale Abwicklung und langfristiges Forderungsmanagement durch. Die Informationen können von Ihnen, Partnern, KYC/KYB- und AML-Anbietern, öffentlichen Quellen und Hauptbüchern, Aufsichtsbehörden, Sanktionslisten und Systemen stammen, die Geräte-, Transaktions- und Nutzungsprotokolle erstellen."
+        },
+        {
+          "title": "Informationen, die wir sammeln",
+          "body": "Wir können Identitäts- und Kontodaten erfassen; Ausweisdokumente und Verifizierungs- oder Lebendigkeitsdaten, soweit gesetzlich zulässig; steuerlicher Wohnsitz und Beruf; Nachweis der Adresse, der Geldquelle und des Vermögens; Unternehmens-, Geschäftsführer-, Aktionärs-, Nutzungsberechtigten- und Autorisierungsdaten; Sanktionen, PEP, Betrug und Risikoergebnisse; Informationen zur Betreibung, Kreditwürdigkeit, Rückzahlung und Bedienung; Guthaben, Einzahlungen, Abhebungen, Abrechnungs-, Wallet-, Netzwerk-, Transaktions-Hash- und Bestätigungsdaten; IP, Gerät, Browser, Sprache, Zeitzone, Cookie, SDK, Zugriffs- und Fehlerprotokolle; und Support-Tickets, E-Mails, Chats, Anrufe und eingereichte Dateien, sofern dies rechtmäßig ist."
+        },
+        {
+          "title": "Wie wir Informationen nutzen",
+          "body": "Mit einer angemessenen rechtlichen, vertraglichen oder legitimen Grundlage oder mit Zustimmung, sofern erforderlich, verwenden wir Informationen, um Konten zu erstellen und zu überprüfen; Führen Sie KYC-, KYB-, AML-, Sanktions- und Betrugsprüfungen durch. Entgegennahme und Verwaltung institutioneller Schuldaufträge; Bonität, Risiko und Auftragsintegrität beurteilen; Kapital und Aufträge abgleichen; Bereitstellung von Abwicklungs- und Forderungsmanagement; Transaktionen und Gebühren abwickeln; Bereitstellung von Unterstützung und Hinweisen; Benutzer und die Plattform schützen; Produkte und Modelle verbessern; Durchführung von Prüfungs-, Steuer-, Regulierungs- und Streitbeilegungsarbeiten; rechtmäßigen Anfragen nachkommen; und senden Sie Produkt- oder Markeninformationen, sofern dies zulässig ist."
+        },
+        {
+          "title": "KYC, AML und Screening",
+          "body": "Möglicherweise verlangen wir eine Identitäts- oder Geschäftsüberprüfung, Überprüfungen der Geldherkunft, Sanktionen und PEP-Überprüfungen, Überprüfungen des Wallet-Risikos und Transaktionsüberwachung. Wir können auf spezialisierte Anbieter zurückgreifen. Die Verweigerung gesetzlich vorgeschriebener Informationen oder unserer Risikorichtlinie kann dazu führen, dass einige Dienste verhindert oder ausgesetzt werden."
+        },
+        {
+          "title": "Automatisierte Analyse und Risikobewertung",
+          "body": "Regeln, Algorithmen, statistische Modelle, künstliche Intelligenz und andere automatisierte Tools können Identität, Kontoaktivität, Zahlungsanweisungen, Kreditattribute, Gelder und Transaktionen für Echtheitsprüfungen, Risikoeinstufung, Zuordnung, Betrugs- und AML-Erkennung oder Entscheidungen, die eine menschliche Überprüfung erfordern, analysieren. Wenn das Gesetz das Recht vorsieht, eine wesentliche, ausschließlich automatisierte Entscheidung anzufechten, können Sie über die unten angegebenen Kontaktdaten eine menschliche Überprüfung beantragen."
+        },
+        {
+          "title": "Teilen und Offenlegen",
+          "body": "Wir verkaufen keine personenbezogenen Daten als Geschäftsmodell. Vorbehaltlich rechtmäßiger Zwecke und Datensparsamkeit können wir erforderliche Informationen an Partnerinstitutionen weitergeben; KYC-, AML-, Blockchain-, Cloud-, Zahlungs-, Wallet-, Sicherheits-, Audit-, Rechts- und Supportanbieter; Kapital- und Forderungsteilnehmer; und professionelle Berater oder Transaktionsparteien bei einer Finanzierung, Umstrukturierung, Fusion, Übernahme oder einem Vermögensverkauf. Identitätsdaten werden soweit möglich eingeschränkt, anonymisiert oder offengelegt, sofern dies erforderlich ist."
+        },
+        {
+          "title": "Internationale Überweisungen",
+          "body": "Informationen können in Australien und anderen Ländern verarbeitet oder gespeichert werden, die Technologie, Compliance, Zahlungen, Cloud-Dienste oder institutionelle Partnerschaften unterstützen. Wo erforderlich, setzen wir vertragliche Garantien, Zugriffskontrollen, Verschlüsselung, Minimierung und Lieferantenprüfung ein. Spezifische Vereinbarungen können verfeinert werden, wenn Systeme und Lieferanten fertiggestellt sind."
+        },
+        {
+          "title": "Blockchain- und Public-Ledger-Daten",
+          "body": "USDT, USDC und verwandte Netzwerke können Wallet-Adressen, Transaktions-Hashes, Beträge, Netzwerke, Blockhöhen und Zeiten in öffentlichen oder halböffentlichen Hauptbüchern aufzeichnen. Bestätigte Aufzeichnungen können dauerhaft, öffentlich und unveränderlich sein; Bridyra kann keine Daten löschen, die in Netzwerke Dritter geschrieben werden. Platzieren Sie keine unnötigen vertraulichen Informationen in einem Memo oder einem öffentlichen Feld."
+        },
+        {
+          "title": "Datenaufbewahrung",
+          "body": "Wir bewahren Informationen nur so lange auf, wie es für den Erhebungszweck, Verträge, gesetzliche und behördliche Pflichten, Risikomanagement, Prüfung, Streitigkeiten und berechtigte Interessen erforderlich ist. Durch die Schließung eines Kontos werden KYC-, AML-, Transaktions-, Schuldtitel-, Vertrags- oder behördliche Aufzeichnungen nicht sofort gelöscht, und öffentliche Hauptbuchdaten liegen außerhalb unserer Kontrolle."
+        },
+        {
+          "title": "Informationssicherheit",
+          "body": "Wir nutzen angemessene technische und organisatorische Schutzmaßnahmen, die unserem Umfang und unseren Risiken angemessen sind, einschließlich Verschlüsselung, sicherer Speicherung, Authentifizierung, 2FA, Transaktionsüberprüfung, Zugriff mit den geringsten Rechten, Prüfprotokollen, Überwachung, Backups, Wiederherstellung, Schwachstellenmanagement und Lieferantenbewertungen. Kein Internet-, Finanz- oder Blockchain-System ist absolut sicher."
+        },
+        {
+          "title": "Cookies und ähnliche Technologien",
+          "body": "Websites, Apps und H5-Seiten können Cookies, SDKs, lokale Speicherung und ähnliche Technologien für Anmeldung, Sicherheit, Einstellungen, Leistung, Fehlerbehebung, Betrugsprävention und Serviceverbesserung verwenden. Bei Bedarf werden Auswahlmöglichkeiten bereitgestellt, bevor nicht wesentliche Analyse- oder Werbetechnologien verwendet werden."
+        },
+        {
+          "title": "Marketing und Bekanntmachungen",
+          "body": "Service-, Transaktions-, Sicherheits-, Compliance- und Nutzungsbedingungen-Update-Benachrichtigungen sind notwendige Mitteilungen und können möglicherweise nicht vollständig deaktiviert werden. Für nicht wesentliches Marketing bieten wir bei Bedarf Abmelde- oder Präferenzkontrollen an."
+        },
+        {
+          "title": "Ihre Datenrechte",
+          "body": "Abhängig von den örtlichen Gesetzen können Sie Zugriff, eine Kopie, Korrektur, Löschung, Einschränkung, Einspruch, Übertragbarkeit, Widerruf der Einwilligung, menschliche Überprüfung einer automatisierten Entscheidung beantragen oder eine Beschwerde bei einer zuständigen Aufsichtsbehörde einreichen. Rechte sind nicht absolut und können durch AML-, Regulierungs-, Aufbewahrungs-, Vertrags-, Streit-, Betrugspräventions- oder Sicherheitspflichten eingeschränkt werden. Möglicherweise überprüfen wir Ihre Identität, bevor wir antworten."
+        },
+        {
+          "title": "Kinder",
+          "body": "Unsere Finanz- und Digital-Asset-Dienste richten sich nicht an Personen, die das gesetzliche Mindestalter noch nicht erreicht haben oder nicht in der Lage sind, einen Vertrag abzuschließen. Sofern das Gesetz oder ein bestimmtes Produkt nichts anderes vorsieht, sollten Benutzer mindestens 18 Jahre alt sein. Wir können den Zugang einschränken oder sperren, wenn die Altersanforderungen nicht erfüllt sind."
+        },
+        {
+          "title": "Dienste Dritter",
+          "body": "Links oder Verbindungen zu Identitäts-, Wallet-, Blockchain-, Zahlungs-, Finanz-, Cloud- und anderen Diensten Dritter unterliegen den eigenen Datenschutzrichtlinien und -bedingungen dieser Anbieter, wenn diese unabhängig über die Verarbeitung entscheiden."
+        },
+        {
+          "title": "Beschwerden und Regulierungsbehörden",
+          "body": "Kontaktieren Sie zuerst business@bridyra.com mit ausreichenden Informationen, um das Konto und das Problem zu identifizieren. Wir werden innerhalb einer angemessenen Frist Nachforschungen anstellen und darauf reagieren. Sie können sich auch bei einer zuständigen Datenschutz- oder Regulierungsbehörde beschweren, sofern dies gesetzlich zulässig ist."
+        },
+        {
+          "title": "Richtlinienaktualisierungen",
+          "body": "Wir können diese Richtlinie bei rechtlichen, regulatorischen, Produkt-, Technologie-, Sicherheits-, Geschäfts- oder Partnerschaftsänderungen aktualisieren. Wesentliche Änderungen können über die Website, die App, H5, Kontobenachrichtigungen oder E-Mail mitgeteilt werden. In der neuesten Version wird das Datum des Inkrafttretens angezeigt."
+        },
+        {
+          "title": "Kontaktieren Sie uns",
+          "body": "Bei Fragen zum Datenschutz oder Anträgen auf Rechte wenden Sie sich bitte an Bridyra unter business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "intro": "Auf dieser Seite finden Sie die Nutzungsbedingungen von Bridyra.",
+      "sections": [
+        {
+          "title": "Annahme",
+          "body": "Diese Bedingungen regeln Ihren Zugriff auf und Ihre Nutzung von Bridyra-Websites, Anwendungen, H5-Seiten, Konten, institutionellen Schnittstellen, Bestellsystemen, digitaler Abwicklung und zugehörigen Diensten. Das Erstellen eines Kontos, das Akzeptieren, das Unterzeichnen von Dokumenten, der Zugriff auf oder die Nutzung von Diensten bedeutet, dass Sie damit einverstanden sind. Spezifische Vereinbarungen zum gleichen Thema haben Vorrang vor diesen Bedingungen."
+        },
+        {
+          "title": "Unternehmen",
+          "body": "Die Dienste werden von BRIDYRA PTY LTD betrieben."
+        },
+        {
+          "title": "Definitionen",
+          "body": "Bridyra bezeichnet die Plattform und die verfügbare Technologie; Partnerinstitution bezeichnet eine Institution, die Aufträge oder damit verbundene Dienstleistungen erbringt; „Debt Order“ bezeichnet eine echte Kreditkartenschuld oder eine damit verbundene Kreditforderung, die gemäß den Plattformstandards eingereicht wird; Kapitalgeber bezeichnet eine geeignete Quelle kurzfristiger oder anderer Finanzierung; Langfristiges Kapital bedeutet Kapital, das den langfristigen Forderungen entspricht; Unter digitaler Abwicklung versteht man die Übertragung, Abwicklung oder Aufzeichnung mithilfe von USDT, USDC oder einem anderen unterstützten kompatiblen Tool."
+        },
+        {
+          "title": "Service-Positionierung und -Grenzen",
+          "body": "Bridyra ist eine Finanztechnologieplattform für institutionelle Auftragsannahme, Prüfung, Standardisierung, Risikoeinstufung, Liquiditätsabgleich, digitale Abwicklung und langfristiges Forderungsmanagement. Dabei handelt es sich grundsätzlich nicht um einen direkten Kundenakquisedienst für einzelne Schuldennutzer und es handelt sich nicht um ein einzelnes Peer-to-Peer-Modell. Die rechtlichen Rollen und Merkmale variieren je nach Gerichtsbarkeit, Lizenz, Struktur und Vertrag."
+        },
+        {
+          "title": "Verfügbarkeit und regionale Grenzen",
+          "body": "Produkte, Bestellungen, Finanzierung, Forderungsmanagement und USDT/USDC-Abwicklung sind nicht in jedem Land garantiert. Wir können Dienste aufgrund von Standort, Gesetz, Lizenzen, Risikorichtlinien, Technologie oder kommerziellen Vereinbarungen einschränken, aussetzen oder stoppen. Sie müssen sicherstellen, dass Ihre Nutzung rechtmäßig ist."
+        },
+        {
+          "title": "Teilnahmeberechtigung",
+          "body": "Sie müssen die gesetzlichen Alters- und Geschäftsfähigkeitsanforderungen erfüllen, nicht durch Gesetze oder Sanktionen verboten sein, genaue aktuelle Informationen bereitstellen, die erforderlichen KYC/KYB-, AML-, Sanktions-, Finanzierungsquellen- und Risikoprüfungen durchführen und die Dienste nur rechtmäßig nutzen. Es können zusätzliche Bedingungen gelten."
+        },
+        {
+          "title": "Konten und Sicherheit",
+          "body": "Bewahren Sie Anmeldeinformationen, 2FA, API-Schlüssel, Wallets und andere Sicherheitsfaktoren sicher auf. Verkaufen, vermieten, verleihen, übertragen oder missbrauchen Sie ein Konto nicht. Benachrichtigen Sie Bridyra unverzüglich über den Verdacht einer Kompromittierung. Möglicherweise benötigen wir zusätzliche Überprüfungen, Bestätigungen, Wartezeiten oder eine menschliche Überprüfung."
+        },
+        {
+          "title": "Institutionelle Partnerschaften und Schuldverschreibungen",
+          "body": "Partnerinstitutionen sind für die Kundenakquise, Autorisierung, Aufzeichnungen, Kommunikation und vereinbarte Wartung verantwortlich. Sie müssen über gesetzliche Rechte und Befugnisse verfügen. Die Überprüfung durch Bridyra enthebt sie nicht ihrer rechtlichen oder vertraglichen Verantwortung."
+        },
+        {
+          "title": "Überprüfung, Standardisierung und Risikoeinstufung",
+          "body": "Wir können Echtheit, Identität, Rückzahlungsfähigkeit, Risiko, Vollständigkeit und andere Faktoren überprüfen und Bestellungen, die unseren Standards nicht entsprechen, ablehnen, aussetzen oder Informationen anfordern. Die Erstprüfung ist kein Versprechen auf Finanzierung, Schuldenbehandlung oder Rückzahlungsleistung."
+        },
+        {
+          "title": "Matching- und Multi-Tier-Kapital",
+          "body": "Berechtigte Aufträge können auf der Grundlage von Betrag, Risiko, Laufzeit, Kosten, Verfügbarkeit, Qualität und Liquidität einer Plattform-, institutionellen oder anderen konformen Finanzierung zugeordnet werden. Wir garantieren keine Finanzierung oder ein erfolgreiches Spiel."
+        },
+        {
+          "title": "Kurzfristige Liquidität und langfristige Forderungen",
+          "body": "Kurzfristige Mittel können die Schuldenbehandlung zu vereinbarten Bedingungen unterstützen und nach Abschluss begleichen. Eine neue langfristige Forderung kann im Rahmen einer formellen Vereinbarung entstehen und von Bridyra, Partnern und geeignetem langfristigem Kapital verwaltet werden."
+        },
+        {
+          "title": "Schuldenbearbeitung und Forderungsmanagement",
+          "body": "Nachdem die Übereinstimmung und die Bedingungen erfüllt sind, können die Fonds die ursprüngliche Schuld oder eine andere vereinbarte Vereinbarung begleichen. Neue Rückzahlungsstrukturen können Kapital, Laufzeit, Gebühren und Verpflichtungen angeben. Die laufende Wartung kann Nachverfolgung, Support, Überwachung, Abrechnung und Ausnahmebehandlung umfassen."
+        },
+        {
+          "title": "Digitale Abwicklung von USDT/USDC",
+          "body": "USDT und USDC können eine überregionale, kontinuierliche und nachvollziehbare Abwicklung unterstützen. Digitale Vermögenswerte erfüllen eine Abwicklungsfunktion und verändern nicht den rechtlichen Charakter der zugrunde liegenden Schuld oder Forderung. Unterstützte Assets, Netzwerke und Wallets können geändert oder pausiert werden."
+        },
+        {
+          "title": "Blockchain-Transaktionen und Wallet-Adressen",
+          "body": "Blockchain-Transaktionen sind im Allgemeinen irreversibel. Überprüfen Sie vor dem Senden den Bestand, das Netzwerk, die Adresse, das Memo/Tag und den Betrag. Verluste, die durch falsche Angaben, nicht unterstützte Vermögenswerte, verlorene Schlüssel oder Geldbörsen Dritter verursacht werden, können unwiederbringlich sein. Netzwerk-, Verwahrungs- und Smart-Contract-Ereignisse können sich auf den Zeitpunkt auswirken."
+        },
+        {
+          "title": "Gebühren und Kosten",
+          "body": "Im Rahmen der entsprechenden Vereinbarung können Service-, Plattform-, Abwicklungs-, Netzwerk-, Auszahlungs-, Vermögensverwaltungs- und institutionelle Gebühren anfallen. Tarife, Grundlagen, Abzüge und Zeitpunkte werden im Service, in der Auftragsbestätigung oder in den geltenden Regeln angegeben und können sich in der Zukunft mit angemessener Vorankündigung ändern."
+        },
+        {
+          "title": "Rückgabe, Entschädigung und Beispiele",
+          "body": "Geschäftsmodelle, Kosten, Reichweiten, historische Ergebnisse, Simulationen und Beispiele dienen der Veranschaulichung, sofern nicht ausdrücklich vereinbart. Es handelt sich nicht um feste oder garantierte Renditen, Zinsen, Anlageversprechen, Kreditzinsen, Gewinngarantien oder zukünftige Leistungsgarantien."
+        },
+        {
+          "title": "Zusicherungen und Pflichten des Nutzers",
+          "body": "Sie bestätigen, dass Informationen und Gelder rechtmäßig und korrekt sind, dass Sie Ihre Geldbörsen und Konten verwenden dürfen, dass Sie die Informationen auf dem neuesten Stand halten und bei Überprüfungen kooperieren, dass Sie die Risiken verstehen und dass Sie die Plattform nicht für rechtswidrige, betrügerische, Geldwäsche-, Terrorismusfinanzierungs- oder Sanktionsumgehungszwecke nutzen werden."
+        },
+        {
+          "title": "Verbotenes Verhalten",
+          "body": "Verwenden Sie keine falschen oder nicht autorisierten Identitäten oder Gelder; Befehle manipulieren; KYC, AML, Limits, Kontrollen oder regionale Beschränkungen umgehen; Systeme angreifen, kratzen, zurückentwickeln oder stören; Schwachstellen ausnutzen; Rechte verletzen; oder sich an Verhaltensweisen beteiligen, die für Benutzer, Institutionen, die Marktintegrität, den Ruf oder die Sicherheit angemessen schädlich sind."
+        },
+        {
+          "title": "Offenlegung von Risiken",
+          "body": "Die Teilnahme beinhaltet Kredit-, Liquiditäts- und Laufzeitrisiken, digitale Vermögenswerte und Stablecoins sowie regulatorische, betriebliche, Technologie-, Drittpartei-, Markt- und Wirtschaftsrisiken. Die Erholung kann hinter den Erwartungen zurückbleiben und Matching, Übertragung, Refinanzierung, Ausstieg oder Abwicklung können sich verzögern oder nicht verfügbar sein."
+        },
+        {
+          "title": "Kontobeschränkungen und Untersuchungen",
+          "body": "Aus Sicherheits-, Betrugs-, Geldwäschebekämpfungs-, Sanktions-, Finanzierungsquellen-, Rechts-, Übernahme-, anormalen Aktivitäts- oder Bedingungen-Risiken können wir Informationen anfordern, Transaktionen verzögern oder ablehnen, Funktionen einschränken, Bestellungen aussetzen, Aktivitäten zur Überprüfung zurückhalten, den Behörden Bericht erstatten oder ein Konto sperren oder kündigen, sofern dies rechtmäßig ist."
+        },
+        {
+          "title": "Dienste Dritter",
+          "body": "Partnerinstitutionen, Banken, Stablecoin-Emittenten, Netzwerke, Wallets, KYC/AML, Cloud, Zahlungs- und Sicherheitsanbieter können die Verfügbarkeit, Regeln und Compliance beeinträchtigen. Es können ihre eigenen Geschäftsbedingungen und Richtlinien gelten."
+        },
+        {
+          "title": "Geistiges Eigentum",
+          "body": "Namen, Marken, Logos, Websites, Anwendungen, Schnittstellen, Software, Code, Algorithmen, Datenbanken, Texte, Grafiken, Videos und Dokumente von Bridyra sind Eigentum von Bridyra oder ihren Eigentümern. Die Nutzung ist begrenzt, widerruflich und nicht exklusiv, sofern nicht ausdrücklich angegeben."
+        },
+        {
+          "title": "Änderungen, Wartung und Unterbrechung",
+          "body": "Wir können Dienste aus Sicherheits-, Technologie-, rechtlichen, behördlichen, Risiko-, Markt- oder Geschäftsgründen ändern, hinzufügen, einschränken, aussetzen oder stoppen und Wartungs-, Migrations- oder Notfallkorrekturen durchführen."
+        },
+        {
+          "title": "Keine Finanz-, Anlage-, Steuer- oder Rechtsberatung",
+          "body": "Website, Whitepaper, Recherchen, Daten, Diagramme, Produktbeschreibungen und Risikoinformationen dienen der Information und stellen keine professionelle Beratung, Kreditvergabe oder Forderungskaufverpflichtung oder Garantie dar. Lassen Sie sich unabhängig beraten."
+        },
+        {
+          "title": "Zusicherungen und Gewährleistungsgrenzen",
+          "body": "Im größtmöglichen gesetzlich zulässigen Umfang werden die Dienste nach Verfügbarkeit bereitgestellt. Wir garantieren keinen fehlerfreien, unterbrechungsfreien oder absolut sicheren Betrieb, erfolgreiches Matching, Schuldenbehandlung, Wiederherstellung oder Netzwerkverfügbarkeit. Die nicht ausschließbaren gesetzlichen Rechte bleiben bestehen."
+        },
+        {
+          "title": "Haftungsbeschränkung",
+          "body": "Soweit gesetzlich zulässig, haftet Bridyra nicht für indirekte, zufällige, besondere, Straf- oder Folgeschäden, die durch Markt-, Kredit-, Dritte-, Blockchain-, Stablecoin-, Benutzer-, höhere Gewalt- oder behördliche Ereignisse außerhalb angemessener Kontrolle verursacht werden."
+        },
+        {
+          "title": "Entschädigung",
+          "body": "Soweit gesetzlich zulässig, sind Sie für angemessene Verluste, Kosten, Ansprüche oder Verbindlichkeiten verantwortlich, die durch Ihren Verstoß, rechtswidriges Verhalten, Betrug, Missbrauch oder Verletzung von Rechten Dritter verursacht werden, vorbehaltlich nicht übertragbarer Verbraucherschutzrechte."
+        },
+        {
+          "title": "höhere Gewalt",
+          "body": "Eine Partei ist nicht verantwortlich für Verzögerungen oder Ausfälle, die direkt durch Ereignisse außerhalb angemessener Kontrolle verursacht werden, einschließlich Katastrophen, Krieg, Regierungsmaßnahmen, Sanktionen, schwerwiegender Cyberangriffe, Ausfälle, Blockchain- oder Finanzinfrastrukturausfälle, sofern angemessene Abhilfemaßnahmen ergriffen werden."
+        },
+        {
+          "title": "Kündigung und Kontoschließung",
+          "body": "Sie können die Schließung über das verfügbare Verfahren beantragen, vorbehaltlich noch nicht abgewickelter Transaktionen und fortlaufender Verpflichtungen. Bridyra kann die Nutzung aufgrund von Verstößen, Risiken, Gesetzen, Sicherheit, Betrug, Sanktionen, Inaktivität oder Geschäftseinstellung einschränken, aussetzen oder kündigen. Aufgelaufene Verpflichtungen bleiben bestehen."
+        },
+        {
+          "title": "Mitteilungen und elektronische Kommunikation",
+          "body": "Sie stimmen zu, dass Kontomitteilungen, Website-/App-/H5-Ankündigungen, E-Mail, SMS und andere bereitgestellte Kontaktmethoden für Service-, Transaktions-, Sicherheits-, Compliance- und rechtliche Hinweise verwendet werden dürfen. Elektronische Mitteilungen und Unterschriften können, sofern gesetzlich zulässig, schriftliche Wirkung haben."
+        },
+        {
+          "title": "Privatsphäre",
+          "body": "Die Verarbeitung personenbezogener Daten unterliegt der Datenschutzrichtlinie von Bridyra, die einen wichtigen Bestandteil dieser Bedingungen darstellt."
+        },
+        {
+          "title": "Geltendes Recht und Streitigkeiten",
+          "body": "Sofern nicht zwingendes Recht etwas anderes vorsieht, unterliegen diese Bedingungen grundsätzlich den Gesetzen von Victoria und dem Commonwealth of Australia. Die Parteien sollten zunächst eine gutgläubige Lösung durch die Unterstützung von Bridyra anstreben; Ungelöste Streitigkeiten können nach geltendem Recht, Dienstleistungsvereinbarungen und dem endgültigen Rechtsmechanismus fortgeführt werden."
+        },
+        {
+          "title": "Allgemeine Geschäftsbedingungen",
+          "body": "Diese AGB, die Datenschutzerklärung, Bestellbedingungen, Risikohinweise und besondere Vereinbarungen bilden die Vereinbarung zum jeweiligen Vertragsgegenstand. Spezifische Vereinbarungen haben grundsätzlich Vorrang. Unwirksame Bestimmungen werden aufgehoben, Verzug stellt keinen Verzicht dar und Übertragungen bedürfen der Zustimmung, außer bei rechtmäßiger Unternehmensnachfolge. Aktualisierungen können benachrichtigt werden und in den Sprachversionen wird die steuernde Sprache angegeben."
+        },
+        {
+          "title": "Kontaktieren Sie uns",
+          "body": "Bei Fragen zu diesen Bedingungen wenden Sie sich bitte an business@bridyra.com."
+        }
+      ]
+    }
+  },
+  "ar-SA": {
+    "privacy": {
+      "title": "سياسة الخصوصية",
+      "intro": "تحدد هذه الصفحة سياسة خصوصية Bridyra.",
+      "sections": [
+        {
+          "title": "النطاق والقبول",
+          "body": "تشرح سياسة الخصوصية هذه كيف تقوم BRIDYRA PTY LTD (Bridyra أو نحن أو نحن أو المنصة) بجمع المعلومات الشخصية واستخدامها وتخزينها ومشاركتها ونقلها وحمايتها عند الوصول إلى أو استخدام موقعنا الإلكتروني وتطبيقاتنا وصفحات H5 وأنظمة الحسابات والواجهات المؤسسية وميزات التسوية الرقمية والخدمات ذات الصلة. وينطبق هذا على المستخدمين ومقدمي رأس المال وجهات الاتصال المؤسسية والمديرين والمالكين المستفيدين والممثلين المعتمدين. باستخدام الخدمات، فإنك تؤكد أنك قد قرأت وفهمت هذه السياسة. عندما تكون هناك حاجة إلى موافقة منفصلة، ​​فسوف نحصل عليها."
+        },
+        {
+          "title": "دورنا كمعالج البيانات",
+          "body": "اعتمادًا على العلاقة، قد تعمل Bridyra كمراقب مستقل أو كمزود خدمة يقوم بمعالجة المعلومات بناءً على تعليمات المؤسسة. بالنسبة لبيانات أوامر الدين المؤسسية، تخضع المسؤوليات والقواعد القانونية وسلاسل الترخيص والواجبات الأمنية للقانون المعمول به والاتفاقية ذات الصلة."
+        },
+        {
+          "title": "حدود الأعمال ومصادر المعلومات",
+          "body": "تتلقى بريديرا أوامر دين حقيقية من خلال المؤسسات الشريكة. يتعامل الشركاء عمومًا مع الاتصال بالعملاء وجمع المستندات والمراجعة الأولية والترخيص وأجزاء من الخدمة المستمرة؛ تقوم Bridyra بمراجعة الطلبات، والتوحيد القياسي، وتصنيف المخاطر، ومطابقة رأس المال، والتسوية الرقمية، وإدارة المستحقات طويلة الأجل. قد تأتي المعلومات منك، ومن الشركاء، ومقدمي خدمات KYC/KYB وAML، والمصادر العامة ودفاتر الأستاذ، والجهات التنظيمية، وقوائم العقوبات، والأنظمة التي تنشئ سجلات الجهاز والمعاملات والاستخدام."
+        },
+        {
+          "title": "المعلومات التي نجمعها",
+          "body": "قد نقوم بجمع تفاصيل الهوية والحساب؛ وثائق الهوية وبيانات التحقق أو الحيوية عندما يكون ذلك قانونيًا؛ الإقامة الضريبية والمهنة؛ إثبات العنوان ومصدر الأموال والثروة؛ بيانات الشركة والمدير والمساهم والمالك المستفيد والتفويض؛ العقوبات، PEP، الاحتيال ونتائج المخاطر؛ معلومات أمر الدين والائتمان والسداد والخدمة؛ الأرصدة والودائع والسحوبات والتسوية والمحفظة والشبكة وتجزئة المعاملات وبيانات التأكيد؛ عنوان IP، والجهاز، والمتصفح، واللغة، والمنطقة الزمنية، وملفات تعريف الارتباط، وSDK، وسجلات الوصول والأخطاء؛ وتذاكر الدعم ورسائل البريد الإلكتروني والمحادثات والمكالمات والملفات المقدمة عندما يكون ذلك قانونيًا."
+        },
+        {
+          "title": "كيف نستخدم المعلومات",
+          "body": "باستخدام أساس قانوني أو تعاقدي أو شرعي مناسب، أو الموافقة عند الاقتضاء، نستخدم المعلومات لإنشاء الحسابات والتحقق منها؛ وتنفيذ إجراءات اعرف عميلك (KYC) واعرف عميلك (KYB) ومكافحة غسل الأموال (AML) والعقوبات وعمليات التحقق من الاحتيال؛ تلقي وإدارة أوامر الدين المؤسسي؛ تقييم الائتمان والمخاطر وسلامة النظام؛ مطابقة رأس المال والأوامر؛ توفير التسوية وإدارة المستحقات؛ معالجة المعاملات والرسوم؛ تقديم الدعم والإشعارات؛ حماية المستخدمين والمنصة؛ تحسين المنتجات والنماذج؛ إجراء أعمال التدقيق والضرائب والتنظيم والنزاعات؛ الامتثال للطلبات القانونية؛ وإرسال معلومات المنتج أو العلامة التجارية حيثما يسمح بذلك."
+        },
+        {
+          "title": "اعرف عميلك (KYC) ومكافحة غسل الأموال (AML) والفحص",
+          "body": "قد نطلب التحقق من الهوية أو العمل، والتحقق من مصدر الأموال، والعقوبات، وفحص PEP، وفحص مخاطر المحفظة، ومراقبة المعاملات. قد نستخدم مقدمي خدمات متخصصين. قد يؤدي رفض المعلومات المطلوبة بموجب القانون أو سياسة المخاطر الخاصة بنا إلى منع أو تعليق بعض الخدمات."
+        },
+        {
+          "title": "التحليل الآلي وتقييم المخاطر",
+          "body": "قد تقوم القواعد والخوارزميات والنماذج الإحصائية والذكاء الاصطناعي والأدوات الآلية الأخرى بتحليل الهوية ونشاط الحساب وأوامر الدين وسمات الائتمان والأموال والمعاملات للتحقق من الأصالة وتصنيف المخاطر والمطابقة والكشف عن الاحتيال ومكافحة غسيل الأموال أو القرارات التي تتطلب مراجعة بشرية. عندما ينص القانون على الحق في الطعن في قرار آلي مهم، يمكنك طلب مراجعة بشرية من خلال تفاصيل الاتصال أدناه."
+        },
+        {
+          "title": "المشاركة والإفصاح",
+          "body": "نحن لا نبيع المعلومات الشخصية كنموذج عمل. وفقًا للغرض القانوني وتقليل البيانات، يجوز لنا مشاركة المعلومات الضرورية مع المؤسسات الشريكة؛ KYC، AML، blockchain، السحابة، الدفع، المحفظة، الأمن، التدقيق، مقدمي الخدمات القانونية والدعم؛ المشاركون في رأس المال والذمم المدينة؛ والمستشارين المحترفين أو أطراف المعاملات في التمويل أو إعادة الهيكلة أو الاندماج أو الاستحواذ أو بيع الأصول. سيتم تقييد بيانات الهوية أو إلغاء تحديدها أو الكشف عنها فقط عند الضرورة حيثما أمكن ذلك."
+        },
+        {
+          "title": "التحويلات الدولية",
+          "body": "قد تتم معالجة المعلومات أو تخزينها في أستراليا وبلدان أخرى تدعم التكنولوجيا أو الامتثال أو المدفوعات أو الخدمات السحابية أو الشراكات المؤسسية. عند الاقتضاء، نستخدم الضمانات التعاقدية وضوابط الوصول والتشفير والتقليل إلى الحد الأدنى ومراجعة الموردين. يمكن تحسين الترتيبات المحددة عند الانتهاء من الأنظمة والموردين."
+        },
+        {
+          "title": "Blockchain وبيانات دفتر الأستاذ العام",
+          "body": "قد تقوم USDT وUSDC والشبكات ذات الصلة بتسجيل عناوين المحفظة وتجزئة المعاملات والمبالغ والشبكات وارتفاعات الكتلة والأوقات في دفاتر الأستاذ العامة أو شبه العامة. قد تكون السجلات المؤكدة دائمة وعامة وغير قابلة للتغيير؛ لا تستطيع Bridyra حذف البيانات المكتوبة على شبكات الطرف الثالث. لا تضع معلومات حساسة غير ضرورية في مذكرة أو حقل عام."
+        },
+        {
+          "title": "الاحتفاظ بالبيانات",
+          "body": "نحن نحتفظ بالمعلومات فقط طالما كانت هناك حاجة إليها لأغراض التجميع والعقود والواجبات القانونية والتنظيمية وإدارة المخاطر والتدقيق والنزاعات والمصالح المشروعة. لا يؤدي إغلاق الحساب إلى حذف KYC أو مكافحة غسل الأموال أو المعاملات أو أوامر الدين أو العقود أو السجلات التنظيمية على الفور، كما أن بيانات دفتر الأستاذ العام خارجة عن سيطرتنا."
+        },
+        {
+          "title": "أمن المعلومات",
+          "body": "نحن نستخدم ضمانات فنية وتنظيمية معقولة تتناسب مع حجمنا ومخاطرنا، بما في ذلك التشفير والتخزين الآمن والمصادقة والمصادقة الثنائية والتحقق من المعاملات والوصول الأقل امتيازًا وسجلات التدقيق والمراقبة والنسخ الاحتياطية والاسترداد وإدارة الثغرات الأمنية وتقييمات الموردين. لا يوجد نظام إنترنت أو نظام مالي أو نظام blockchain آمن تمامًا."
+        },
+        {
+          "title": "ملفات تعريف الارتباط والتقنيات المماثلة",
+          "body": "قد تستخدم مواقع الويب والتطبيقات وصفحات H5 ملفات تعريف الارتباط وحزم SDK والتخزين المحلي والتقنيات المماثلة لتسجيل الدخول والأمان والتفضيلات والأداء واستكشاف الأخطاء وإصلاحها ومنع الاحتيال وتحسين الخدمة. عند الاقتضاء، يتم توفير الخيارات قبل استخدام التحليلات أو تقنيات الإعلان غير الضرورية."
+        },
+        {
+          "title": "التسويق والإشعارات",
+          "body": "تعد إشعارات الخدمة والمعاملات والأمان والامتثال وتحديث الشروط بمثابة اتصالات ضرورية وقد لا يتم تعطيلها بالكامل. بالنسبة للتسويق غير الضروري، فإننا نوفر عناصر التحكم في إلغاء الاشتراك أو التفضيل عند الاقتضاء."
+        },
+        {
+          "title": "حقوق البيانات الخاصة بك",
+          "body": "وفقًا للقانون المحلي، يمكنك طلب الوصول أو النسخ أو التصحيح أو الحذف أو التقييد أو الاعتراض أو قابلية النقل أو سحب الموافقة أو المراجعة البشرية لقرار آلي أو تقديم شكوى إلى جهة تنظيمية مختصة. الحقوق ليست مطلقة وقد تكون محدودة بمكافحة غسل الأموال أو الواجبات التنظيمية أو الاحتفاظ أو العقد أو النزاع أو منع الاحتيال أو الواجبات الأمنية. قد نتحقق من هويتك قبل الرد."
+        },
+        {
+          "title": "أطفال",
+          "body": "خدماتنا المالية وخدمات الأصول الرقمية ليست مخصصة للأشخاص الذين تقل أعمارهم عن السن القانوني المعمول به أو غير القادرين على إبرام عقد. ما لم ينص القانون أو منتج معين على خلاف ذلك، يجب أن يكون عمر المستخدمين 18 عامًا على الأقل. ويجوز لنا تقييد الوصول أو إغلاقه في حالة عدم استيفاء متطلبات العمر."
+        },
+        {
+          "title": "خدمات الطرف الثالث",
+          "body": "تخضع الروابط أو الاتصالات بالهوية والمحفظة وسلسلة الكتل والدفع والخدمات المالية والسحابية وخدمات الطرف الثالث الأخرى لسياسات وشروط الخصوصية الخاصة بمقدمي الخدمات عندما يحددون المعالجة بشكل مستقل."
+        },
+        {
+          "title": "الشكاوى والجهات الرقابية",
+          "body": "اتصل بـ business@bridyra.com أولاً بمعلومات كافية لتحديد الحساب والمشكلة. وسوف نقوم بالتحقيق والرد خلال فترة معقولة. يمكنك أيضًا تقديم شكوى إلى هيئة حماية البيانات أو السلطة التنظيمية المناسبة حيث يسمح القانون بذلك."
+        },
+        {
+          "title": "تحديثات السياسة",
+          "body": "يجوز لنا تحديث هذه السياسة لإجراء تغييرات قانونية أو تنظيمية أو تغييرات على المنتجات أو التكنولوجيا أو الأمان أو الأعمال أو الشراكة. قد يتم الإخطار بالتغييرات المادية من خلال موقع الويب أو التطبيق أو H5 أو إشعارات الحساب أو البريد الإلكتروني. سيظهر الإصدار الأخير تاريخ سريانه."
+        },
+        {
+          "title": "اتصل بنا",
+          "body": "لطرح أسئلة الخصوصية أو طلبات الحقوق، اتصل بـ Bridyra على business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "شروط الخدمة",
+      "intro": "تحدد هذه الصفحة شروط خدمة Bridyra.",
+      "sections": [
+        {
+          "title": "قبول",
+          "body": "تحكم هذه الشروط وصولك إلى واستخدام مواقع Bridyra والتطبيقات وصفحات H5 والحسابات والواجهات المؤسسية وأنظمة الطلبات والتسوية الرقمية والخدمات ذات الصلة. إن إنشاء حساب أو قبول المستندات أو التوقيع عليها أو الوصول إلى الخدمات أو استخدامها يعني موافقتك. تسود اتفاقيات محددة على هذه الشروط لنفس الموضوع."
+        },
+        {
+          "title": "شركة",
+          "body": "يتم تشغيل الخدمات بواسطة BRIDYRA PTY LTD."
+        },
+        {
+          "title": "التعاريف",
+          "body": "بريديرا تعني المنصة والتكنولوجيا المتاحة؛ المؤسسة الشريكة تعني المؤسسة التي تقدم الطلبات أو الخدمات ذات الصلة؛ أمر الدين يعني دين بطاقة الائتمان الحقيقي أو أمر الأصول الائتمانية ذات الصلة المقدم بموجب معايير المنصة؛ مزود رأس المال يعني مصدرًا مؤهلاً للتمويل قصير الأجل أو غيره من أشكال التمويل؛ رأس المال طويل الأجل يعني رأس المال المطابق للذمم المدينة طويلة الأجل؛ التسوية الرقمية تعني النقل أو التسوية أو التسجيل باستخدام USDT أو USDC أو أي أداة متوافقة أخرى مدعومة."
+        },
+        {
+          "title": "تحديد مواقع الخدمة وحدودها",
+          "body": "Bridyra هي عبارة عن منصة للتكنولوجيا المالية لتلقي الطلبات المؤسسية، ومراجعتها، وتوحيدها، وتصنيف المخاطر، ومطابقة السيولة، والتسوية الرقمية، وإدارة المستحقات طويلة الأجل. إنها ليست في الأساس خدمة اكتساب عملاء مباشرة لمستخدمي الديون الفردية ولا يتم تعريفها على أنها نموذج واحد من نظير إلى نظير. تختلف الأدوار والميزات القانونية حسب الاختصاص القضائي والترخيص والهيكل والعقد."
+        },
+        {
+          "title": "التوفر والحدود الإقليمية",
+          "body": "المنتجات والأوامر والتمويل وإدارة المستحقات وتسوية USDT/USDC ليست مضمونة في كل بلد. يجوز لنا تقييد الخدمات أو تعليقها أو إيقافها بناءً على الموقع أو القانون أو التراخيص أو سياسة المخاطر أو التكنولوجيا أو الترتيبات التجارية. يجب عليك التأكد من أن استخدامك قانوني."
+        },
+        {
+          "title": "الأهلية",
+          "body": "يجب عليك استيفاء متطلبات السن القانوني والأهلية، وألا يكون محظورًا بموجب القانون أو العقوبات، وتقديم معلومات حالية دقيقة، وإكمال متطلبات KYC/KYB، ومكافحة غسل الأموال، والعقوبات، ومصادر الأموال ومراجعات المخاطر، واستخدام الخدمات بشكل قانوني فقط. قد يتم تطبيق شروط إضافية."
+        },
+        {
+          "title": "الحسابات والأمن",
+          "body": "حافظ على بيانات الاعتماد والمصادقة الثنائية ومفاتيح API والمحافظ وعوامل الأمان الأخرى آمنة. لا تقم ببيع أو تأجير أو إقراض أو نقل أو إساءة استخدام حساب. قم بإخطار Bridyra على الفور بالتسوية المشتبه بها. قد نطلب المزيد من التحقق أو التأكيدات أو فترات الانتظار أو المراجعة البشرية."
+        },
+        {
+          "title": "الشراكات المؤسسية وأوامر الديون",
+          "body": "تتحمل المؤسسات الشريكة مسؤولية اكتساب العملاء والترخيص والسجلات والاتصالات والخدمة المتفق عليها. يجب أن يكون لديهم حقوق وتفويضات مشروعة. مراجعة Bridyra لا تلغي مسؤولياتهم القانونية أو التعاقدية."
+        },
+        {
+          "title": "المراجعة والتوحيد وتصنيف المخاطر",
+          "body": "يجوز لنا مراجعة الأصالة والهوية والقدرة على السداد والمخاطر والاكتمال وعوامل أخرى، ورفض أو تعليق أو طلب معلومات للطلبات التي تفشل في معاييرنا. ولا تعد المراجعة الأولية وعدًا بالتمويل أو معالجة الديون أو أداء السداد."
+        },
+        {
+          "title": "مطابقة ورأس المال متعدد المستويات",
+          "body": "قد تتم مطابقة الطلبات المؤهلة مع التمويل الأساسي أو المؤسسي أو غيره من التمويل المتوافق بناءً على المبلغ والمخاطر والمدة والتكلفة والتوافر والجودة والسيولة. نحن لا نضمن التمويل أو المطابقة الناجحة."
+        },
+        {
+          "title": "السيولة قصيرة الأجل والمستحقات طويلة الأجل",
+          "body": "قد تدعم الأموال قصيرة الأجل معالجة الديون بموجب شروط متفق عليها وتستقر بعد الانتهاء. يمكن إنشاء مستحقات جديدة طويلة الأجل بموجب اتفاقية رسمية وإدارتها بواسطة Bridyra والشركاء ورأس المال المناسب طويل الأجل."
+        },
+        {
+          "title": "معالجة الديون وإدارة المستحقات",
+          "body": "بعد المطابقة واستيفاء الشروط، يجوز للأموال معالجة الدين الأصلي أو أي ترتيب آخر متفق عليه. قد تحدد هياكل السداد الجديدة المبلغ الأصلي والمدة والرسوم والالتزامات. قد تتضمن الخدمة المستمرة التتبع والدعم والمراقبة والمحاسبة ومعالجة الاستثناءات."
+        },
+        {
+          "title": "التسوية الرقمية USDT/USDC",
+          "body": "قد يدعم USDT وUSDC التسوية المستمرة عبر المناطق والتي يمكن تتبعها. تؤدي الأصول الرقمية دورًا تسوية ولا تغير الطابع القانوني للدين الأساسي أو المستحق. قد يتم تغيير الأصول والشبكات والمحافظ المدعومة أو إيقافها مؤقتًا."
+        },
+        {
+          "title": "معاملات Blockchain وعناوين المحفظة",
+          "body": "معاملات Blockchain بشكل عام لا رجعة فيها. تحقق من الأصل والشبكة والعنوان والمذكرة/العلامة والمبلغ قبل الإرسال. قد تكون الخسائر الناجمة عن التفاصيل الخاطئة أو الأصول غير المدعومة أو المفاتيح المفقودة أو محافظ الطرف الثالث غير قابلة للاسترداد. قد تؤثر أحداث الشبكة والحضانة والعقود الذكية على التوقيت."
+        },
+        {
+          "title": "الرسوم والتكاليف",
+          "body": "قد يتم تطبيق رسوم الخدمة والمنصة والتسوية والشبكة والسحب وإدارة الأصول والرسوم المؤسسية بموجب الاتفاقية ذات الصلة. تظهر الأسعار والقواعد والخصومات والتوقيت في الخدمة أو تأكيد الطلب أو القواعد المعمول بها وقد تتغير مستقبليًا بإشعار معقول."
+        },
+        {
+          "title": "العوائد والتعويضات والأمثلة",
+          "body": "تعتبر نماذج الأعمال والتكاليف والنطاقات والنتائج التاريخية وعمليات المحاكاة والأمثلة توضيحية ما لم يتم الاتفاق عليها صراحة. فهي ليست عوائد ثابتة أو مضمونة، أو فوائد، أو وعود استثمارية، أو أسعار إقراض، أو ضمانات ربح، أو ضمانات أداء مستقبلي."
+        },
+        {
+          "title": "إقرارات المستخدم والتزاماته",
+          "body": "أنت تؤكد أن المعلومات والأموال قانونية ودقيقة، ويمكنك استخدام محافظك وحساباتك، وستحتفظ بالمعلومات محدثة وتتعاون مع المراجعات، وتفهم المخاطر، ولن تستخدم المنصة لأغراض غير قانونية أو احتيالية أو متعلقة بغسل الأموال أو تمويل الإرهاب أو التهرب من العقوبات."
+        },
+        {
+          "title": "السلوك المحظور",
+          "body": "لا تستخدم هويات أو أموالًا زائفة أو غير مصرح بها؛ التلاعب بالأوامر؛ تجاوز KYC أو مكافحة غسل الأموال أو الحدود أو الضوابط أو القيود الإقليمية؛ مهاجمة الأنظمة أو كشطها أو إجراء هندسة عكسية لها أو تعطيلها؛ استغلال نقاط الضعف؛ انتهاك الحقوق؛ أو الانخراط في سلوك ضار بشكل معقول للمستخدمين أو المؤسسات أو سلامة السوق أو السمعة أو الأمن."
+        },
+        {
+          "title": "الكشف عن المخاطر",
+          "body": "تتضمن المشاركة مخاطر الائتمان والسيولة والمصطلحات والأصول الرقمية والعملات المستقرة والمخاطر التنظيمية والتشغيلية والتكنولوجية والأطراف الثالثة والسوقية والاقتصادية. قد يكون الاسترداد أقل من التوقعات وقد تتأخر المطابقة أو النقل أو إعادة التمويل أو الخروج أو التسوية أو تكون غير متاحة."
+        },
+        {
+          "title": "قيود الحساب والتحقيقات",
+          "body": "بالنسبة للأمان، أو الاحتيال، أو مكافحة غسل الأموال، أو العقوبات، أو مصدر الأموال، أو المخاطر القانونية، أو الاستحواذ، أو النشاط غير الطبيعي، أو مخاطر الشروط، يجوز لنا طلب معلومات، أو تأخير أو رفض المعاملات، أو تقييد الميزات، أو تعليق الطلبات، أو تعليق النشاط للمراجعة، أو إبلاغ السلطات، أو تعليق أو إنهاء حساب عندما يكون ذلك قانونيًا."
+        },
+        {
+          "title": "خدمات الطرف الثالث",
+          "body": "قد تؤثر المؤسسات الشريكة والبنوك ومصدرو العملات المستقرة والشبكات والمحافظ وKYC/AML والسحابة ومقدمو خدمات الدفع والأمن على التوفر والقواعد والامتثال. قد يتم تطبيق الشروط والسياسات الخاصة بهم."
+        },
+        {
+          "title": "الملكية الفكرية",
+          "body": "أسماء Bridyra والعلامات والشعارات والمواقع الإلكترونية والتطبيقات والواجهات والبرامج والتعليمات البرمجية والخوارزميات وقواعد البيانات والنصوص والرسومات والفيديو والمستندات مملوكة لـ Bridyra أو أصحابها. الاستخدام محدود وقابل للإلغاء وغير حصري ما لم ينص على ذلك صراحة."
+        },
+        {
+          "title": "التغييرات والصيانة والانقطاع",
+          "body": "يجوز لنا تعديل الخدمات أو إضافتها أو تقييدها أو تعليقها أو إيقافها لأسباب أمنية أو تقنية أو قانونية أو تنظيمية أو تتعلق بالمخاطر أو السوق أو لأسباب تجارية، وقد نقوم بإجراء صيانة أو ترحيل أو إصلاحات طارئة."
+        },
+        {
+          "title": "لا توجد مشورة مالية أو استثمارية أو ضريبية أو قانونية",
+          "body": "يعد موقع الويب والورقة البيضاء والأبحاث والبيانات والرسوم البيانية وأوصاف المنتجات ومعلومات المخاطر معلوماتية ولا تشكل نصيحة مهنية أو إقراض أو التزامات أو ضمانات لشراء المستحقات. الحصول على مشورة مستقلة."
+        },
+        {
+          "title": "الإقرارات وحدود الضمان",
+          "body": "إلى الحد الأقصى الذي يسمح به القانون، يتم توفير الخدمات حسب توفرها. نحن لا نضمن التشغيل الخالي من الأخطاء أو دون انقطاع أو الآمن تمامًا أو المطابقة الناجحة أو معالجة الديون أو الاسترداد أو توفر الشبكة. تبقى الحقوق القانونية غير القابلة للاستثناء."
+        },
+        {
+          "title": "حدود المسؤولية",
+          "body": "إلى الحد الأقصى الذي يسمح به القانون، لا تتحمل Bridyra مسؤولية الخسارة غير المباشرة أو العرضية أو الخاصة أو العقابية أو التبعية الناجمة عن السوق أو الائتمان أو الطرف الثالث أو blockchain أو العملة المستقرة أو المستخدم أو القوة القاهرة أو الأحداث التنظيمية الخارجة عن السيطرة المعقولة."
+        },
+        {
+          "title": "التعويض",
+          "body": "عندما يكون ذلك قانونيًا، فأنت مسؤول عن الخسائر أو التكاليف أو المطالبات أو الالتزامات المعقولة الناجمة عن خرقك أو سلوكك غير القانوني أو الاحتيال أو سوء الاستخدام أو انتهاك حقوق الطرف الثالث، مع مراعاة حماية المستهلك غير القابلة للتحويل."
+        },
+        {
+          "title": "قوة قاهرة",
+          "body": "لا يتحمل أي طرف مسؤولية التأخير أو الفشل الناجم بشكل مباشر عن أحداث خارجة عن السيطرة المعقولة، بما في ذلك الكوارث أو الحروب أو الإجراءات الحكومية أو العقوبات أو الهجمات الإلكترونية الكبرى أو انقطاع التيار الكهربائي أو فشل blockchain أو البنية التحتية المالية، بشرط اتخاذ إجراءات تخفيف معقولة."
+        },
+        {
+          "title": "إنهاء وإغلاق الحساب",
+          "body": "يمكنك طلب الإغلاق من خلال العملية المتاحة، مع مراعاة المعاملات غير المستقرة والالتزامات المستمرة. قد تقوم Bridyra بتقييد أو تعليق أو إنهاء الخدمة بسبب الانتهاك أو المخاطر أو القانون أو الأمن أو الاحتيال أو العقوبات أو عدم النشاط أو وقف الأعمال. الالتزامات المستحقة تبقى على قيد الحياة."
+        },
+        {
+          "title": "الإخطارات والاتصالات الإلكترونية",
+          "body": "أنت توافق على أنه يجوز استخدام إشعارات الحساب وإعلانات موقع الويب/التطبيق/H5 والبريد الإلكتروني والرسائل النصية القصيرة وطرق الاتصال الأخرى المقدمة للخدمة والمعاملات والأمن والامتثال والإشعارات القانونية. قد يكون للإشعارات والتوقيعات الإلكترونية أثر كتابي عندما يكون ذلك قانونيًا."
+        },
+        {
+          "title": "خصوصية",
+          "body": "تخضع معالجة المعلومات الشخصية لسياسة خصوصية Bridyra، والتي تشكل جزءًا مهمًا من هذه الشروط."
+        },
+        {
+          "title": "القانون الحاكم والمنازعات",
+          "body": "ما لم ينص القانون الإلزامي على خلاف ذلك، تخضع هذه الشروط بشكل أساسي لقوانين فيكتوريا وكومنولث أستراليا. ينبغي للأطراف أولاً أن تسعى إلى التوصل إلى حل بحسن نية من خلال دعم بريديرا؛ يجوز متابعة النزاعات التي لم يتم حلها بموجب القانون المعمول به واتفاقيات الخدمة والآلية القانونية النهائية."
+        },
+        {
+          "title": "مصطلحات عامة",
+          "body": "تشكل هذه الشروط وسياسة الخصوصية وشروط الطلب والإفصاح عن المخاطر والاتفاقيات المحددة الاتفاقية الخاصة بالموضوع ذي الصلة. تسود اتفاقيات محددة بشكل عام. يتم قطع الأحكام غير الصالحة، ولا يعتبر التأخير تنازلاً، وتتطلب عمليات النقل الموافقة باستثناء خلافة الأعمال القانونية. قد يتم إخطار التحديثات وستذكر إصدارات اللغة لغة التحكم."
+        },
+        {
+          "title": "اتصل بنا",
+          "body": "للأسئلة حول هذه الشروط، اتصل بـ business@bridyra.com."
+        }
+      ]
+    }
+  },
+  "fr-FR": {
+    "privacy": {
+      "title": "politique de confidentialité",
+      "intro": "Cette page présente la politique de confidentialité de Bridyra.",
+      "sections": [
+        {
+          "title": "Portée et acceptation",
+          "body": "Cette politique de confidentialité explique comment BRIDYRA PTY LTD (Bridyra, nous, notre ou la Plateforme) collecte, utilise, stocke, partage, transfère et protège les informations personnelles lorsque vous accédez ou utilisez notre site Web, nos applications, nos pages H5, nos systèmes de compte, nos interfaces institutionnelles, nos fonctionnalités de règlement numérique et nos services associés. Elle s'applique aux utilisateurs, aux apporteurs de capitaux, aux interlocuteurs institutionnels, aux administrateurs, aux bénéficiaires effectifs et aux mandataires. En utilisant les Services, vous confirmez que vous avez lu et compris cette Politique. Lorsqu’un consentement séparé est requis, nous l’obtiendrons."
+        },
+        {
+          "title": "Notre rôle en tant que sous-traitant",
+          "body": "En fonction de la relation, Bridyra peut agir en tant que responsable du traitement indépendant ou en tant que prestataire de services traitant des informations sur instruction d’une institution. Pour les données relatives aux créances institutionnelles, les responsabilités, les bases juridiques, les chaînes d'autorisation et les obligations de sécurité sont régies par le droit applicable et l'accord correspondant."
+        },
+        {
+          "title": "Frontières commerciales et sources d’information",
+          "body": "Bridyra reçoit de véritables ordres de créance par l'intermédiaire d'institutions partenaires. Les partenaires gèrent généralement le contact client, la collecte de documents, l'examen préliminaire, l'autorisation et une partie du service continu ; Bridyra effectue la revue des commandes, la normalisation, la hiérarchisation des risques, l'appariement des capitaux, le règlement numérique et la gestion des créances à long terme. Les informations peuvent provenir de vous, de partenaires, de fournisseurs KYC/KYB et AML, de sources et registres publics, de régulateurs, de listes de sanctions et de systèmes qui génèrent des journaux d'appareils, de transactions et d'utilisation."
+        },
+        {
+          "title": "Informations que nous collectons",
+          "body": "Nous pouvons collecter des informations d'identité et de compte ; documents d'identité et données de vérification ou de vivacité lorsque cela est licite ; résidence fiscale et profession; un justificatif de domicile, la source des fonds et du patrimoine ; données sur la société, l'administrateur, l'actionnaire, l'ayant droit économique et les autorisations ; sanctions, PEP, fraude et résultats des risques ; informations sur les ordres de dette, le crédit, le remboursement et le service ; soldes, dépôts, retraits, données de règlement, de portefeuille, de réseau, de hachage de transaction et de confirmation ; IP, appareil, navigateur, langue, fuseau horaire, cookie, SDK, journaux d'accès et d'erreurs ; et les tickets d'assistance, les e-mails, les chats, les appels et les fichiers soumis lorsque cela est légal."
+        },
+        {
+          "title": "Comment nous utilisons les informations",
+          "body": "Avec une base légale, contractuelle ou légitime appropriée, ou un consentement si nécessaire, nous utilisons les informations pour créer et vérifier des comptes ; effectuer des contrôles KYC, KYB, AML, sanctions et fraude ; recevoir et gérer les ordres de dette institutionnelle ; évaluer le crédit, les risques et l’intégrité des commandes ; faire correspondre le capital et les commandes ; assurer le règlement et la gestion des créances ; traiter les transactions et les frais ; fournir une assistance et des notifications ; protéger les utilisateurs et la Plateforme ; améliorer les produits et les modèles ; effectuer des travaux d'audit, de fiscalité, de réglementation et de contentieux ; se conformer aux demandes légales ; et envoyer des informations sur le produit ou la marque lorsque cela est autorisé."
+        },
+        {
+          "title": "KYC, AML et dépistage",
+          "body": "Nous pouvons exiger une vérification de l’identité ou de l’entreprise, des vérifications de la source des fonds, des sanctions et des contrôles PEP, des contrôles des risques liés au portefeuille et une surveillance des transactions. Nous pouvons faire appel à des prestataires spécialisés. Le refus des informations requises par la loi ou notre politique de risques peut empêcher ou suspendre certains Services."
+        },
+        {
+          "title": "Analyse automatisée et évaluation des risques",
+          "body": "Les règles, algorithmes, modèles statistiques, intelligence artificielle et autres outils automatisés peuvent analyser l'identité, l'activité du compte, les ordres de dette, les attributs de crédit, les fonds et les transactions à des fins de contrôle d'authenticité, de hiérarchisation des risques, de correspondance, de détection de fraude et de blanchiment d'argent, ou de décisions nécessitant un examen humain. Lorsque la loi prévoit le droit de contester une décision importante uniquement automatisée, vous pouvez demander un examen humain via les coordonnées ci-dessous."
+        },
+        {
+          "title": "Partage et divulgation",
+          "body": "Nous ne vendons pas d’informations personnelles comme modèle commercial. Sous réserve de finalités licites et de minimisation des données, nous pouvons partager les informations nécessaires avec des institutions partenaires ; Fournisseurs KYC, AML, blockchain, cloud, paiement, portefeuille, sécurité, audit, juridique et support ; participants au capital et aux créances ; et des conseillers professionnels ou parties prenantes à une transaction dans le cadre d'un financement, d'une restructuration, d'une fusion, d'une acquisition ou d'une vente d'actifs. Les données d'identité seront limitées, anonymisées ou divulguées uniquement lorsque cela est nécessaire et lorsque cela est possible."
+        },
+        {
+          "title": "Virements internationaux",
+          "body": "Les informations peuvent être traitées ou stockées en Australie et dans d'autres pays prenant en charge la technologie, la conformité, les paiements, les services cloud ou les partenariats institutionnels. Lorsque cela est nécessaire, nous utilisons des garanties contractuelles, des contrôles d'accès, le cryptage, la minimisation et l'examen des fournisseurs. Des dispositions spécifiques pourront être affinées à mesure que les systèmes et les fournisseurs seront finalisés."
+        },
+        {
+          "title": "Blockchain et données du grand livre public",
+          "body": "L'USDT, l'USDC et les réseaux associés peuvent enregistrer les adresses de portefeuille, les hachages de transactions, les montants, les réseaux, les hauteurs et les heures de bloc sur des registres publics ou semi-publics. Les enregistrements confirmés peuvent être permanents, publics et immuables ; Bridyra ne peut pas supprimer les données écrites sur des réseaux tiers. Ne placez pas d’informations sensibles inutiles dans un mémo ou un champ public."
+        },
+        {
+          "title": "Conservation des données",
+          "body": "Nous ne conservons les informations que le temps nécessaire aux fins de leur collecte, aux contrats, aux obligations légales et réglementaires, à la gestion des risques, à l'audit, aux litiges et aux intérêts légitimes. La fermeture d'un compte ne supprime pas immédiatement les enregistrements KYC, AML, transaction, ordre de dette, contrat ou réglementation, et les données du grand livre public sont hors de notre contrôle."
+        },
+        {
+          "title": "Sécurité des informations",
+          "body": "Nous utilisons des mesures de protection techniques et organisationnelles raisonnables, adaptées à notre échelle et à nos risques, notamment le cryptage, le stockage sécurisé, l'authentification, la 2FA, la vérification des transactions, l'accès avec le moindre privilège, les journaux d'audit, la surveillance, les sauvegardes, la récupération, la gestion des vulnérabilités et les évaluations des fournisseurs. Aucun système Internet, financier ou blockchain n’est absolument sécurisé."
+        },
+        {
+          "title": "Cookies et technologies similaires",
+          "body": "Les sites Web, applications et pages H5 peuvent utiliser des cookies, des SDK, du stockage local et des technologies similaires pour la connexion, la sécurité, les préférences, les performances, le dépannage, la prévention de la fraude et l'amélioration du service. Si nécessaire, des choix sont proposés avant que des technologies d’analyse ou de publicité non essentielles ne soient utilisées."
+        },
+        {
+          "title": "Commercialisation et avis",
+          "body": "Les avis de service, de transaction, de sécurité, de conformité et de mise à jour des conditions sont des communications nécessaires et ne peuvent pas être complètement désactivés. Pour le marketing non essentiel, nous proposons des contrôles de désabonnement ou de préférences si nécessaire."
+        },
+        {
+          "title": "Vos droits sur les données",
+          "body": "En fonction de la législation locale, vous pouvez demander l'accès, une copie, la correction, la suppression, la restriction, l'objection, la portabilité, le retrait du consentement, l'examen humain d'une décision automatisée ou déposer une plainte auprès d'un régulateur compétent. Les droits ne sont pas absolus et peuvent être limités par des obligations AML, réglementaires, de conservation, contractuelles, de litige, de prévention de la fraude ou de sécurité. Nous pouvons vérifier votre identité avant de répondre."
+        },
+        {
+          "title": "Enfants",
+          "body": "Nos services financiers et d’actifs numériques ne sont pas destinés aux personnes n’ayant pas atteint l’âge légal applicable ou incapables de conclure un contrat. Sauf disposition contraire de la loi ou d'un produit spécifique, les utilisateurs doivent avoir au moins 18 ans. Nous pouvons restreindre ou fermer l'accès lorsque les conditions d'âge ne sont pas remplies."
+        },
+        {
+          "title": "Services tiers",
+          "body": "Les liens ou connexions vers des services d’identité, de portefeuille, de blockchain, de paiement, financiers, cloud et autres services tiers sont régis par les propres politiques et conditions de confidentialité de ces fournisseurs lorsqu’ils déterminent indépendamment le traitement."
+        },
+        {
+          "title": "Plaintes et régulateurs",
+          "body": "Contactez d'abord business@bridyra.com avec suffisamment d'informations pour identifier le compte et le problème. Nous enquêterons et répondrons dans un délai raisonnable. Vous pouvez également porter plainte auprès d'une autorité de protection des données ou de réglementation appropriée lorsque la loi le permet."
+        },
+        {
+          "title": "Mises à jour des politiques",
+          "body": "Nous pouvons mettre à jour cette politique pour des changements juridiques, réglementaires, de produits, de technologie, de sécurité, commerciaux ou de partenariat. Les changements importants peuvent être notifiés via le site Web, l'application, H5, les avis de compte ou par courrier électronique. La dernière version affichera sa date d'entrée en vigueur."
+        },
+        {
+          "title": "Contactez-nous",
+          "body": "Pour des questions sur la confidentialité ou des demandes de droits, contactez Bridyra à business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "intro": "Cette page définit les conditions d'utilisation de Bridyra.",
+      "sections": [
+        {
+          "title": "Acceptation",
+          "body": "Les présentes Conditions régissent votre accès et votre utilisation des sites Web, applications, pages H5, comptes, interfaces institutionnelles, systèmes de commande, règlements numériques et services associés de Bridyra. Créer un compte, accepter, signer des documents, accéder ou utiliser les Services signifie que vous acceptez. Les accords spécifiques prévalent sur les présentes Conditions pour le même sujet."
+        },
+        {
+          "title": "Entreprise",
+          "body": "Les Services sont exploités par BRIDYRA PTY LTD."
+        },
+        {
+          "title": "Définitions",
+          "body": "Bridyra désigne la Plateforme et la technologie disponible ; Institution partenaire désigne une institution fournissant des commandes ou des services connexes ; Ordre de dette désigne une véritable dette de carte de crédit ou un ordre d'actifs de crédit associé soumis conformément aux normes de la plateforme ; Fournisseur de capital désigne une source éligible de financement à court terme ou autre ; Le capital à long terme désigne le capital correspondant aux créances à long terme ; Le règlement numérique signifie le transfert, le règlement ou l'enregistrement à l'aide de l'USDT, de l'USDC ou d'un autre outil conforme pris en charge."
+        },
+        {
+          "title": "Positionnement et limites du service",
+          "body": "Bridyra est une plateforme de technologie financière pour la prise d'ordres institutionnels, l'examen, la normalisation, la hiérarchisation des risques, l'appariement des liquidités, le règlement numérique et la gestion des créances à long terme. Il ne s’agit pas principalement d’un service d’acquisition directe de clients pour les utilisateurs individuels de la dette et n’est pas défini comme un modèle peer-to-peer unique. Les rôles et caractéristiques juridiques varient selon la juridiction, la licence, la structure et le contrat."
+        },
+        {
+          "title": "Disponibilité et limites régionales",
+          "body": "Les produits, les commandes, le financement, la gestion des créances et le règlement USDT/USDC ne sont pas garantis dans tous les pays. Nous pouvons restreindre, suspendre ou arrêter les Services en fonction du lieu, de la loi, des licences, de la politique de risque, de la technologie ou d'accords commerciaux. Vous devez vous assurer que votre utilisation est légale."
+        },
+        {
+          "title": "Admissibilité",
+          "body": "Vous devez répondre aux exigences légales en matière d'âge et de capacité, ne pas être interdit par la loi ou les sanctions, fournir des informations actuelles et exactes, compléter les examens KYC/KYB, AML, sanctions, sources de fonds et risques requis, et utiliser les Services uniquement légalement. Des conditions supplémentaires peuvent s'appliquer."
+        },
+        {
+          "title": "Comptes et sécurité",
+          "body": "Protégez les informations d'identification, 2FA, les clés API, les portefeuilles et autres facteurs de sécurité. Ne vendez pas, ne louez pas, ne prêtez pas, ne transférez pas et n’utilisez pas abusivement un compte. Informez immédiatement Bridyra de toute compromission suspectée. Nous pouvons exiger une vérification supplémentaire, des confirmations, des périodes d'attente ou un examen humain."
+        },
+        {
+          "title": "Partenariats institutionnels et ordonnances de dette",
+          "body": "Les institutions partenaires sont responsables de l'acquisition de clients, de l'autorisation, des enregistrements, des communications et des services convenus. Ils doivent disposer de droits et d'autorisations légaux. L'examen de Bridyra ne supprime pas leurs responsabilités légales ou contractuelles."
+        },
+        {
+          "title": "Révision, normalisation et hiérarchisation des risques",
+          "body": "Nous pouvons examiner l'authenticité, l'identité, la capacité de remboursement, le risque, l'exhaustivité et d'autres facteurs, et rejeter, suspendre ou demander des informations pour les commandes qui ne respectent pas nos normes. L’examen initial ne constitue pas une promesse de financement, de traitement de la dette ou de performance de remboursement."
+        },
+        {
+          "title": "Capital de contrepartie et à plusieurs niveaux",
+          "body": "Les ordres éligibles peuvent être associés à un financement de plateforme, institutionnel ou autre financement conforme en fonction du montant, du risque, de la durée, du coût, de la disponibilité, de la qualité et de la liquidité. Nous ne garantissons pas le financement ou un jumelage réussi."
+        },
+        {
+          "title": "Liquidités à court terme et créances à long terme",
+          "body": "Les fonds à court terme peuvent soutenir le traitement de la dette dans des conditions convenues et être réglés une fois terminé. Une nouvelle créance à long terme peut être créée dans le cadre d'un accord formel et gérée par Bridyra, des partenaires et un capital à long terme approprié."
+        },
+        {
+          "title": "Traitement de la dette et gestion des créances",
+          "body": "Une fois l’appariement et les conditions remplies, les fonds peuvent traiter la dette initiale ou tout autre accord convenu. Les nouvelles structures de remboursement peuvent indiquer le principal, la durée, les frais et les obligations. Le service continu peut inclure le suivi, l’assistance, la surveillance, la comptabilité et la gestion des exceptions."
+        },
+        {
+          "title": "Règlement numérique USDT/USDC",
+          "body": "L'USDT et l'USDC peuvent prendre en charge le règlement interrégional, continu et traçable. Les actifs numériques jouent un rôle de règlement et ne modifient pas la nature juridique de la dette ou de la créance sous-jacente. Les actifs, réseaux et portefeuilles pris en charge peuvent être modifiés ou suspendus."
+        },
+        {
+          "title": "Transactions blockchain et adresses de portefeuille",
+          "body": "Les transactions blockchain sont généralement irréversibles. Vérifiez l'actif, le réseau, l'adresse, le mémo/tag et le montant avant l'envoi. Les pertes causées par des informations erronées, des actifs non pris en charge, des clés perdues ou des portefeuilles tiers peuvent être irrécupérables. Les événements liés au réseau, à la garde et aux contrats intelligents peuvent affecter le calendrier."
+        },
+        {
+          "title": "Honoraires et coûts",
+          "body": "Des frais de service, de plateforme, de règlement, de réseau, de retrait, de gestion d'actifs et institutionnels peuvent s'appliquer en vertu de l'accord concerné. Les tarifs, bases, déductions et délais sont indiqués dans le Service, la confirmation de commande ou les règles applicables et peuvent changer prospectivement avec un préavis raisonnable."
+        },
+        {
+          "title": "Retours, compensations et exemples",
+          "body": "Les modèles commerciaux, les coûts, les fourchettes, les résultats historiques, les simulations et les exemples sont donnés à titre indicatif, sauf accord exprès. Il ne s’agit pas de rendements, d’intérêts, de promesses d’investissement, de taux d’emprunt, de garanties de bénéfices ou de garanties de performances futures fixes ou garanties."
+        },
+        {
+          "title": "Représentations et obligations des utilisateurs",
+          "body": "Vous confirmez que les informations et les fonds sont licites et exacts, que vous pouvez utiliser vos portefeuilles et vos comptes, que vous tiendrez les informations à jour et coopérerez aux examens, que vous comprenez les risques et que vous n'utiliserez pas la Plateforme à des fins illégales, frauduleuses, de blanchiment d'argent, de financement du terrorisme ou d'évasion des sanctions."
+        },
+        {
+          "title": "Comportement interdit",
+          "body": "N'utilisez pas d'identités ou de fonds faux ou non autorisés ; manipuler les commandes ; contourner KYC, AML, limites, contrôles ou restrictions régionales ; attaquer, supprimer, procéder à une ingénierie inverse ou perturber les systèmes ; exploiter les vulnérabilités ; porter atteinte aux droits ; ou adopter une conduite raisonnablement préjudiciable aux utilisateurs, aux institutions, à l'intégrité du marché, à la réputation ou à la sécurité."
+        },
+        {
+          "title": "Divulgation des risques",
+          "body": "La participation implique des risques de crédit, de liquidité et de durée, d’actifs numériques et de stablecoin, réglementaires, opérationnels, technologiques, de tiers, de marché et économiques. La reprise peut être inférieure aux attentes et l'appariement, le transfert, le refinancement, la sortie ou le règlement peuvent être retardés ou indisponibles."
+        },
+        {
+          "title": "Restrictions de compte et enquêtes",
+          "body": "Pour les risques liés à la sécurité, à la fraude, à la lutte contre le blanchiment d'argent, aux sanctions, à l'origine des fonds, aux risques juridiques, aux rachats, aux activités anormales ou aux conditions, nous pouvons demander des informations, retarder ou rejeter des transactions, limiter les fonctionnalités, suspendre les commandes, suspendre l'activité pour examen, signaler aux autorités ou suspendre ou résilier un compte lorsque cela est légal."
+        },
+        {
+          "title": "Services tiers",
+          "body": "Les institutions partenaires, les banques, les émetteurs de stablecoins, les réseaux, les portefeuilles, les fournisseurs de KYC/AML, de cloud, de paiement et de sécurité peuvent affecter la disponibilité, les règles et la conformité. Leurs propres conditions et politiques peuvent s’appliquer."
+        },
+        {
+          "title": "Propriété intellectuelle",
+          "body": "Les noms, marques, logos, sites Web, applications, interfaces, logiciels, codes, algorithmes, bases de données, textes, graphiques, vidéos et documents de Bridyra appartiennent à Bridyra ou à leurs propriétaires. L'utilisation est limitée, révocable et non exclusive sauf indication expresse."
+        },
+        {
+          "title": "Modifications, maintenance et interruption",
+          "body": "Nous pouvons modifier, ajouter, restreindre, suspendre ou arrêter les Services pour des raisons de sécurité, technologiques, juridiques, réglementaires, de risque, de marché ou commerciales et pouvons effectuer des maintenances, des migrations ou des correctifs d'urgence."
+        },
+        {
+          "title": "Aucun conseil financier, d’investissement, fiscal ou juridique",
+          "body": "Le site Web, le livre blanc, les recherches, les données, les graphiques, les descriptions de produits et les informations sur les risques sont fournis à titre informatif et ne constituent pas des conseils professionnels, des engagements de prêt ou d'achat de créances, ni des garanties. Obtenez des conseils indépendants."
+        },
+        {
+          "title": "Représentations et limites de garantie",
+          "body": "Dans la mesure permise par la loi, les Services sont fournis selon leur disponibilité. Nous ne garantissons pas un fonctionnement sans erreur, ininterrompu ou absolument sécurisé, un rapprochement réussi, un traitement des dettes, un recouvrement ou la disponibilité du réseau. Les droits statutaires non exclusifs demeurent."
+        },
+        {
+          "title": "Limitation de responsabilité",
+          "body": "Dans toute la mesure permise par la loi, Bridyra n'est pas responsable des pertes indirectes, accessoires, spéciales, punitives ou consécutives causées par des événements de marché, de crédit, de tiers, de blockchain, de stablecoin, d'utilisateur, de force majeure ou de réglementation échappant à tout contrôle raisonnable."
+        },
+        {
+          "title": "Indemnité",
+          "body": "Lorsque cela est légal, vous êtes responsable des pertes, coûts, réclamations ou responsabilités raisonnables causés par votre violation, conduite illégale, fraude, utilisation abusive ou violation des droits de tiers, sous réserve des protections non transférables des consommateurs."
+        },
+        {
+          "title": "Force majeure",
+          "body": "Une partie n’est pas responsable des retards ou des défaillances directement causés par des événements échappant à tout contrôle raisonnable, notamment les catastrophes, les guerres, les actions gouvernementales, les sanctions, les cyberattaques majeures, les pannes, la blockchain ou les défaillances de l’infrastructure financière, à condition que des mesures d’atténuation raisonnables soient prises."
+        },
+        {
+          "title": "Résiliation et clôture du compte",
+          "body": "Vous pouvez demander la clôture via le processus disponible, sous réserve des transactions non réglées et des obligations continues. Bridyra peut restreindre, suspendre ou résilier son adhésion pour violation, risque, loi, sécurité, fraude, sanctions, inactivité ou cessation d'activité. Les obligations accumulées survivent."
+        },
+        {
+          "title": "Avis et communications électroniques",
+          "body": "Vous acceptez que les avis de compte, les annonces sur le site Web/l'application/H5, les e-mails, les SMS et les autres méthodes de contact fournies puissent être utilisés à des fins de service, de transaction, de sécurité, de conformité et de mentions légales. Les notifications et signatures électroniques peuvent avoir un effet écrit lorsque cela est légal."
+        },
+        {
+          "title": "Confidentialité",
+          "body": "Le traitement des informations personnelles est régi par la politique de confidentialité de Bridyra, qui constitue une partie importante des présentes conditions."
+        },
+        {
+          "title": "Droit applicable et litiges",
+          "body": "Sauf disposition contraire d’une loi impérative, les présentes Conditions sont principalement régies par les lois de Victoria et du Commonwealth d’Australie. Les parties doivent d’abord rechercher une résolution de bonne foi grâce au soutien de Bridyra ; les litiges non résolus peuvent être poursuivis en vertu de la loi applicable, des accords de service et du mécanisme juridique final."
+        },
+        {
+          "title": "Conditions générales",
+          "body": "Les présentes conditions, la politique de confidentialité, les conditions de commande, les informations sur les risques et les accords spécifiques constituent l'accord pour le sujet concerné. Des accords spécifiques prévalent généralement. Les dispositions invalides sont supprimées, le retard ne constitue pas une renonciation et les transferts nécessitent un consentement, sauf en cas de succession légale d'entreprise. Les mises à jour peuvent être notifiées et les versions linguistiques indiqueront la langue de contrôle."
+        },
+        {
+          "title": "Contactez-nous",
+          "body": "Pour toute question concernant ces Conditions, contactez business@bridyra.com."
+        }
+      ]
+    }
+  },
+  "pt-BR": {
+    "privacy": {
+      "title": "política de Privacidade",
+      "intro": "Esta página define a Política de Privacidade da Bridyra.",
+      "sections": [
+        {
+          "title": "Escopo e aceitação",
+          "body": "Esta Política de Privacidade explica como a BRIDYRA PTY LTD (Bridyra, nós, nós ou a Plataforma) coleta, usa, armazena, compartilha, transfere e protege informações pessoais quando você acessa ou usa nosso site, aplicativos, páginas H5, sistemas de contas, interfaces institucionais, recursos de liquidação digital e serviços relacionados. Aplica-se a utilizadores, fornecedores de capital, contactos institucionais, diretores, beneficiários efetivos e representantes autorizados. Ao utilizar os Serviços, você confirma que leu e compreendeu esta Política. Quando for necessário consentimento separado, nós o obteremos."
+        },
+        {
+          "title": "Nosso papel como processador de dados",
+          "body": "Dependendo do relacionamento, a Bridyra pode atuar como controladora independente ou como prestadora de serviços, processando informações de acordo com as instruções de uma instituição. Para dados de ordens de dívida institucionais, as responsabilidades, as bases legais, as cadeias de autorização e os deveres de segurança são regidos pela lei aplicável e pelo acordo relevante."
+        },
+        {
+          "title": "Limites de negócios e fontes de informação",
+          "body": "Bridyra recebe ordens de dívida genuínas através de instituições parceiras. Os parceiros geralmente cuidam do contato com o cliente, coleta de documentos, revisão preliminar, autorização e partes do serviço contínuo; A Bridyra realiza revisão de pedidos, padronização, classificação de riscos, correspondência de capital, liquidação digital e gestão de contas a receber de longo prazo. As informações podem vir de você, parceiros, provedores KYC/KYB e AML, fontes públicas e livros contábeis, reguladores, listas de sanções e sistemas que geram registros de dispositivos, transações e uso."
+        },
+        {
+          "title": "Informações que coletamos",
+          "body": "Poderemos coletar dados de identidade e de conta; documentos de identidade e dados de verificação ou de vida quando legais; residência fiscal e ocupação; comprovante de endereço, fonte de recursos e patrimônio; dados da empresa, diretor, acionista, beneficiário e autorização; sanções, PEP, fraude e resultados de risco; informações sobre ordem de dívida, crédito, reembolso e serviço; saldos, depósitos, saques, liquidação, carteira, rede, hash de transação e dados de confirmação; IP, dispositivo, navegador, idioma, fuso horário, cookie, SDK, logs de acesso e erros; e suporte a tickets, e-mails, chats, chamadas e arquivos enviados quando for legal."
+        },
+        {
+          "title": "Como usamos as informações",
+          "body": "Com uma base legal, contratual ou legítima apropriada, ou consentimento quando necessário, utilizamos informações para criar e verificar contas; realizar verificações de KYC, KYB, AML, sanções e fraude; receber e gerenciar ordens de dívida institucional; avaliar crédito, risco e integridade de pedidos; combinar capital e pedidos; fornecer gerenciamento de liquidação e contas a receber; processar transações e taxas; fornecer suporte e avisos; proteger os usuários e a Plataforma; melhorar produtos e modelos; realizar trabalhos de auditoria, fiscais, regulatórios e de disputas; cumprir solicitações legais; e enviar informações sobre produtos ou marcas quando permitido."
+        },
+        {
+          "title": "KYC, AML e triagem",
+          "body": "Podemos exigir verificação de identidade ou comercial, verificações da origem dos fundos, sanções e triagem PEP, triagem de risco de carteira e monitoramento de transações. Podemos usar fornecedores especializados. A recusa de informações exigidas por lei ou pela nossa política de risco pode impedir ou suspender alguns Serviços."
+        },
+        {
+          "title": "Análise automatizada e avaliação de risco",
+          "body": "Regras, algoritmos, modelos estatísticos, inteligência artificial e outras ferramentas automatizadas podem analisar identidade, atividade de conta, ordens de dívida, atributos de crédito, fundos e transações para verificações de autenticidade, níveis de risco, correspondência, detecção de fraude e AML, ou decisões que exigem revisão humana. Quando a lei prevê o direito de contestar uma decisão significativa exclusivamente automatizada, você pode solicitar uma revisão humana através dos dados de contato abaixo."
+        },
+        {
+          "title": "Compartilhamento e divulgação",
+          "body": "Não vendemos informações pessoais como modelo de negócio. Sujeito à finalidade legal e à minimização de dados, poderemos compartilhar as informações necessárias com instituições parceiras; KYC, AML, blockchain, nuvem, pagamento, carteira, segurança, auditoria, provedores jurídicos e de suporte; participantes de capital e recebíveis; e consultores profissionais ou partes em transações em financiamento, reestruturação, fusão, aquisição ou venda de ativos. Os dados de identidade serão limitados, desidentificados ou divulgados apenas quando necessário, quando viável."
+        },
+        {
+          "title": "Transferências internacionais",
+          "body": "As informações podem ser processadas ou armazenadas na Austrália e em outros países que oferecem suporte a tecnologia, conformidade, pagamentos, serviços em nuvem ou parcerias institucionais. Quando necessário, utilizamos salvaguardas contratuais, controles de acesso, criptografia, minimização e revisão de fornecedores. Acordos específicos podem ser refinados à medida que os sistemas e os fornecedores são finalizados."
+        },
+        {
+          "title": "Dados de blockchain e de livro-razão público",
+          "body": "USDT, USDC e redes relacionadas podem registrar endereços de carteiras, hashes de transações, valores, redes, alturas de blocos e horários em livros-razão públicos ou semipúblicos. Os registros confirmados podem ser permanentes, públicos e imutáveis; Bridyra não pode excluir dados gravados em redes de terceiros. Não coloque informações confidenciais desnecessárias em um memorando ou campo público."
+        },
+        {
+          "title": "Retenção de dados",
+          "body": "Retemos informações apenas enquanto for necessário para efeitos de recolha, contratos, deveres legais e regulamentares, gestão de riscos, auditoria, litígios e interesses legítimos. O encerramento de uma conta não exclui imediatamente registros KYC, AML, transações, ordens de dívida, contratos ou regulatórios, e os dados do livro-razão público estão fora do nosso controle."
+        },
+        {
+          "title": "Segurança da informação",
+          "body": "Utilizamos salvaguardas técnicas e organizacionais razoáveis ​​e adequadas à nossa escala e riscos, incluindo criptografia, armazenamento seguro, autenticação, 2FA, verificação de transações, acesso com privilégios mínimos, registros de auditoria, monitoramento, backups, recuperação, gerenciamento de vulnerabilidades e avaliações de fornecedores. Nenhum sistema de internet, financeiro ou blockchain é absolutamente seguro."
+        },
+        {
+          "title": "Cookies e tecnologias semelhantes",
+          "body": "Sites, aplicativos e páginas H5 podem usar cookies, SDKs, armazenamento local e tecnologias semelhantes para login, segurança, preferências, desempenho, solução de problemas, prevenção de fraudes e melhoria de serviços. Quando necessário, as opções são fornecidas antes de serem utilizadas tecnologias de análise ou publicidade não essenciais."
+        },
+        {
+          "title": "Marketing e avisos",
+          "body": "Notificações de serviço, transação, segurança, conformidade e atualização de termos são comunicações necessárias e não podem ser totalmente desativadas. Para marketing não essencial, fornecemos controles de cancelamento de assinatura ou preferências quando necessário."
+        },
+        {
+          "title": "Seus direitos de dados",
+          "body": "Dependendo da legislação local, você pode solicitar acesso, cópia, correção, exclusão, restrição, objeção, portabilidade, retirada de consentimento, revisão humana de uma decisão automatizada ou fazer uma reclamação a um regulador competente. Os direitos não são absolutos e podem ser limitados por obrigações de AML, regulamentares, de retenção, contratuais, de disputa, de prevenção de fraude ou de segurança. Podemos verificar sua identidade antes de responder."
+        },
+        {
+          "title": "Crianças",
+          "body": "Nossos serviços financeiros e de ativos digitais não se destinam a pessoas abaixo da idade legal aplicável ou incapazes de celebrar um contrato. A menos que a lei ou um produto específico estabeleça o contrário, os usuários devem ter pelo menos 18 anos. Podemos restringir ou fechar o acesso quando os requisitos de idade não forem atendidos."
+        },
+        {
+          "title": "Serviços de terceiros",
+          "body": "Links ou conexões com identidade, carteira, blockchain, pagamento, serviços financeiros, em nuvem e outros serviços de terceiros são regidos pelas próprias políticas e termos de privacidade desses provedores quando eles determinam o processamento de forma independente."
+        },
+        {
+          "title": "Reclamações e reguladores",
+          "body": "Contate business@bridyra.com primeiro com informações suficientes para identificar a conta e o problema. Investigaremos e responderemos dentro de um período razoável. Você também pode reclamar junto a uma autoridade reguladora ou de proteção de dados apropriada, sempre que a lei permitir."
+        },
+        {
+          "title": "Atualizações de políticas",
+          "body": "Poderemos atualizar esta Política para alterações legais, regulatórias, de produtos, de tecnologia, de segurança, de negócios ou de parceria. Alterações materiais podem ser notificadas através do site, aplicativo, H5, avisos de conta ou e-mail. A versão mais recente mostrará sua data de vigência."
+        },
+        {
+          "title": "Contate-nos",
+          "body": "Para questões de privacidade ou solicitações de direitos, entre em contato com Bridyra em business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de Serviço",
+      "intro": "Esta página estabelece os Termos de Serviço da Bridyra.",
+      "sections": [
+        {
+          "title": "Aceitação",
+          "body": "Estes Termos regem o seu acesso e uso dos sites, aplicativos, páginas H5, contas, interfaces institucionais, sistemas de pedidos, liquidação digital e serviços relacionados da Bridyra. Criar uma conta, aceitar, assinar documentos, acessar ou usar os Serviços significa que você concorda. Acordos específicos prevalecem sobre estes Termos para o mesmo assunto."
+        },
+        {
+          "title": "Empresa",
+          "body": "Os Serviços são operados pela BRIDYRA PTY LTD."
+        },
+        {
+          "title": "Definições",
+          "body": "Bridyra significa a Plataforma e a tecnologia disponível; Instituição Parceira significa uma instituição que fornece pedidos ou serviços relacionados; Ordem de Dívida significa uma dívida genuína de cartão de crédito ou ordem de ativo de crédito relacionada submetida de acordo com os padrões da Plataforma; Provedor de Capital significa uma fonte elegível de financiamento de curto prazo ou outro; Capital de Longo Prazo significa capital correspondente a contas a receber de longo prazo; Liquidação Digital significa transferência, liquidação ou registro usando USDT, USDC ou outra ferramenta compatível com suporte."
+        },
+        {
+          "title": "Posicionamento e limites do serviço",
+          "body": "Bridyra é uma plataforma de tecnologia financeira para recepção de ordens institucionais, revisão, padronização, classificação de riscos, correspondência de liquidez, liquidação digital e gestão de contas a receber de longo prazo. Não é principalmente um serviço direto de aquisição de clientes para utilizadores individuais de dívida e não é definido como um modelo único peer-to-peer. As funções e características legais variam de acordo com a jurisdição, licença, estrutura e contrato."
+        },
+        {
+          "title": "Disponibilidade e limites regionais",
+          "body": "Produtos, pedidos, financiamento, gestão de contas a receber e liquidação de USDT/USDC não são garantidos em todos os países. Podemos restringir, suspender ou interromper os Serviços com base na localização, lei, licenças, política de risco, tecnologia ou acordos comerciais. Você deve garantir que seu uso seja legal."
+        },
+        {
+          "title": "Elegibilidade",
+          "body": "Você deve atender aos requisitos legais de idade e capacidade, não ser proibido por lei ou sanções, fornecer informações atuais precisas, preencher KYC/KYB, AML, sanções, fontes de fundos e análises de risco exigidas, e usar os Serviços apenas de forma legal. Condições adicionais podem ser aplicadas."
+        },
+        {
+          "title": "Contas e segurança",
+          "body": "Mantenha credenciais, 2FA, chaves de API, carteiras e outros fatores de segurança seguros. Não venda, alugue, empreste, transfira ou faça uso indevido de uma conta. Notifique Bridyra imediatamente sobre suspeita de comprometimento. Poderemos exigir verificações adicionais, confirmações, períodos de espera ou revisão humana."
+        },
+        {
+          "title": "Parcerias institucionais e ordens de dívida",
+          "body": "As Instituições Parceiras são responsáveis ​​pela aquisição de clientes, autorização, registros, comunicações e serviços acordados. Eles devem ter direitos e autorizações legais. A revisão da Bridyra não elimina suas responsabilidades legais ou contratuais."
+        },
+        {
+          "title": "Revisão, padronização e classificação de riscos",
+          "body": "Poderemos analisar a autenticidade, a identidade, a capacidade de reembolso, o risco, a integralidade e outros fatores, e rejeitar, suspender ou solicitar informações para pedidos que não cumpram os nossos padrões. A revisão inicial não é uma promessa de financiamento, tratamento da dívida ou desempenho de reembolso."
+        },
+        {
+          "title": "Capital correspondente e multinível",
+          "body": "As ordens elegíveis podem ser combinadas com financiamento de plataforma, institucional ou outro financiamento compatível com base no montante, risco, prazo, custo, disponibilidade, qualidade e liquidez. Não garantimos financiamento ou uma combinação bem-sucedida."
+        },
+        {
+          "title": "Liquidez de curto prazo e contas a receber de longo prazo",
+          "body": "Os fundos de curto prazo podem apoiar o tratamento da dívida sob condições acordadas e liquidar após a conclusão. Uma nova conta a receber de longo prazo pode ser criada sob um acordo formal e gerida pela Bridyra, parceiros e capital adequado de longo prazo."
+        },
+        {
+          "title": "Tratamento de dívidas e gestão de contas a receber",
+          "body": "Depois que a correspondência e as condições forem atendidas, os fundos poderão tratar a dívida original ou outro acordo acordado. As novas estruturas de reembolso podem indicar o principal, o prazo, as taxas e as obrigações. A manutenção contínua pode incluir rastreamento, suporte, monitoramento, contabilidade e tratamento de exceções."
+        },
+        {
+          "title": "Liquidação digital USDT/USDC",
+          "body": "USDT e USDC podem oferecer suporte à liquidação entre regiões, contínua e rastreável. Os ativos digitais desempenham uma função de liquidação e não alteram o caráter jurídico da dívida subjacente ou do valor a receber. Ativos, redes e carteiras suportadas podem ser alteradas ou pausadas."
+        },
+        {
+          "title": "Transações Blockchain e endereços de carteira",
+          "body": "As transações Blockchain são geralmente irreversíveis. Verifique o ativo, rede, endereço, memorando/etiqueta e valor antes de enviar. Perdas causadas por detalhes errados, ativos não suportados, chaves perdidas ou carteiras de terceiros podem ser irrecuperáveis. Eventos de rede, custódia e contratos inteligentes podem afetar o tempo."
+        },
+        {
+          "title": "Taxas e custos",
+          "body": "Taxas de serviço, plataforma, liquidação, rede, retirada, gestão de ativos e institucionais podem ser aplicadas de acordo com o contrato relevante. Taxas, bases, deduções e prazos são mostrados no Serviço, na confirmação do pedido ou nas regras aplicáveis ​​e podem ser alterados prospectivamente com aviso prévio razoável."
+        },
+        {
+          "title": "Devoluções, compensações e exemplos",
+          "body": "Modelos de negócios, custos, faixas, resultados históricos, simulações e exemplos são ilustrativos, salvo acordo expresso. Não são rendimentos fixos ou garantidos, juros, promessas de investimento, taxas de empréstimo, garantias de lucros ou garantias de desempenho futuro."
+        },
+        {
+          "title": "Representações e obrigações do usuário",
+          "body": "Você confirma que as informações e os fundos são legais e precisos, você pode usar suas carteiras e contas, manterá as informações atualizadas e cooperará com as análises, compreenderá os riscos e não usará a Plataforma para fins ilegais, fraudulentos, de lavagem de dinheiro, de financiamento do terrorismo ou de evasão de sanções."
+        },
+        {
+          "title": "Conduta proibida",
+          "body": "Não utilize identidades ou fundos falsos ou não autorizados; manipular ordens; contornar KYC, AML, limites, controles ou restrições regionais; atacar, raspar, fazer engenharia reversa ou interromper sistemas; explorar vulnerabilidades; infringir direitos; ou envolver-se em conduta razoavelmente prejudicial aos usuários, instituições, integridade do mercado, reputação ou segurança."
+        },
+        {
+          "title": "Divulgação de risco",
+          "body": "A participação envolve riscos de crédito, liquidez e prazo, ativos digitais e stablecoin, regulatórios, operacionais, tecnológicos, de terceiros, de mercado e econômicos. A recuperação pode ficar abaixo das expectativas e a correspondência, transferência, refinanciamento, saída ou liquidação pode ser atrasada ou indisponível."
+        },
+        {
+          "title": "Restrições e investigações de conta",
+          "body": "Para riscos de segurança, fraude, AML, sanções, origem de fundos, legais, aquisições, atividades anormais ou Termos, podemos solicitar informações, atrasar ou rejeitar transações, limitar recursos, suspender pedidos, reter atividades para revisão, reportar às autoridades ou suspender ou encerrar uma conta quando for legal."
+        },
+        {
+          "title": "Serviços de terceiros",
+          "body": "Instituições parceiras, bancos, emissores de stablecoin, redes, carteiras, KYC/AML, nuvem, provedores de pagamento e segurança podem afetar a disponibilidade, as regras e a conformidade. Seus próprios termos e políticas podem ser aplicados."
+        },
+        {
+          "title": "Propriedade intelectual",
+          "body": "Os nomes, marcas, logotipos, sites, aplicativos, interfaces, software, código, algoritmos, bancos de dados, textos, gráficos, vídeos e documentos da Bridyra pertencem à Bridyra ou a seus proprietários. O uso é limitado, revogável e não exclusivo, salvo indicação expressa em contrário."
+        },
+        {
+          "title": "Mudanças, manutenção e interrupção",
+          "body": "Podemos modificar, adicionar, restringir, suspender ou interromper os Serviços por motivos de segurança, tecnologia, legais, regulatórios, de risco, de mercado ou comerciais e podemos realizar manutenção, migração ou correções emergenciais."
+        },
+        {
+          "title": "Sem aconselhamento financeiro, de investimento, fiscal ou jurídico",
+          "body": "Site, white paper, pesquisas, dados, gráficos, descrições de produtos e informações de risco são informativos e não constituem aconselhamento profissional, compromissos de empréstimo ou compra de contas a receber ou garantias. Obtenha aconselhamento independente."
+        },
+        {
+          "title": "Representações e limites de garantia",
+          "body": "Na extensão máxima permitida por lei, os Serviços são fornecidos conforme disponíveis. Não garantimos operação livre de erros, ininterrupta ou absolutamente segura, correspondência bem-sucedida, tratamento de dívidas, recuperação ou disponibilidade de rede. Os direitos legais não excludentes permanecem."
+        },
+        {
+          "title": "Limitação de responsabilidade",
+          "body": "Na extensão máxima permitida por lei, a Bridyra não é responsável por perdas indiretas, incidentais, especiais, punitivas ou consequenciais causadas por eventos de mercado, crédito, terceiros, blockchain, stablecoin, usuário, força maior ou regulatórios além do controle razoável."
+        },
+        {
+          "title": "Indenização",
+          "body": "Quando for legal, você é responsável por perdas, custos, reclamações ou responsabilidades razoáveis ​​causadas por sua violação, conduta ilegal, fraude, uso indevido ou violação de direitos de terceiros, sujeito a proteções intransferíveis do consumidor."
+        },
+        {
+          "title": "Força maior",
+          "body": "Uma parte não é responsável por atrasos ou falhas causadas diretamente por eventos além do controle razoável, incluindo desastres, guerra, ações governamentais, sanções, grandes ataques cibernéticos, interrupções, falhas de blockchain ou de infraestrutura financeira, desde que sejam tomadas medidas de mitigação razoáveis."
+        },
+        {
+          "title": "Rescisão e encerramento de conta",
+          "body": "Você pode solicitar o encerramento através do processo disponível, sujeito a transações não liquidadas e obrigações contínuas. A Bridyra pode restringir, suspender ou rescindir por violação, risco, lei, segurança, fraude, sanções, inatividade ou cessação de negócios. As obrigações acumuladas sobrevivem."
+        },
+        {
+          "title": "Avisos e comunicações eletrónicas",
+          "body": "Você concorda que avisos de conta, anúncios de sites/aplicativos/H5, e-mail, SMS e outros métodos de contato fornecidos podem ser usados ​​para serviços, transações, segurança, conformidade e avisos legais. Notificações e assinaturas eletrônicas podem ter efeito por escrito quando legal."
+        },
+        {
+          "title": "Privacidade",
+          "body": "O processamento de informações pessoais é regido pela Política de Privacidade da Bridyra, que constitui uma parte importante destes Termos."
+        },
+        {
+          "title": "Lei aplicável e disputas",
+          "body": "A menos que a lei obrigatória estabeleça o contrário, estes Termos são regidos principalmente pelas leis de Victoria e da Comunidade da Austrália. As partes devem primeiro procurar uma resolução de boa-fé através do apoio da Bridyra; disputas não resolvidas poderão prosseguir de acordo com a lei aplicável, contratos de serviço e o mecanismo legal final."
+        },
+        {
+          "title": "Termos gerais",
+          "body": "Estes Termos, a Política de Privacidade, os termos do pedido, as divulgações de riscos e os acordos específicos constituem o acordo para o assunto relevante. Geralmente prevalecem acordos específicos. As disposições inválidas são eliminadas, o atraso não é renúncia e as transferências requerem consentimento, exceto no caso de sucessão legal de negócios. As atualizações poderão ser notificadas e as versões dos idiomas indicarão o idioma de controle."
+        },
+        {
+          "title": "Contate-nos",
+          "body": "Para dúvidas sobre estes Termos, entre em contato com business@bridyra.com."
+        }
+      ]
+    }
+  },
+  "es-ES": {
+    "privacy": {
+      "title": "política de privacidad",
+      "intro": "Esta página establece la Política de Privacidad de Bridyra.",
+      "sections": [
+        {
+          "title": "Alcance y aceptación",
+          "body": "Esta Política de Privacidad explica cómo BRIDYRA PTY LTD (Bridyra, nosotros o la Plataforma) recopila, usa, almacena, comparte, transfiere y protege información personal cuando accede o utiliza nuestro sitio web, aplicaciones, páginas H5, sistemas de cuentas, interfaces institucionales, funciones de liquidación digital y servicios relacionados. Se aplica a usuarios, proveedores de capital, contactos institucionales, directores, beneficiarios finales y representantes autorizados. Al utilizar los Servicios, usted confirma que ha leído y comprendido esta Política. Cuando se requiera un consentimiento por separado, lo obtendremos."
+        },
+        {
+          "title": "Nuestro papel como encargado del tratamiento de datos",
+          "body": "Dependiendo de la relación, Bridyra puede actuar como controlador independiente o como proveedor de servicios procesando información siguiendo instrucciones de una institución. Para los datos de órdenes de deuda institucional, las responsabilidades, las bases legales, las cadenas de autorización y los deberes de seguridad se rigen por la ley aplicable y el acuerdo correspondiente."
+        },
+        {
+          "title": "Límites comerciales y fuentes de información.",
+          "body": "Bridyra recibe órdenes de deuda genuina a través de instituciones asociadas. Los socios generalmente se encargan del contacto con el cliente, la recopilación de documentos, la revisión preliminar, la autorización y partes del servicio continuo; Bridyra realiza revisión de órdenes, estandarización, niveles de riesgo, igualación de capital, liquidación digital y gestión de cuentas por cobrar a largo plazo. La información puede provenir de usted, socios, proveedores de KYC/KYB y AML, fuentes y libros de contabilidad públicos, reguladores, listas de sanciones y sistemas que generan registros de dispositivos, transacciones y uso."
+        },
+        {
+          "title": "Información que recopilamos",
+          "body": "Podemos recopilar detalles de identidad y de cuenta; documentos de identidad y datos de verificación o de vida cuando sea lícito; residencia fiscal y ocupación; comprobante de domicilio, fuente de fondos y riqueza; datos de empresa, director, accionista, beneficiario final y autorización; sanciones, PEP, fraude y resultados de riesgo; información sobre orden de deuda, crédito, pago y servicio; saldos, depósitos, retiros, liquidación, billetera, red, hash de transacciones y datos de confirmación; IP, dispositivo, navegador, idioma, zona horaria, cookies, SDK, registros de acceso y errores; y tickets de soporte, correos electrónicos, chats, llamadas y archivos enviados cuando sea legal."
+        },
+        {
+          "title": "Cómo utilizamos la información",
+          "body": "Con una base legal, contractual o legítima adecuada, o consentimiento cuando sea necesario, utilizamos información para crear y verificar cuentas; realizar controles KYC, KYB, AML, sanciones y fraude; recibir y gestionar órdenes de deuda institucional; evaluar el crédito, el riesgo y la integridad de las órdenes; igualar capital y pedidos; proporcionar gestión de liquidaciones y cuentas por cobrar; procesar transacciones y tarifas; proporcionar soporte y avisos; proteger a los usuarios y la Plataforma; mejorar productos y modelos; realizar trabajos de auditoría, impuestos, reglamentación y disputas; cumplir con solicitudes legales; y enviar información sobre productos o marcas cuando esté permitido."
+        },
+        {
+          "title": "KYC, AML y detección",
+          "body": "Es posible que solicitemos verificación de identidad o comercial, verificaciones de fuente de fondos, sanciones y evaluación de PEP, evaluación de riesgo de billetera y monitoreo de transacciones. Podemos utilizar proveedores especializados. Rechazar información requerida por la ley o nuestra política de riesgos puede impedir o suspender algunos Servicios."
+        },
+        {
+          "title": "Análisis automatizado y evaluación de riesgos.",
+          "body": "Las reglas, algoritmos, modelos estadísticos, inteligencia artificial y otras herramientas automatizadas pueden analizar la identidad, la actividad de la cuenta, las órdenes de deuda, los atributos de crédito, los fondos y las transacciones para verificaciones de autenticidad, niveles de riesgo, cotejo, detección de fraude y AML, o decisiones que requieren revisión humana. Cuando la ley establece el derecho a impugnar una decisión importante exclusivamente automatizada, puede solicitar una revisión humana a través de los datos de contacto que aparecen a continuación."
+        },
+        {
+          "title": "Compartir y divulgar",
+          "body": "No vendemos información personal como modelo de negocio. Sujeto a fines legales y minimización de datos, podemos compartir la información necesaria con instituciones asociadas; Proveedores de KYC, AML, blockchain, nube, pagos, billetera, seguridad, auditoría, servicios legales y de soporte; participantes de capital y cuentas por cobrar; y asesores profesionales o partes de transacciones en una financiación, reestructuración, fusión, adquisición o venta de activos. Los datos de identidad se limitarán, anonimizarán o divulgarán solo según sea necesario cuando sea posible."
+        },
+        {
+          "title": "Transferencias internacionales",
+          "body": "La información puede procesarse o almacenarse en Australia y otros países que respalden la tecnología, el cumplimiento, los pagos, los servicios en la nube o las asociaciones institucionales. Cuando sea necesario, utilizamos salvaguardias contractuales, controles de acceso, cifrado, minimización y revisión de proveedores. Se podrán perfeccionar acuerdos específicos a medida que se finalicen los sistemas y proveedores."
+        },
+        {
+          "title": "Blockchain y datos de libros públicos",
+          "body": "USDT, USDC y redes relacionadas pueden registrar direcciones de billetera, hashes de transacciones, montos, redes, alturas de bloques y tiempos en libros contables públicos o semipúblicos. Los registros confirmados pueden ser permanentes, públicos e inmutables; Bridyra no puede eliminar datos escritos en redes de terceros. No coloque información confidencial innecesaria en una nota o campo público."
+        },
+        {
+          "title": "Retención de datos",
+          "body": "Conservamos información solo durante el tiempo necesario para fines de recopilación, contratos, obligaciones legales y regulatorias, gestión de riesgos, auditorías, disputas e intereses legítimos. Cerrar una cuenta no elimina inmediatamente los registros KYC, AML, transacciones, órdenes de deuda, contratos o reglamentarios, y los datos del libro mayor público están fuera de nuestro control."
+        },
+        {
+          "title": "Seguridad de la información",
+          "body": "Utilizamos salvaguardas técnicas y organizativas razonables y apropiadas para nuestra escala y riesgos, incluido el cifrado, el almacenamiento seguro, la autenticación, 2FA, la verificación de transacciones, el acceso con privilegios mínimos, los registros de auditoría, el monitoreo, las copias de seguridad, la recuperación, la gestión de vulnerabilidades y las evaluaciones de proveedores. Ningún sistema de Internet, financiero o blockchain es absolutamente seguro."
+        },
+        {
+          "title": "Cookies y tecnologías similares",
+          "body": "Los sitios web, las aplicaciones y las páginas H5 pueden utilizar cookies, SDK, almacenamiento local y tecnologías similares para el inicio de sesión, la seguridad, las preferencias, el rendimiento, la resolución de problemas, la prevención del fraude y la mejora del servicio. Cuando sea necesario, se brindan opciones antes de utilizar tecnologías publicitarias o analíticas no esenciales."
+        },
+        {
+          "title": "Marketing y avisos",
+          "body": "Los avisos de servicio, transacciones, seguridad, cumplimiento y actualización de términos son comunicaciones necesarias y no pueden desactivarse por completo. Para marketing no esencial, proporcionamos controles de preferencia o cancelación de suscripción cuando sea necesario."
+        },
+        {
+          "title": "Tus derechos de datos",
+          "body": "Dependiendo de la ley local, puede solicitar acceso, copia, corrección, eliminación, restricción, objeción, portabilidad, retirada del consentimiento, revisión humana de una decisión automatizada o presentar una queja ante un regulador competente. Los derechos no son absolutos y pueden estar limitados por obligaciones AML, regulatorias, de retención, contractuales, de disputas, de prevención de fraude o de seguridad. Podemos verificar su identidad antes de responder."
+        },
+        {
+          "title": "Niños",
+          "body": "Nuestros Servicios financieros y de activos digitales no están destinados a personas menores de la edad legal aplicable o que no puedan celebrar un contrato. A menos que la ley o un producto específico disponga lo contrario, los usuarios deben tener al menos 18 años. Podemos restringir o cerrar el acceso cuando no se cumplan los requisitos de edad."
+        },
+        {
+          "title": "Servicios de terceros",
+          "body": "Los enlaces o conexiones a servicios de identidad, billetera, blockchain, pagos, financieros, de nube y otros servicios de terceros se rigen por las políticas y términos de privacidad propios de esos proveedores cuando determinan de forma independiente el procesamiento."
+        },
+        {
+          "title": "Quejas y reguladores",
+          "body": "Comuníquese primero con business@bridyra.com con suficiente información para identificar la cuenta y el problema. Investigaremos y responderemos dentro de un período razonable. También puede presentar una queja ante una autoridad reguladora o de protección de datos apropiada cuando la ley lo permita."
+        },
+        {
+          "title": "Actualizaciones de políticas",
+          "body": "Podemos actualizar esta Política para cambios legales, regulatorios, de productos, tecnológicos, de seguridad, comerciales o de asociación. Los cambios materiales pueden notificarse a través del sitio web, la aplicación, H5, avisos de cuenta o correo electrónico. La última versión mostrará su fecha de vigencia."
+        },
+        {
+          "title": "Contáctenos",
+          "body": "Si tiene preguntas sobre privacidad o solicitudes de derechos, comuníquese con Bridyra en business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos de servicio",
+      "intro": "Esta página establece los Términos de servicio de Bridyra.",
+      "sections": [
+        {
+          "title": "Aceptación",
+          "body": "Estos Términos rigen su acceso y uso de los sitios web, aplicaciones, páginas H5, cuentas, interfaces institucionales, sistemas de pedidos, liquidación digital y servicios relacionados de Bridyra. Crear una cuenta, aceptar, firmar documentos, acceder o utilizar los Servicios significa que usted acepta. Los acuerdos específicos prevalecen sobre estos Términos para el mismo tema."
+        },
+        {
+          "title": "Compañía",
+          "body": "Los Servicios son operados por BRIDYRA PTY LTD."
+        },
+        {
+          "title": "Definiciones",
+          "body": "Bridyra significa la Plataforma y la tecnología disponible; Institución asociada significa una institución que suministra pedidos o servicios relacionados; Orden de deuda significa una deuda de tarjeta de crédito genuina o una orden de activo crediticio relacionada presentada según los estándares de la Plataforma; Proveedor de capital significa una fuente elegible de financiamiento a corto plazo o de otro tipo; Capital a largo plazo significa capital combinado con cuentas por cobrar a largo plazo; Liquidación digital significa transferencia, liquidación o registro utilizando USDT, USDC u otra herramienta compatible compatible."
+        },
+        {
+          "title": "Posicionamiento y límites del servicio.",
+          "body": "Bridyra es una plataforma de tecnología financiera para la recepción, revisión, estandarización, estratificación de riesgos, ajuste de liquidez, liquidación digital y gestión de cuentas por cobrar a largo plazo de pedidos institucionales. No es principalmente un servicio directo de adquisición de clientes para usuarios de deuda individuales y no se define como un modelo único de igual a igual. Las funciones y características legales varían según la jurisdicción, la licencia, la estructura y el contrato."
+        },
+        {
+          "title": "Disponibilidad y límites regionales",
+          "body": "Los productos, pedidos, financiación, gestión de cuentas por cobrar y liquidación USDT/USDC no están garantizados en todos los países. Podemos restringir, suspender o detener los Servicios según la ubicación, la ley, las licencias, la política de riesgos, la tecnología o los acuerdos comerciales. Debe asegurarse de que su uso sea legal."
+        },
+        {
+          "title": "Elegibilidad",
+          "body": "Debe cumplir con los requisitos legales de edad y capacidad, no estar prohibido por ley o sanciones, proporcionar información actualizada y precisa, completar KYC/KYB, AML, sanciones, fuentes de fondos y revisiones de riesgos requeridas, y utilizar los Servicios solo de manera legal. Pueden aplicarse condiciones adicionales."
+        },
+        {
+          "title": "Cuentas y seguridad",
+          "body": "Mantenga seguras las credenciales, 2FA, claves API, billeteras y otros factores de seguridad. No venda, alquile, preste, transfiera ni haga mal uso de una cuenta. Notifique a Bridyra inmediatamente sobre cualquier sospecha de compromiso. Es posible que necesitemos verificación adicional, confirmaciones, períodos de espera o revisión humana."
+        },
+        {
+          "title": "Asociaciones institucionales y órdenes de deuda.",
+          "body": "Las instituciones asociadas son responsables de la adquisición, autorización, registros, comunicaciones y servicios acordados de los clientes. Deben tener derechos y autorizaciones legales. La revisión de Bridyra no elimina sus responsabilidades legales o contractuales."
+        },
+        {
+          "title": "Revisión, estandarización y niveles de riesgo.",
+          "body": "Podemos revisar la autenticidad, la identidad, la capacidad de pago, el riesgo, la integridad y otros factores, y rechazar, suspender o solicitar información para pedidos que no cumplan con nuestros estándares. La revisión inicial no es una promesa de financiación, tratamiento de la deuda o cumplimiento de los pagos."
+        },
+        {
+          "title": "Capital equivalente y multinivel",
+          "body": "Las órdenes elegibles pueden equipararse con la Plataforma, la financiación institucional o de otro tipo que cumpla con las normas en función del monto, el riesgo, el plazo, el costo, la disponibilidad, la calidad y la liquidez. No garantizamos financiación ni una combinación exitosa."
+        },
+        {
+          "title": "Liquidez a corto plazo y cuentas por cobrar a largo plazo",
+          "body": "Los fondos a corto plazo pueden respaldar el tratamiento de la deuda en condiciones acordadas y liquidarse una vez finalizado. Se puede crear una nueva cuenta por cobrar a largo plazo mediante un acuerdo formal y ser administrada por Bridyra, socios y capital adecuado a largo plazo."
+        },
+        {
+          "title": "Tratamiento de deuda y gestión de cuentas por cobrar.",
+          "body": "Una vez que se cumplan las condiciones y el emparejamiento, los fondos pueden tratar la deuda original u otro acuerdo acordado. Las nuevas estructuras de pago pueden establecer capital, plazo, tarifas y obligaciones. El servicio continuo puede incluir seguimiento, soporte, monitoreo, contabilidad y manejo de excepciones."
+        },
+        {
+          "title": "Liquidación digital USDT/USDC",
+          "body": "USDT y USDC pueden admitir liquidaciones interregionales, continuas y rastreables. Los activos digitales desempeñan una función de liquidación y no cambian el carácter legal de la deuda o cuenta por cobrar subyacente. Los activos, redes y billeteras admitidos se pueden cambiar o pausar."
+        },
+        {
+          "title": "Transacciones blockchain y direcciones de billetera",
+          "body": "Las transacciones blockchain son generalmente irreversibles. Verifique el activo, la red, la dirección, la nota/etiqueta y el monto antes de enviar. Las pérdidas causadas por detalles incorrectos, activos no respaldados, claves perdidas o billeteras de terceros pueden ser irrecuperables. Los eventos de red, custodia y contratos inteligentes pueden afectar el tiempo."
+        },
+        {
+          "title": "Tarifas y costos",
+          "body": "Es posible que se apliquen tarifas de servicio, plataforma, liquidación, red, retiro, gestión de activos y institucionales en virtud del acuerdo correspondiente. Las tarifas, bases, deducciones y plazos se muestran en el Servicio, la confirmación del pedido o las reglas aplicables y pueden cambiar prospectivamente con un aviso razonable."
+        },
+        {
+          "title": "Devoluciones, compensaciones y ejemplos.",
+          "body": "Los modelos de negocio, costes, rangos, resultados históricos, simulaciones y ejemplos son ilustrativos salvo acuerdo expreso. No se trata de rendimientos fijos o garantizados, intereses, promesas de inversión, tipos de interés de préstamos, garantías de beneficios o garantías de rendimiento futuro."
+        },
+        {
+          "title": "Declaraciones y obligaciones del usuario",
+          "body": "Usted confirma que la información y los fondos son legales y precisos, puede usar sus billeteras y cuentas, mantendrá la información actualizada y cooperará con las revisiones, comprende los riesgos y no utilizará la Plataforma con fines ilegales, fraudulentos, de lavado de dinero, de financiación del terrorismo o de evasión de sanciones."
+        },
+        {
+          "title": "Conducta prohibida",
+          "body": "No utilice identidades o fondos falsos o no autorizados; manipular órdenes; eludir KYC, AML, límites, controles o restricciones regionales; atacar, eliminar, aplicar ingeniería inversa o interrumpir sistemas; explotar vulnerabilidades; infringir derechos; o participar en conductas razonablemente perjudiciales para los usuarios, las instituciones, la integridad del mercado, la reputación o la seguridad."
+        },
+        {
+          "title": "Divulgación de riesgos",
+          "body": "La participación involucra riesgos de crédito, liquidez y plazo, activos digitales y monedas estables, regulatorios, operativos, tecnológicos, de terceros, de mercado y económicos. La recuperación puede estar por debajo de las expectativas y el emparejamiento, la transferencia, la refinanciación, la salida o la liquidación pueden retrasarse o no estar disponibles."
+        },
+        {
+          "title": "Restricciones e investigaciones de cuentas",
+          "body": "Por motivos de seguridad, fraude, AML, sanciones, fuente de fondos, legal, adquisición, actividad anormal o riesgos de Términos, podemos solicitar información, retrasar o rechazar transacciones, limitar funciones, suspender órdenes, retener actividad para revisión, informar a las autoridades o suspender o cancelar una cuenta cuando sea legal."
+        },
+        {
+          "title": "Servicios de terceros",
+          "body": "Las instituciones asociadas, bancos, emisores de monedas estables, redes, billeteras, KYC/AML, proveedores de nube, pagos y seguridad pueden afectar la disponibilidad, las reglas y el cumplimiento. Es posible que se apliquen sus propios términos y políticas."
+        },
+        {
+          "title": "Propiedad intelectual",
+          "body": "Los nombres, marcas, logotipos, sitios web, aplicaciones, interfaces, software, códigos, algoritmos, bases de datos, textos, gráficos, videos y documentos de Bridyra pertenecen a Bridyra o a sus propietarios. El uso es limitado, revocable y no exclusivo salvo que se indique expresamente."
+        },
+        {
+          "title": "Cambios, mantenimiento e interrupción",
+          "body": "Podemos modificar, agregar, restringir, suspender o detener Servicios por motivos de seguridad, tecnología, legales, regulatorios, de riesgo, de mercado o comerciales y podemos realizar mantenimiento, migración o correcciones de emergencia."
+        },
+        {
+          "title": "Sin asesoramiento financiero, de inversión, fiscal o legal.",
+          "body": "El sitio web, el documento técnico, las investigaciones, los datos, los gráficos, las descripciones de productos y la información de riesgos son informativos y no constituyen asesoramiento profesional, compromisos de préstamo o de compra de cuentas por cobrar, ni garantías. Obtenga asesoramiento independiente."
+        },
+        {
+          "title": "Declaraciones y límites de garantía",
+          "body": "En la medida máxima permitida por la ley, los Servicios se proporcionan según estén disponibles. No garantizamos un funcionamiento libre de errores, ininterrumpido o absolutamente seguro, una correspondencia exitosa, un tratamiento de la deuda, una recuperación o una disponibilidad de la red. Quedan derechos legales no excluibles."
+        },
+        {
+          "title": "Limitación de responsabilidad",
+          "body": "En la medida máxima permitida por la ley, Bridyra no es responsable de pérdidas indirectas, incidentales, especiales, punitivas o consecuentes causadas por eventos de mercado, crédito, terceros, blockchain, stablecoin, usuario, fuerza mayor o eventos regulatorios más allá del control razonable."
+        },
+        {
+          "title": "Indemnidad",
+          "body": "Cuando sea legal, usted es responsable de las pérdidas, costos, reclamos o responsabilidades razonables causados ​​por su incumplimiento, conducta ilegal, fraude, uso indebido o infracción de derechos de terceros, sujeto a protecciones al consumidor intransferibles."
+        },
+        {
+          "title": "Fuerza mayor",
+          "body": "Una parte no es responsable de retrasos o fallas causadas directamente por eventos más allá de un control razonable, incluidos desastres, guerras, acciones gubernamentales, sanciones, ataques cibernéticos importantes, interrupciones, blockchain o fallas en la infraestructura financiera, siempre que se tomen medidas de mitigación razonables."
+        },
+        {
+          "title": "Terminación y cierre de cuenta",
+          "body": "Puede solicitar el cierre a través del proceso disponible, sujeto a transacciones no liquidadas y obligaciones continuas. Bridyra podrá restringir, suspender o rescindir por incumplimiento, riesgo, ley, seguridad, fraude, sanciones, inactividad o cese del negocio. Las obligaciones acumuladas sobreviven."
+        },
+        {
+          "title": "Avisos y comunicaciones electrónicas",
+          "body": "Usted acepta que los avisos de cuenta, los anuncios del sitio web/aplicación/H5, el correo electrónico, los SMS y otros métodos de contacto proporcionados pueden usarse para avisos legales, de seguridad, de transacciones, de servicio y de cumplimiento. Las notificaciones y firmas electrónicas pueden tener efecto escrito cuando sea legal."
+        },
+        {
+          "title": "Privacidad",
+          "body": "El procesamiento de información personal se rige por la Política de Privacidad de Bridyra, que forma una parte importante de estos Términos."
+        },
+        {
+          "title": "Ley aplicable y disputas",
+          "body": "A menos que la ley obligatoria disponga lo contrario, estos Términos se rigen principalmente por las leyes de Victoria y la Commonwealth de Australia. Las partes deben primero buscar una resolución de buena fe a través del apoyo de Bridyra; Las disputas no resueltas pueden proceder según la ley aplicable, los acuerdos de servicio y el mecanismo legal final."
+        },
+        {
+          "title": "Términos generales",
+          "body": "Estos Términos, la Política de Privacidad, los términos de los pedidos, las divulgaciones de riesgos y los acuerdos específicos forman el acuerdo para el tema relevante. Generalmente prevalecen los acuerdos específicos. Las disposiciones inválidas se eliminan, la demora no constituye renuncia y las transferencias requieren consentimiento excepto en el caso de sucesión comercial legal. Es posible que se notifiquen las actualizaciones y las versiones de idioma indicarán el idioma de control."
+        },
+        {
+          "title": "Contáctenos",
+          "body": "Si tiene preguntas sobre estos Términos, comuníquese con business@bridyra.com."
+        }
+      ]
+    }
+  },
+  "ru-RU": {
+    "privacy": {
+      "title": "политика конфиденциальности",
+      "intro": "На этой странице изложена Политика конфиденциальности Bridyra.",
+      "sections": [
+        {
+          "title": "Область применения и принятие",
+          "body": "В настоящей Политике конфиденциальности объясняется, как BRIDYRA PTY LTD (Bridyra, мы, мы или Платформа) собирает, использует, хранит, передает, передает и защищает личную информацию, когда вы получаете доступ или используете наш веб-сайт, приложения, страницы H5, системы учетных записей, институциональные интерфейсы, функции цифровых расчетов и сопутствующие услуги. Это относится к пользователям, поставщикам капитала, институциональным контактам, директорам, бенефициарным владельцам и уполномоченным представителям. Используя Сервисы, вы подтверждаете, что прочитали и поняли настоящую Политику. Если требуется отдельное согласие, мы его получим."
+        },
+        {
+          "title": "Наша роль как обработчика данных",
+          "body": "В зависимости от взаимоотношений Bridyra может выступать в качестве независимого контролера или поставщика услуг, обрабатывающего информацию по инструкциям учреждения. В отношении данных об институциональных долговых поручениях ответственность, правовые основания, цепочки авторизации и обязанности по обеспечению безопасности регулируются применимым законодательством и соответствующим соглашением."
+        },
+        {
+          "title": "Границы бизнеса и источники информации",
+          "body": "Bridyra получает подлинные долговые распоряжения через партнерские учреждения. Партнеры обычно занимаются контактами с клиентами, сбором документов, предварительной проверкой, авторизацией и частью текущего обслуживания; Bridyra выполняет проверку заказов, стандартизацию, распределение рисков, сопоставление капитала, цифровые расчеты и управление долгосрочной дебиторской задолженностью. Информация может поступать от вас, партнеров, поставщиков KYC/KYB и AML, общедоступных источников и реестров, регулирующих органов, санкционных списков и систем, которые генерируют журналы устройств, транзакций и использования."
+        },
+        {
+          "title": "Информация, которую мы собираем",
+          "body": "Мы можем собирать данные личности и учетной записи; документы, удостоверяющие личность, а также данные проверки или жизни, если это законно; налоговое резидентство и род занятий; подтверждение адреса, источника средств и богатства; данные о компании, директоре, акционере, бенефициарном владельце и полномочиях; санкции, ПДЛ, мошенничество и результаты рисков; информация о долговых обязательствах, кредитах, погашении и обслуживании; балансы, депозиты, снятие средств, расчеты, кошелек, сеть, хэш транзакции и данные подтверждения; IP, устройство, браузер, язык, часовой пояс, файлы cookie, SDK, журналы доступа и ошибок; а также заявки в службу поддержки, электронные письма, чаты, звонки и отправленные файлы, если это законно."
+        },
+        {
+          "title": "Как мы используем информацию",
+          "body": "При наличии соответствующей правовой, договорной или законной основы или, при необходимости, согласия, мы используем информацию для создания и проверки учетных записей; выполнять проверки KYC, KYB, AML, санкций и мошенничества; получать и управлять ордерами на институциональный долг; оценить кредитоспособность, риск и целостность заказа; сопоставлять капитал и заказы; обеспечивать управление расчетами и дебиторской задолженностью; обрабатывать транзакции и комиссии; предоставлять поддержку и уведомления; защищать пользователей и Платформу; совершенствовать продукцию и модели; проводить аудиторскую, налоговую, нормативную и спорную работу; выполнять законные требования; и отправлять информацию о продукте или бренде, если это разрешено."
+        },
+        {
+          "title": "KYC, AML и проверка",
+          "body": "Нам может потребоваться проверка личности или бизнеса, проверка источников средств, санкции и проверка политически значимых лиц, проверка рисков кошелька и мониторинг транзакций. Мы можем использовать специализированных поставщиков. Отказ от предоставления информации, требуемой законом или нашей политикой рисков, может помешать или приостановить предоставление некоторых Услуг."
+        },
+        {
+          "title": "Автоматизированный анализ и оценка рисков",
+          "body": "Правила, алгоритмы, статистические модели, искусственный интеллект и другие автоматизированные инструменты могут анализировать личность, активность учетной записи, долговые поручения, кредитные атрибуты, средства и транзакции для проверки подлинности, распределения рисков, сопоставления, обнаружения мошенничества и борьбы с отмыванием денег или принятия решений, требующих проверки человеком. Если закон предоставляет право оспорить важное исключительно автоматизированное решение, вы можете запросить человеческую проверку, воспользовавшись контактной информацией ниже."
+        },
+        {
+          "title": "Обмен и раскрытие информации",
+          "body": "Мы не продаем личную информацию в качестве бизнес-модели. При соблюдении законных целей и минимизации данных мы можем передавать необходимую информацию партнерским учреждениям; KYC, AML, блокчейн, облачные сервисы, платежи, кошельки, поставщики услуг безопасности, аудита, юридических услуг и поддержки; капитал и дебиторская задолженность участников; а также профессиональные консультанты или стороны сделки при финансировании, реструктуризации, слиянии, приобретении или продаже активов. Идентификационные данные будут ограничены, обезличены или раскрыты только по мере необходимости и там, где это возможно."
+        },
+        {
+          "title": "Международные переводы",
+          "body": "Информация может обрабатываться или храниться в Австралии и других странах, поддерживающих технологии, соответствие требованиям, платежи, облачные услуги или институциональное партнерство. При необходимости мы используем договорные гарантии, средства контроля доступа, шифрование, минимизацию и проверку поставщиков. Конкретные договоренности могут быть уточнены по мере окончательного определения систем и поставщиков."
+        },
+        {
+          "title": "Данные блокчейна и публичного реестра",
+          "body": "USDT, USDC и связанные с ними сети могут записывать адреса кошельков, хэши транзакций, суммы, сети, высоту блоков и время в публичных или полупубличных реестрах. Подтвержденные записи могут быть постоянными, общедоступными и неизменяемыми; Бридыра не может удалять данные, записанные в сторонние сети. Не размещайте ненужную конфиденциальную информацию в заметках или общедоступных полях."
+        },
+        {
+          "title": "Хранение данных",
+          "body": "Мы храним информацию только до тех пор, пока это необходимо для целей сбора, выполнения контрактов, выполнения юридических и нормативных обязанностей, управления рисками, аудита, споров и законных интересов. Закрытие учетной записи не приводит к немедленному удалению записей KYC, AML, транзакций, долговых распоряжений, контрактов или нормативных документов, а данные публичной книги находятся вне нашего контроля."
+        },
+        {
+          "title": "Информационная безопасность",
+          "body": "Мы используем разумные технические и организационные меры безопасности, соответствующие нашему масштабу и рискам, включая шифрование, безопасное хранение, аутентификацию, 2FA, проверку транзакций, доступ с наименьшими привилегиями, журналы аудита, мониторинг, резервное копирование, восстановление, управление уязвимостями и оценку поставщиков. Ни одна интернет-, финансовая или блокчейн-система не является абсолютно безопасной."
+        },
+        {
+          "title": "Файлы cookie и аналогичные технологии",
+          "body": "Веб-сайты, приложения и страницы H5 могут использовать файлы cookie, SDK, локальное хранилище и аналогичные технологии для входа в систему, безопасности, настроек, производительности, устранения неполадок, предотвращения мошенничества и улучшения обслуживания. При необходимости выбор предоставляется до использования второстепенных аналитических или рекламных технологий."
+        },
+        {
+          "title": "Маркетинг и уведомления",
+          "body": "Уведомления об услугах, транзакциях, безопасности, соответствии требованиям и обновлении условий являются необходимыми средствами связи и не могут быть полностью отключены. Для второстепенного маркетинга мы предоставляем возможность отказа от подписки или настройки предпочтений, где это необходимо."
+        },
+        {
+          "title": "Ваши права на данные",
+          "body": "В зависимости от местного законодательства вы можете запросить доступ, копирование, исправление, удаление, ограничение, возражение, переносимость, отзыв согласия, проверку автоматизированного решения человеком или подать жалобу компетентному регулирующему органу. Права не являются абсолютными и могут быть ограничены обязательствами по борьбе с отмыванием денег, нормативными актами, хранением, контрактами, спорами, предотвращением мошенничества или обязанностями по обеспечению безопасности. Прежде чем ответить, мы можем подтвердить вашу личность."
+        },
+        {
+          "title": "Дети",
+          "body": "Наши финансовые услуги и услуги по цифровым активам не предназначены для лиц, не достигших установленного законом возраста или неспособных заключить договор. Если законом или конкретным продуктом не предусмотрено иное, пользователям должно быть не менее 18 лет. Мы можем ограничить или закрыть доступ, если возрастные требования не соблюдены."
+        },
+        {
+          "title": "Сторонние сервисы",
+          "body": "Ссылки или соединения с идентификационными данными, кошельком, блокчейном, платежными, финансовыми, облачными и другими сторонними услугами регулируются собственными политиками и условиями конфиденциальности этих поставщиков, когда они самостоятельно определяют обработку."
+        },
+        {
+          "title": "Жалобы и регуляторы",
+          "body": "Сначала свяжитесь с нами по адресу business@bridyra.com, предоставив достаточную информацию для идентификации учетной записи и проблемы. Мы проведем расследование и ответим в течение разумного периода. Вы также можете подать жалобу в соответствующий орган по защите данных или регулирующий орган, если это разрешено законом."
+        },
+        {
+          "title": "Обновления политики",
+          "body": "Мы можем обновлять настоящую Политику в соответствии с правовыми, нормативными изменениями, изменениями в продуктах, технологиях, безопасности, бизнесе или партнерстве. О существенных изменениях можно уведомлять через веб-сайт, приложение, H5, уведомления об учетной записи или по электронной почте. В последней версии будет указана дата вступления в силу."
+        },
+        {
+          "title": "Связаться с нами",
+          "body": "По вопросам конфиденциальности или запросам о правах обращайтесь к Bridyra по адресу business@bridyra.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Условия использования",
+      "intro": "На этой странице изложены Условия обслуживания Bridyra.",
+      "sections": [
+        {
+          "title": "Принятие",
+          "body": "Настоящие Условия регулируют ваш доступ и использование веб-сайтов Bridyra, приложений, страниц H5, учетных записей, институциональных интерфейсов, систем заказов, цифровых расчетов и сопутствующих услуг. Создание учетной записи, принятие, подписание документов, доступ к Сервисам или их использование означает ваше согласие. Конкретные соглашения имеют преимущественную силу над настоящими Условиями по тому же вопросу."
+        },
+        {
+          "title": "Компания",
+          "body": "Услуги предоставляются BRIDYRA PTY LTD."
+        },
+        {
+          "title": "Определения",
+          "body": "Bridyra означает Платформу и доступные технологии; Партнерское учреждение означает учреждение, предоставляющее заказы или сопутствующие услуги; Долговое поручение означает подлинный ордер на задолженность по кредитной карте или связанный с ним кредитный актив, представленный в соответствии со стандартами Платформы; Поставщик капитала означает приемлемый источник краткосрочного или другого финансирования; Долгосрочный капитал означает капитал, соответствующий долгосрочной дебиторской задолженности; Цифровой расчет означает перевод, расчет или запись с использованием USDT, USDC или другого поддерживаемого совместимого инструмента."
+        },
+        {
+          "title": "Позиционирование и границы сервиса",
+          "body": "Bridyra — это финансово-технологическая платформа для приема институциональных заказов, анализа, стандартизации, распределения рисков, сопоставления ликвидности, цифровых расчетов и управления долгосрочной дебиторской задолженностью. По сути, это не прямая услуга по привлечению клиентов для отдельных пользователей долга и не определяется как единая одноранговая модель. Юридические роли и функции различаются в зависимости от юрисдикции, лицензии, структуры и контракта."
+        },
+        {
+          "title": "Доступность и региональные ограничения",
+          "body": "Продукты, заказы, финансирование, управление дебиторской задолженностью и расчеты USDT/USDC не гарантируются во всех странах. Мы можем ограничивать, приостанавливать или прекращать предоставление Услуг в зависимости от местоположения, законодательства, лицензий, политики рисков, технологий или коммерческих соглашений. Вы должны убедиться, что ваше использование является законным."
+        },
+        {
+          "title": "Право на участие",
+          "body": "Вы должны соответствовать возрасту и требованиям к дееспособности, не быть запрещены законом или санкциями, предоставлять точную текущую информацию, выполнять необходимые KYC/KYB, AML, санкции, проверки источников средств и рисков, а также использовать Услуги только на законных основаниях. Могут применяться дополнительные условия."
+        },
+        {
+          "title": "Учетные записи и безопасность",
+          "body": "Храните учетные данные, 2FA, ключи API, кошельки и другие факторы безопасности в безопасности. Запрещается продавать, сдавать в аренду, одалживать, передавать или использовать учетную запись не по назначению. Немедленно сообщите Бридыре о подозрении на компрометацию. Нам могут потребоваться дополнительные проверки, подтверждения, периоды ожидания или проверка человеком."
+        },
+        {
+          "title": "Институциональные партнерства и долговые распоряжения",
+          "body": "Учреждения-партнеры несут ответственность за привлечение клиентов, авторизацию, учет, связь и согласованное обслуживание. Они должны иметь законные права и полномочия. Отзыв Bridyra не снимает с них юридической или договорной ответственности."
+        },
+        {
+          "title": "Обзор, стандартизация и многоуровневое распределение рисков",
+          "body": "Мы можем проверять подлинность, личность, возможность погашения, риск, полноту и другие факторы, а также отклонять, приостанавливать или запрашивать информацию для заказов, которые не соответствуют нашим стандартам. Первоначальный обзор не является обещанием финансирования, урегулирования долга или выполнения обязательств по погашению."
+        },
+        {
+          "title": "Соответствующий и многоуровневый капитал",
+          "body": "Приемлемые заказы могут быть сопоставлены с финансированием Платформы, институциональным или другим совместимым финансированием на основе суммы, риска, срока, стоимости, доступности, качества и ликвидности. Мы не гарантируем финансирование или успешный матч."
+        },
+        {
+          "title": "Краткосрочная ликвидность и долгосрочная дебиторская задолженность",
+          "body": "Краткосрочные фонды могут поддержать обработку долга на согласованных условиях и погасить его после завершения. Новая долгосрочная дебиторская задолженность может быть создана по официальному соглашению и управляться Бридырой, партнерами и подходящим долгосрочным капиталом."
+        },
+        {
+          "title": "Работа с долгами и управление дебиторской задолженностью",
+          "body": "После сопоставления и выполнения условий фонды могут погасить первоначальный долг или воспользоваться другим согласованным соглашением. В новых структурах погашения могут быть указаны основная сумма, срок, комиссии и обязательства. Текущее обслуживание может включать отслеживание, поддержку, мониторинг, учет и обработку исключений."
+        },
+        {
+          "title": "Цифровой расчет USDT/USDC",
+          "body": "USDT и USDC могут поддерживать межрегиональные, непрерывные и отслеживаемые расчеты. Цифровые активы выполняют расчетную роль и не меняют юридический характер основного долга или дебиторской задолженности. Поддерживаемые активы, сети и кошельки могут быть изменены или приостановлены."
+        },
+        {
+          "title": "Транзакции блокчейна и адреса кошельков",
+          "body": "Транзакции блокчейна, как правило, необратимы. Перед отправкой проверьте актив, сеть, адрес, заметку/тег и сумму. Убытки, вызванные неправильными данными, неподдерживаемыми активами, утерянными ключами или сторонними кошельками, могут оказаться невосполнимыми. События в сети, хранении и смарт-контрактах могут повлиять на время."
+        },
+        {
+          "title": "Сборы и расходы",
+          "body": "Плата за обслуживание, платформу, расчет, сеть, вывод средств, управление активами и институциональные сборы могут взиматься в соответствии с соответствующим соглашением. Ставки, базы, вычеты и сроки указаны в Услуге, подтверждении заказа или применимых правилах и могут быть изменены в будущем с заблаговременным уведомлением."
+        },
+        {
+          "title": "Возврат, компенсация и примеры",
+          "body": "Бизнес-модели, затраты, диапазоны, исторические результаты, моделирование и примеры носят иллюстративный характер, если иное не оговорено явно. Они не являются фиксированными или гарантированными доходами, процентами, инвестиционными обещаниями, ставками по кредитам, гарантиями прибыли или гарантиями будущих результатов."
+        },
+        {
+          "title": "Заявления и обязательства пользователей",
+          "body": "Вы подтверждаете, что информация и средства являются законными и точными, вы можете использовать свои кошельки и учетные записи, вы будете поддерживать актуальность информации и сотрудничать с обзорами, вы понимаете риски и не будете использовать Платформу в незаконных, мошеннических целях, целях отмывания денег, финансирования терроризма или уклонения от санкций."
+        },
+        {
+          "title": "Запрещенное поведение",
+          "body": "Не используйте фальшивые или несанкционированные данные или средства; манипулировать заказами; обходить KYC, AML, лимиты, средства контроля или региональные ограничения; атаковать, очищать, реконструировать или нарушать работу систем; использовать уязвимости; нарушать права; или совершать действия, разумно наносящие вред пользователям, учреждениям, целостности рынка, репутации или безопасности."
+        },
+        {
+          "title": "Раскрытие рисков",
+          "body": "Участие включает в себя кредитные, ликвидные и срочные риски, риски цифровых активов и стейблкоинов, нормативные, операционные, технологические, сторонние, рыночные и экономические риски. Возврат средств может оказаться ниже ожиданий, а сопоставление, перевод, рефинансирование, выход или расчет могут быть отложены или недоступны."
+        },
+        {
+          "title": "Ограничения учетной записи и расследования",
+          "body": "В целях безопасности, мошенничества, борьбы с отмыванием денег, санкций, источников средств, правовых рисков, поглощения, аномальной активности или рисков Условий мы можем запрашивать информацию, задерживать или отклонять транзакции, ограничивать функции, приостанавливать заказы, приостанавливать деятельность для проверки, сообщать властям, а также приостанавливать или прекращать действие учетной записи, если это законно."
+        },
+        {
+          "title": "Сторонние сервисы",
+          "body": "Партнерские учреждения, банки, эмитенты стейблкоинов, сети, кошельки, KYC/AML, поставщики облачных услуг, платежей и безопасности могут влиять на доступность, правила и соответствие требованиям. Могут применяться их собственные условия и политики."
+        },
+        {
+          "title": "Интеллектуальная собственность",
+          "body": "Названия, знаки, логотипы, веб-сайты, приложения, интерфейсы, программное обеспечение, код, алгоритмы, базы данных, текст, графика, видео и документы Bridyra принадлежат Bridyra или их владельцам. Использование ограничено, может быть отозвано и неисключительно, если не указано иное."
+        },
+        {
+          "title": "Изменения, обслуживание и перерывы",
+          "body": "Мы можем изменять, добавлять, ограничивать, приостанавливать или останавливать Услуги по соображениям безопасности, технологий, правовых, нормативных требований, рисков, рынка или бизнеса, а также можем выполнять техническое обслуживание, миграцию или экстренные исправления."
+        },
+        {
+          "title": "Никаких финансовых, инвестиционных, налоговых или юридических консультаций.",
+          "body": "Веб-сайт, технический документ, исследования, данные, диаграммы, описания продуктов и информация о рисках носят информационный характер и не представляют собой профессиональные консультации, обязательства по кредитованию или покупке дебиторской задолженности или гарантии. Получите независимую консультацию."
+        },
+        {
+          "title": "Заявления и пределы гарантии",
+          "body": "В максимальной степени, разрешенной законом, Услуги предоставляются по мере их доступности. Мы не гарантируем безошибочную, бесперебойную или абсолютно безопасную работу, успешное сопоставление, обработку задолженности, восстановление или доступность сети. Неисключаемые законные права сохраняются."
+        },
+        {
+          "title": "Ограничение ответственности",
+          "body": "В максимальной степени, разрешенной законом, Bridyra не несет ответственности за косвенные, случайные, специальные, штрафные или косвенные убытки, вызванные рыночными, кредитными, третьими сторонами, блокчейном, стабильной монетой, пользователем, форс-мажорными или нормативными событиями, выходящими за пределы разумного контроля."
+        },
+        {
+          "title": "Возмещение",
+          "body": "Если это законно, вы несете ответственность за разумные убытки, расходы, претензии или обязательства, вызванные вашим нарушением, незаконным поведением, мошенничеством, неправомерным использованием или нарушением прав третьих лиц, при условии соблюдения непередаваемых прав потребителей."
+        },
+        {
+          "title": "Форс-мажорные обстоятельства",
+          "body": "Сторона не несет ответственности за задержку или сбой, непосредственно вызванный событиями, находящимися вне разумного контроля, включая стихийные бедствия, войну, действия правительства, санкции, крупные кибератаки, сбои в работе блокчейна или сбои финансовой инфраструктуры, при условии принятия разумных мер по смягчению последствий."
+        },
+        {
+          "title": "Прекращение действия и закрытие счета",
+          "body": "Вы можете запросить закрытие с помощью доступной процедуры при условии наличия неурегулированных транзакций и продолжающихся обязательств. Bridyra может ограничить, приостановить или прекратить действие в случае нарушения, риска, закона, безопасности, мошенничества, санкций, бездействия или прекращения деятельности. Начисленные обязательства сохраняются."
+        },
+        {
+          "title": "Уведомления и электронные сообщения",
+          "body": "Вы соглашаетесь с тем, что уведомления об учетной записи, объявления на веб-сайте/приложении/H5, электронная почта, SMS и другие предоставленные способы связи могут использоваться для обслуживания, транзакций, безопасности, соблюдения требований и юридических уведомлений. Электронные уведомления и подписи могут иметь письменную силу, если это законно."
+        },
+        {
+          "title": "Конфиденциальность",
+          "body": "Обработка личной информации регулируется Политикой конфиденциальности Bridyra, которая является важной частью настоящих Условий."
+        },
+        {
+          "title": "Применимое право и споры",
+          "body": "Если обязательное законодательство не предусматривает иное, настоящие Условия в основном регулируются законами штата Виктория и Австралийского Союза. Сторонам следует сначала добиться добросовестного урегулирования конфликта посредством поддержки Бридыры; неразрешенные споры могут возникать в соответствии с применимым законодательством, соглашениями об оказании услуг и окончательным юридическим механизмом."
+        },
+        {
+          "title": "Общие условия",
+          "body": "Настоящие Условия, Политика конфиденциальности, условия заказа, раскрытие рисков и специальные соглашения образуют соглашение по соответствующему предмету. Обычно преобладают конкретные соглашения. Недействительные положения исключаются, задержка не является отказом от прав, а передача требует согласия, за исключением законного правопреемства бизнеса. Обновления могут быть уведомлены, а в языковых версиях будет указан управляющий язык."
+        },
+        {
+          "title": "Связаться с нами",
+          "body": "По вопросам настоящих Условий обращайтесь по адресу business@bridyra.com."
+        }
+      ]
+    }
+  }
+}

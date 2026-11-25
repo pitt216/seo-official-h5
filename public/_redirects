@@ -1,0 +1,10 @@
+/en / 301
+/en/ / 301
+/en/* /:splat 301
+/de /de/ 301
+/ar /ar/ 301
+/fr /fr/ 301
+/pt-br /pt-br/ 301
+/es /es/ 301
+/ru /ru/ 301
+/zh /zh/ 301

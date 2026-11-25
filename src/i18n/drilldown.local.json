@@ -1,0 +1,458 @@
+{
+  "zh-CN": {
+    "official": {
+      "hero": {
+        "description": "Bridyra 的业务以经合作机构确认并符合平台准入标准的实际债务订单为基础。平台提供订单复核与标准化、风险评估、智能资金匹配及数字结算支持，促进短期流动性资金与长期债权资本在不同业务阶段的有序衔接。"
+      },
+      "platform": {
+        "title": "以机构订单为基础的金融科技协作平台",
+        "boundaryDesc": "合作机构负责债务客户的触达、资料收集、初步审核、实际债务订单提交及后续客户服务；Bridyra 依据相关合作协议，对符合平台准入标准的实际债务订单开展复核、标准化、风险评估及资金匹配，并提供数字结算支持。"
+      },
+      "team": {
+        "title": "跨越金融、风险、资本与技术的专业能力。",
+        "description": "Bridyra 由跨学科团队打造，顾问方向覆盖银行、金融科技、信用资产、资本市场及跨境金融监管法律。"
+      },
+      "footer": {
+        "company": "BRIDYRA PTY LTD",
+        "registration": "ACN 701 263 907 · Registered in Victoria, Australia",
+        "disclaimerTitle": "免责声明",
+        "disclaimer": "本网站内容仅用于介绍 Bridyra 的业务及相关信息，不构成投资、融资或交易建议，亦不构成任何收益保证或业务结果承诺。具体业务安排、权利义务及相关风险以适用协议和正式披露文件为准。",
+        "copyright": "© 2026 Bridyra Pty Ltd. All rights reserved."
+      },
+      "contact": {
+        "intro": "如需了解机构合作、商务咨询或 Bridyra 平台相关信息，欢迎通过我们的官方渠道联系我们。",
+        "businessTitle": "商务与机构合作",
+        "businessDescription": "有关机构债务订单合作、资本与流动性合作或其他商务咨询，请通过电子邮件联系我们的团队。",
+        "emailLabel": "官方邮箱：",
+        "whatsAppTitle": "WhatsApp 在线咨询",
+        "whatsAppQuestion": "想进一步了解 Bridyra，或需要一般性咨询帮助？",
+        "whatsAppDescription": "欢迎通过我们的官方 WhatsApp 渠道与团队取得联系。",
+        "whatsAppLink": "通过 WhatsApp 联系我们 →",
+        "appSupportTitle": "账户与 APP 客服",
+        "appSupportDescription": "有关账户问题、交易咨询或技术支持，请直接通过 Bridyra APP 内的客服功能联系我们。",
+        "businessModelTitle": "了解我们的业务模式",
+        "businessModelDescription": "了解 Bridyra 如何连接机构债务订单、智能匹配技术与全球流动性。",
+        "businessModelLink": "了解 Bridyra 运作模式 →",
+        "companyTitle": "公司信息",
+        "acnLabel": "澳大利亚公司编号（ACN）：",
+        "registeredInLabel": "注册地：",
+        "registeredIn": "澳大利亚维多利亚州"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "关于 Bridyra",
+        "contact": "联系 Bridyra",
+        "privacy": {
+          "title": "隐私政策"
+        },
+        "terms": {
+          "title": "服务条款"
+        },
+        "back": "返回首页"
+      },
+      "common": {
+        "questions": "如有疑问："
+      }
+    }
+  },
+  "en-US": {
+    "official": {
+      "hero": {
+        "description": "Bridyra's business is based on eligible credit cases confirmed by partner institutions and meeting platform admission standards. The platform supports case review and standardization, risk assessment, intelligent funding matching, and digital settlement, enabling orderly coordination between short-term liquidity and long-term receivables capital at different business stages."
+      },
+      "platform": {
+        "title": "Institution-Sourced Credit Cases as the Entry Point, Connecting Technology, Liquidity, and Long-Term Capital",
+        "boundaryDesc": "Partner institutions are responsible for reaching credit customers, collecting documentation, conducting preliminary reviews, submitting eligible credit cases, and providing subsequent customer service. Under the relevant cooperation agreements, Bridyra reviews and standardizes eligible credit cases that meet platform admission standards, assesses risk, matches funding, and supports digital settlement."
+      },
+      "team": {
+        "title": "Expertise Across Finance, Risk, Capital, and Technology",
+        "description": "Bridyra is built by a cross-disciplinary team, with advisory expertise spanning banking, fintech, credit assets, capital markets, and cross-border financial regulation."
+      },
+      "footer": {
+        "company": "BRIDYRA PTY LTD",
+        "registration": "ACN 701 263 907 · Registered in Victoria, Australia",
+        "disclaimerTitle": "DISCLAIMER",
+        "disclaimer": "The content of this website is provided solely to introduce Bridyra and related information. It does not constitute investment, financing, or transaction advice, nor any guarantee of returns or commitment regarding business outcomes. Specific business arrangements, rights and obligations, and related risks are governed by the applicable agreements and formal disclosure documents.",
+        "copyright": "© 2026 Bridyra Pty Ltd. All rights reserved."
+      },
+      "contact": {
+        "intro": "For institutional partnerships, business inquiries, or information about the Bridyra platform, please contact us through our official channels.",
+        "businessTitle": "Business and Institutional Partnerships",
+        "businessDescription": "For institutional debt-order partnerships, capital and liquidity partnerships, or other business inquiries, please contact our team by email.",
+        "emailLabel": "Official email:",
+        "whatsAppTitle": "WhatsApp Online Enquiries",
+        "whatsAppQuestion": "Want to learn more about Bridyra or need help with a general enquiry?",
+        "whatsAppDescription": "Contact our team through the official Bridyra WhatsApp channel.",
+        "whatsAppLink": "Contact us on WhatsApp →",
+        "appSupportTitle": "Account and App Support",
+        "appSupportDescription": "For account issues, transaction enquiries, or technical support, please contact us directly through the customer service feature in the Bridyra app.",
+        "businessModelTitle": "Learn About Our Business Model",
+        "businessModelDescription": "Learn how Bridyra connects institution-sourced credit cases, intelligent matching technology, and global liquidity.",
+        "businessModelLink": "How Bridyra works →",
+        "companyTitle": "Company Information",
+        "acnLabel": "Australian Company Number (ACN):",
+        "registeredInLabel": "Registered in:",
+        "registeredIn": "Victoria, Australia"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "About Bridyra",
+        "contact": "Contact Bridyra",
+        "privacy": {
+          "title": "Privacy Policy"
+        },
+        "terms": {
+          "title": "Terms of Service"
+        },
+        "back": "Back to home"
+      },
+      "common": {
+        "questions": "For questions:"
+      }
+    }
+  },
+  "de-DE": {
+    "official": {
+      "hero": {
+        "description": "Das Geschäft von Bridyra basiert auf zulässigen Kreditfällen, die von Partnerinstituten bestätigt wurden und die Zulassungsstandards der Plattform erfüllen. Die Plattform unterstützt die Prüfung und Standardisierung der Fälle, die Risikobewertung, das intelligente Finanzierungs-Matching und die digitale Abwicklung und ermöglicht so die geordnete Koordination zwischen kurzfristiger Liquidität und langfristigem Forderungskapital in verschiedenen Geschäftsphasen."
+      },
+      "platform": {
+        "title": "Von Institutionen eingebrachte Kreditfälle als Einstieg: Verbindung von Technologie, Liquidität und langfristigem Kapital",
+        "boundaryDesc": "Partnerinstitute sind für die Ansprache von Schuldnerkunden, die Dokumentenerhebung, die Vorprüfung, die Einreichung zulässiger Kreditfälle und die anschließende Kundenbetreuung verantwortlich. Bridyra prüft und standardisiert gemäß den entsprechenden Kooperationsvereinbarungen zulässige Kreditfälle, die die Zulassungsstandards der Plattform erfüllen, bewertet Risiken, ordnet Kapital zu und unterstützt die digitale Abwicklung."
+      },
+      "team": {
+        "title": "Expertise in Finanzen, Risiko, Kapital und Technologie",
+        "description": "Bridyra wird von einem interdisziplinären Team aufgebaut; die Beratung umfasst Banking, Fintech, Kreditassets, Kapitalmärkte und grenzüberschreitende Finanzregulierung."
+      },
+      "footer": {
+        "company": "BRIDYRA PTY LTD.",
+        "registration": "ACN 701 263 907 · Registriert in Victoria, Australien",
+        "disclaimerTitle": "HAFTUNGSAUSSCHLUSS",
+        "disclaimer": "Die Inhalte dieser Website dienen ausschließlich der Vorstellung von Bridyra und damit zusammenhängenden Informationen. Sie stellen weder eine Anlage-, Finanzierungs- oder Transaktionsberatung noch eine Ertragsgarantie oder Zusage zu Geschäftsergebnissen dar. Konkrete Geschäftsbedingungen, Rechte und Pflichten sowie die damit verbundenen Risiken richten sich nach den anwendbaren Vereinbarungen und formellen Offenlegungsunterlagen.",
+        "copyright": "© 2026 Bridyra Pty Ltd. Alle Rechte vorbehalten."
+      },
+      "contact": {
+        "intro": "Für institutionelle Partnerschaften, Geschäftsanfragen oder Informationen zur Bridyra-Plattform kontaktieren Sie uns bitte über unsere offiziellen Kanäle.",
+        "businessTitle": "Wirtschaftliche und institutionelle Partnerschaften",
+        "businessDescription": "Für institutionelle Debt-Order-Partnerschaften, Kapital- und Liquiditätspartnerschaften oder andere geschäftliche Anfragen wenden Sie sich bitte per E-Mail an unser Team.",
+        "emailLabel": "Offizielle E-Mail:",
+        "whatsAppTitle": "WhatsApp Online-Anfragen",
+        "whatsAppQuestion": "Möchten Sie mehr über Bridyra erfahren oder benötigen Sie Hilfe bei einer allgemeinen Anfrage?",
+        "whatsAppDescription": "Kontaktieren Sie unser Team über den offiziellen Bridyra WhatsApp-Kanal.",
+        "whatsAppLink": "Kontaktieren Sie uns über WhatsApp →",
+        "appSupportTitle": "Konto- und App-Support",
+        "appSupportDescription": "Bei Kontoproblemen, Transaktionsanfragen oder technischem Support kontaktieren Sie uns bitte direkt über die Kundendienstfunktion in der Bridyra-App.",
+        "businessModelTitle": "Erfahren Sie mehr über unser Geschäftsmodell",
+        "businessModelDescription": "Erfahren Sie, wie Bridyra institutionell eingebrachte Kreditfälle, intelligente Matching-Technologie und globale Liquidität verbindet.",
+        "businessModelLink": "Wie Bridyra funktioniert →",
+        "companyTitle": "Unternehmensinformationen",
+        "acnLabel": "Australische Firmennummer (ACN):",
+        "registeredInLabel": "Registriert in:",
+        "registeredIn": "Victoria, Australien"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "Über Bridyra",
+        "contact": "Kontaktieren Sie Bridyra",
+        "privacy": {
+          "title": "Datenschutzrichtlinie"
+        },
+        "terms": {
+          "title": "Nutzungsbedingungen"
+        },
+        "back": "Zurück nach Hause"
+      },
+      "common": {
+        "questions": "Bei Fragen:"
+      }
+    }
+  },
+  "ar-SA": {
+    "official": {
+      "hero": {
+        "description": "تعتمد أعمال Bridyra على حالات ائتمانية مؤهلة تؤكدها المؤسسات الشريكة وتستوفي معايير القبول في المنصة. وتدعم المنصة مراجعة الحالات وتوحيدها وتقييم المخاطر والمطابقة الذكية للتمويل والتسوية الرقمية، بما يتيح التنسيق المنظم بين السيولة قصيرة الأجل ورأس مال المستحقات طويلة الأجل في مراحل العمل المختلفة."
+      },
+      "platform": {
+        "title": "الحالات الائتمانية المقدمة من المؤسسات كنقطة دخول تربط التقنية والسيولة ورأس المال طويل الأجل",
+        "boundaryDesc": "تتولى المؤسسات الشريكة التواصل مع عملاء الدين وجمع المستندات والمراجعة الأولية وتقديم الحالات الائتمانية المؤهلة وخدمة العملاء اللاحقة. ووفقاً لاتفاقيات التعاون ذات الصلة، تراجع Bridyra الحالات الائتمانية المؤهلة المستوفية لمعايير قبول المنصة وتوحدها وتقيّم مخاطرها وتطابقها مع رأس المال وتدعم التسوية الرقمية."
+      },
+      "team": {
+        "title": "خبرة عبر التمويل والمخاطر ورأس المال والتقنية",
+        "description": "تُبنى Bridyra بواسطة فريق متعدد التخصصات، مع خبرة استشارية تغطي البنوك والتكنولوجيا المالية وأصول الائتمان وأسواق رأس المال والتنظيم المالي عبر الحدود."
+      },
+      "footer": {
+        "company": "شركة بريديرا المحدودة",
+        "registration": "ACN 701 263 907 · مسجل في فيكتوريا، أستراليا",
+        "disclaimerTitle": "إخلاء المسؤولية",
+        "disclaimer": "يُقدم محتوى هذا الموقع فقط للتعريف بأعمال Bridyra والمعلومات ذات الصلة، ولا يشكل مشورة استثمارية أو تمويلية أو بشأن المعاملات، ولا ضماناً لأي عائد أو التزاماً بنتائج الأعمال. تخضع ترتيبات الأعمال المحددة والحقوق والالتزامات والمخاطر ذات الصلة للاتفاقيات السارية ووثائق الإفصاح الرسمية.",
+        "copyright": "© 2026 شركة بريديرا المحدودة جميع الحقوق محفوظة."
+      },
+      "contact": {
+        "intro": "للشراكات المؤسسية أو الاستفسارات التجارية أو الحصول على معلومات حول منصة Bridyra، يرجى التواصل معنا عبر قنواتنا الرسمية.",
+        "businessTitle": "الشراكات التجارية والمؤسساتية",
+        "businessDescription": "بالنسبة لشراكات الديون المؤسسية أو شراكات رأس المال والسيولة أو الاستفسارات التجارية الأخرى، يرجى الاتصال بفريقنا عبر البريد الإلكتروني.",
+        "emailLabel": "البريد الإلكتروني الرسمي:",
+        "whatsAppTitle": "الاستفسارات عبر الإنترنت واتساب",
+        "whatsAppQuestion": "هل تريد معرفة المزيد عن بريديرا أو تحتاج إلى مساعدة في استفسار عام؟",
+        "whatsAppDescription": "تواصل مع فريقنا عبر قناة بريديرا الرسمية على الواتساب.",
+        "whatsAppLink": "تواصل معنا على الواتساب →",
+        "appSupportTitle": "دعم الحساب والتطبيق",
+        "appSupportDescription": "بالنسبة لمشاكل الحساب أو الاستفسارات المتعلقة بالمعاملات أو الدعم الفني، يرجى الاتصال بنا مباشرة من خلال ميزة خدمة العملاء في تطبيق Bridyra.",
+        "businessModelTitle": "تعرف على نموذج أعمالنا",
+        "businessModelDescription": "تعرّف على كيفية ربط Bridyra بين الحالات الائتمانية المقدمة من المؤسسات وتقنية المطابقة الذكية والسيولة العالمية.",
+        "businessModelLink": "كيف تعمل بريديرا →",
+        "companyTitle": "معلومات الشركة",
+        "acnLabel": "رقم الشركة الأسترالية (ACN):",
+        "registeredInLabel": "مسجل في:",
+        "registeredIn": "فيكتوريا، أستراليا"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "حول بريديرا",
+        "contact": "تواصل مع بريديرا",
+        "privacy": {
+          "title": "سياسة الخصوصية"
+        },
+        "terms": {
+          "title": "شروط الخدمة"
+        },
+        "back": "العودة إلى المنزل"
+      },
+      "common": {
+        "questions": "للاستفسار:"
+      }
+    }
+  },
+  "fr-FR": {
+    "official": {
+      "hero": {
+        "description": "L’activité de Bridyra repose sur des dossiers de crédit admissibles confirmés par des institutions partenaires et conformes aux critères d’admission de la plateforme. Celle-ci prend en charge l’examen et la standardisation des dossiers, l’évaluation des risques, l’appariement intelligent des financements et le règlement numérique, afin de coordonner de manière ordonnée la liquidité à court terme et le capital de créances à long terme aux différentes étapes de l’activité."
+      },
+      "platform": {
+        "title": "Les dossiers de crédit provenant d’institutions comme point d’entrée, reliant technologie, liquidité et capital à long terme",
+        "boundaryDesc": "Les institutions partenaires sont responsables de la prise de contact avec les clients débiteurs, de la collecte des documents, de l’examen préliminaire, de la soumission des dossiers de crédit admissibles et du service client ultérieur. Conformément aux accords de coopération applicables, Bridyra examine et standardise les dossiers de crédit admissibles conformes aux critères d’admission de la plateforme, évalue les risques, apparie les capitaux et prend en charge le règlement numérique."
+      },
+      "team": {
+        "title": "Expertise en finance, risque, capital et technologie",
+        "description": "Bridyra est construite par une équipe pluridisciplinaire, avec une expertise conseil couvrant la banque, la fintech, les actifs de crédit, les marchés de capitaux et la régulation financière transfrontalière."
+      },
+      "footer": {
+        "company": "BRIDYRA PTY LTD",
+        "registration": "ACN 701 263 907 · Enregistrée à Victoria, Australie",
+        "disclaimerTitle": "AVERTISSEMENT",
+        "disclaimer": "Le contenu de ce site est fourni uniquement pour présenter Bridyra et les informations connexes. Il ne constitue aucun conseil en investissement, en financement ou en transaction, ni aucune garantie de rendement ou promesse de résultat commercial. Les modalités commerciales précises, les droits et obligations ainsi que les risques associés sont régis par les accords applicables et les documents d’information officiels.",
+        "copyright": "© 2026 Bridyra Pty Ltd. Tous droits réservés."
+      },
+      "contact": {
+        "intro": "Pour des partenariats institutionnels, des demandes commerciales ou des informations sur la plateforme Bridyra, veuillez nous contacter via nos canaux officiels.",
+        "businessTitle": "Partenariats commerciaux et institutionnels",
+        "businessDescription": "Pour les partenariats institutionnels d’ordre de dette, les partenariats de capital et de liquidité ou d’autres demandes commerciales, veuillez contacter notre équipe par e-mail.",
+        "emailLabel": "E-mail officiel :",
+        "whatsAppTitle": "Demandes en ligne WhatsApp",
+        "whatsAppQuestion": "Vous souhaitez en savoir plus sur Bridyra ou avez besoin d’aide pour une demande générale ?",
+        "whatsAppDescription": "Contactez notre équipe via le canal officiel Bridyra WhatsApp.",
+        "whatsAppLink": "Contactez-nous sur WhatsApp →",
+        "appSupportTitle": "Prise en charge des comptes et des applications",
+        "appSupportDescription": "Pour des problèmes de compte, des demandes de transactions ou une assistance technique, veuillez nous contacter directement via la fonction de service client de l'application Bridyra.",
+        "businessModelTitle": "Découvrez notre modèle commercial",
+        "businessModelDescription": "Découvrez comment Bridyra relie les dossiers de crédit provenant d’institutions, la technologie d’appariement intelligent et la liquidité mondiale.",
+        "businessModelLink": "Comment fonctionne Bridyra →",
+        "companyTitle": "Informations sur l'entreprise",
+        "acnLabel": "Numéro d'entreprise australien (ACN) :",
+        "registeredInLabel": "Inscrit à :",
+        "registeredIn": "Victoria, Australie"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "À propos de Bridyra",
+        "contact": "Contacter Bridyra",
+        "privacy": {
+          "title": "politique de confidentialité"
+        },
+        "terms": {
+          "title": "Conditions d'utilisation"
+        },
+        "back": "Retour à la maison"
+      },
+      "common": {
+        "questions": "Pour toute question :"
+      }
+    }
+  },
+  "pt-BR": {
+    "official": {
+      "hero": {
+        "description": "Os negócios da Bridyra se baseiam em casos de crédito elegíveis confirmados por instituições parceiras e em conformidade com os critérios de admissão da plataforma. A plataforma oferece revisão e padronização dos casos, avaliação de risco, correspondência inteligente de financiamento e liquidação digital, promovendo a coordenação ordenada entre liquidez de curto prazo e capital de recebíveis de longo prazo nas diferentes etapas do negócio."
+      },
+      "platform": {
+        "title": "Casos de crédito originados por instituições como ponto de entrada, conectando tecnologia, liquidez e capital de longo prazo",
+        "boundaryDesc": "As instituições parceiras são responsáveis pela captação de clientes de dívida, coleta de documentos, revisão preliminar, envio de casos de crédito elegíveis e atendimento posterior ao cliente. Conforme os acordos de cooperação pertinentes, a Bridyra revisa e padroniza os casos de crédito elegíveis que atendem aos critérios de admissão da plataforma, avalia riscos, faz a correspondência de capital e oferece suporte à liquidação digital."
+      },
+      "team": {
+        "title": "Expertise em finanças, risco, capital e tecnologia",
+        "description": "A Bridyra é construída por uma equipe multidisciplinar, com expertise consultiva que abrange banking, fintech, ativos de crédito, mercados de capitais e regulação financeira transfronteiriça."
+      },
+      "footer": {
+        "company": "BRIDYRA PTY LTD",
+        "registration": "ACN 701 263 907 · Registrado em Victoria, Austrália",
+        "disclaimerTitle": "AVISO LEGAL",
+        "disclaimer": "O conteúdo deste site destina-se exclusivamente a apresentar a Bridyra e informações relacionadas. Não constitui aconselhamento de investimento, financiamento ou transação, nem garantia de retorno ou compromisso quanto a resultados comerciais. Os acordos comerciais específicos, direitos e obrigações e riscos relacionados são regidos pelos contratos aplicáveis e pelos documentos formais de divulgação.",
+        "copyright": "© 2026 Bridyra Pty Ltd. Todos os direitos reservados."
+      },
+      "contact": {
+        "intro": "Para parcerias institucionais, dúvidas comerciais ou informações sobre a plataforma Bridyra, entre em contato conosco pelos nossos canais oficiais.",
+        "businessTitle": "Parcerias Empresariais e Institucionais",
+        "businessDescription": "Para parcerias institucionais para ordens de dívida, parcerias de capital e liquidez ou outras consultas comerciais, entre em contato com nossa equipe por e-mail.",
+        "emailLabel": "E-mail oficial:",
+        "whatsAppTitle": "Consultas on-line do WhatsApp",
+        "whatsAppQuestion": "Quer saber mais sobre Bridyra ou precisa de ajuda com uma dúvida geral?",
+        "whatsAppDescription": "Entre em contato com nossa equipe através do canal oficial do WhatsApp da Bridyra.",
+        "whatsAppLink": "Entre em contato conosco pelo WhatsApp →",
+        "appSupportTitle": "Suporte para conta e aplicativo",
+        "appSupportDescription": "Para problemas de conta, dúvidas sobre transações ou suporte técnico, entre em contato conosco diretamente por meio do recurso de atendimento ao cliente no aplicativo Bridyra.",
+        "businessModelTitle": "Conheça nosso modelo de negócios",
+        "businessModelDescription": "Saiba como a Bridyra conecta casos de crédito originados por instituições, tecnologia de correspondência inteligente e liquidez global.",
+        "businessModelLink": "Como funciona Bridyra →",
+        "companyTitle": "Informações da empresa",
+        "acnLabel": "Número da empresa australiana (ACN):",
+        "registeredInLabel": "Registrado em:",
+        "registeredIn": "Vitória, Austrália"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "Sobre Bridyra",
+        "contact": "Contato Bridyra",
+        "privacy": {
+          "title": "política de Privacidade"
+        },
+        "terms": {
+          "title": "Termos de Serviço"
+        },
+        "back": "De volta para casa"
+      },
+      "common": {
+        "questions": "Em caso de dúvidas:"
+      }
+    }
+  },
+  "es-ES": {
+    "official": {
+      "hero": {
+        "description": "La actividad de Bridyra se basa en casos de crédito elegibles confirmados por instituciones asociadas y que cumplen los criterios de admisión de la plataforma. La plataforma ofrece revisión y estandarización de los casos, evaluación de riesgos, asignación inteligente de financiación y liquidación digital, facilitando la coordinación ordenada entre la liquidez a corto plazo y el capital de créditos a largo plazo en las distintas etapas del negocio."
+      },
+      "platform": {
+        "title": "Casos de crédito originados por instituciones como punto de entrada, conectando tecnología, liquidez y capital a largo plazo",
+        "boundaryDesc": "Las instituciones asociadas se encargan del contacto con los clientes de deuda, la recopilación de documentos, la revisión preliminar, la presentación de casos de crédito elegibles y el servicio posterior al cliente. Conforme a los acuerdos de cooperación aplicables, Bridyra revisa y estandariza los casos de crédito elegibles que cumplen los criterios de admisión de la plataforma, evalúa los riesgos, asigna el capital y presta apoyo a la liquidación digital."
+      },
+      "team": {
+        "title": "Experiencia en finanzas, riesgo, capital y tecnología",
+        "description": "Bridyra está construida por un equipo interdisciplinar, con expertise asesora que abarca banca, fintech, activos de crédito, mercados de capitales y regulación financiera transfronteriza."
+      },
+      "footer": {
+        "company": "BRIDYRA PTY LTD",
+        "registration": "ACN 701 263 907 · Registrado en Victoria, Australia",
+        "disclaimerTitle": "AVISO LEGAL",
+        "disclaimer": "El contenido de este sitio web se facilita únicamente para presentar Bridyra y la información relacionada. No constituye asesoramiento de inversión, financiación o transacción, ni garantía de rentabilidad o compromiso sobre resultados comerciales. Los acuerdos comerciales concretos, los derechos y obligaciones y los riesgos relacionados se rigen por los contratos aplicables y los documentos formales de divulgación.",
+        "copyright": "© 2026 Bridyra Pty Ltd. Todos los derechos reservados."
+      },
+      "contact": {
+        "intro": "Para alianzas institucionales, consultas comerciales o información sobre la plataforma Bridyra, contáctenos a través de nuestros canales oficiales.",
+        "businessTitle": "Alianzas empresariales e institucionales",
+        "businessDescription": "Para asociaciones institucionales de orden de deuda, asociaciones de capital y liquidez u otras consultas comerciales, comuníquese con nuestro equipo por correo electrónico.",
+        "emailLabel": "Correo electrónico oficial:",
+        "whatsAppTitle": "Consultas en línea por WhatsApp",
+        "whatsAppQuestion": "¿Quiere obtener más información sobre Bridyra o necesita ayuda con una consulta general?",
+        "whatsAppDescription": "Contacta con nuestro equipo a través del canal oficial de WhatsApp de Bridyra.",
+        "whatsAppLink": "Contáctanos por WhatsApp →",
+        "appSupportTitle": "Soporte de cuentas y aplicaciones",
+        "appSupportDescription": "Para problemas con la cuenta, consultas sobre transacciones o soporte técnico, contáctenos directamente a través de la función de servicio al cliente en la aplicación Bridyra.",
+        "businessModelTitle": "Conozca nuestro modelo de negocio",
+        "businessModelDescription": "Descubra cómo Bridyra conecta casos de crédito originados por instituciones, tecnología de asignación inteligente y liquidez global.",
+        "businessModelLink": "Cómo funciona Bridyra →",
+        "companyTitle": "Información de la empresa",
+        "acnLabel": "Número de empresa australiana (ACN):",
+        "registeredInLabel": "Registrado en:",
+        "registeredIn": "Bandera de Australia"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "Acerca de Bridyra",
+        "contact": "Contacto bridyra",
+        "privacy": {
+          "title": "política de privacidad"
+        },
+        "terms": {
+          "title": "Términos de servicio"
+        },
+        "back": "De vuelta a casa"
+      },
+      "common": {
+        "questions": "Si tiene dudas:"
+      }
+    }
+  },
+  "ru-RU": {
+    "official": {
+      "hero": {
+        "description": "Деятельность Bridyra основана на подходящих кредитных кейсах, подтвержденных партнерскими учреждениями и соответствующих критериям допуска платформы. Платформа обеспечивает проверку и стандартизацию кейсов, оценку рисков, интеллектуальный подбор финансирования и цифровые расчеты, способствуя упорядоченной координации краткосрочной ликвидности и долгосрочного капитала требований на разных этапах бизнеса."
+      },
+      "platform": {
+        "title": "Кредитные кейсы от учреждений как точка входа, соединяющая технологии, ликвидность и долгосрочный капитал",
+        "boundaryDesc": "Партнерские учреждения отвечают за взаимодействие с долговыми клиентами, сбор документов, предварительную проверку, подачу подходящих кредитных кейсов и последующее обслуживание клиентов. В соответствии с применимыми соглашениями о сотрудничестве Bridyra проверяет и стандартизирует подходящие кредитные кейсы, отвечающие критериям допуска платформы, оценивает риски, сопоставляет капитал и поддерживает цифровые расчеты."
+      },
+      "team": {
+        "title": "Экспертиза в финансах, рисках, капитале и технологиях",
+        "description": "Bridyra создается междисциплинарной командой; консультативная экспертиза охватывает банки, финтех, кредитные активы, рынки капитала и трансграничное финансовое регулирование."
+      },
+      "footer": {
+        "company": "ООО «БРИДИРА ПТИ»",
+        "registration": "ACN 701 263 907 · Зарегистрировано в Виктории, Австралия",
+        "disclaimerTitle": "ОТКАЗ ОТ ОТВЕТСТВЕННОСТИ",
+        "disclaimer": "Содержимое этого сайта предназначено исключительно для представления Bridyra и связанной информации. Оно не является инвестиционной, финансовой или транзакционной рекомендацией, гарантией доходности либо обещанием делового результата. Конкретные условия бизнеса, права, обязанности и связанные риски определяются применимыми соглашениями и официальными документами о раскрытии информации.",
+        "copyright": "© 2026 ООО «Бридира Пти». Все права защищены."
+      },
+      "contact": {
+        "intro": "По вопросам институционального партнерства, деловых запросов или информации о платформе Bridyra свяжитесь с нами по нашим официальным каналам.",
+        "businessTitle": "Деловое и институциональное партнерство",
+        "businessDescription": "По вопросам институциональных партнерств по погашению долга, партнерств по капиталу и ликвидности или по другим деловым вопросам обращайтесь к нашей команде по электронной почте.",
+        "emailLabel": "Официальная электронная почта:",
+        "whatsAppTitle": "WhatsApp онлайн-запросы",
+        "whatsAppQuestion": "Хотите узнать больше о Бридыре или вам нужна помощь с общим запросом?",
+        "whatsAppDescription": "Свяжитесь с нашей командой через официальный канал Bridyra в WhatsApp.",
+        "whatsAppLink": "Свяжитесь с нами в WhatsApp →",
+        "appSupportTitle": "Поддержка учетной записи и приложений",
+        "appSupportDescription": "По вопросам учетной записи, запросам о транзакциях или технической поддержке свяжитесь с нами напрямую через функцию обслуживания клиентов в приложении Bridyra.",
+        "businessModelTitle": "Узнайте о нашей бизнес-модели",
+        "businessModelDescription": "Узнайте, как Bridyra связывает кредитные кейсы от учреждений, технологии интеллектуального подбора и глобальную ликвидность.",
+        "businessModelLink": "Как работает Бридыра →",
+        "companyTitle": "Информация о компании",
+        "acnLabel": "Номер австралийской компании (ACN):",
+        "registeredInLabel": "Зарегистрировано в:",
+        "registeredIn": "Виктория, Австралия"
+      }
+    },
+    "drilldown": {
+      "pages": {
+        "about": "О Бридыре",
+        "contact": "Связаться с Бридырой",
+        "privacy": {
+          "title": "политика конфиденциальности"
+        },
+        "terms": {
+          "title": "Условия использования"
+        },
+        "back": "Вернуться домой"
+      },
+      "common": {
+        "questions": "По вопросам:"
+      }
+    }
+  }
+}

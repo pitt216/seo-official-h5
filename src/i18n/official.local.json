@@ -1,0 +1,2260 @@
+{
+  "en-US": {
+    "languageName": "English",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "Fees are calculated and allocated at each business stage under the relevant agreements and applicable rules. Fees, returns and risks depend on the specific arrangements; the platform does not promise fixed returns or profits. See the Bridyra Whitepaper for details.",
+          "kicker": "04 / BUSINESS MODEL",
+          "link": "Read the Business Model Section of the Bridyra Whitepaper",
+          "title": "Segmented Accounting · Transparent Allocation"
+        },
+        "capital": {
+          "description": "Bridyra uses a two-tier capital structure to separate immediate order liquidity from long-term receivables, allowing different capital sources to work together within clearly defined roles and accounting boundaries.",
+          "kicker": "03 / CAPITAL ARCHITECTURE",
+          "longDesc": "Bridyra’s long-term capital, bank and institutional financing, private credit, and institutional purchases of receivables",
+          "longLabel": "LONG-TERM",
+          "longTitle": "Long-Term Debt Capital",
+          "principle": "Fund Management Principles",
+          "principleDesc": "The platform classifies and manages different types of funds and their settlement records according to the relevant business arrangements. Specific fund uses, availability and restrictions are governed by the applicable agreements and platform rules.",
+          "shortDesc": "Bridyra’s own capital, financing proceeds, and liquidity provided by selected institutions",
+          "shortLabel": "SHORT-TERM",
+          "shortTitle": "Short-Term Order Liquidity",
+          "title": "Short-Term Funding Supports Transaction Execution; Long-Term Capital Supports Receivables Management"
+        },
+        "compliance": {
+          "card1": "Entity Incorporation",
+          "card2": "Institutional Onboarding & KYB",
+          "card3": "Order Review",
+          "card4": "KYC / AML",
+          "card5": "Security & Data Compliance",
+          "description": "Bridyra continuously conducts compliance reviews and risk management around partner-institution admission, verification of order information and required authorizations, customer identification, anti-money-laundering measures, and data protection.",
+          "kicker": "06 / COMPLIANCE & RISK",
+          "status1": "Completed",
+          "status2": "Ongoing",
+          "status3": "Ongoing",
+          "status4": "Ongoing",
+          "status5": "Ongoing Improvement",
+          "title": "Multi-Layer Risk Management from Institutional Admission to Order Review"
+        },
+        "contact": {
+          "businessModelDescription": "Learn how Bridyra connects institution-sourced credit cases, intelligent matching technology, and global liquidity."
+        },
+        "cta": {
+          "contact": "Contact Team",
+          "description": "We welcome inquiries from debt-originating institutions, capital partners, ecosystem partners, and organizations interested in the product. Contact our team to learn more.",
+          "kicker": "BRIDYRA / 2026",
+          "title": "Connecting Institution-Sourced Credit Opportunities with Capital",
+          "whitepaper": "Learn About the Platform Model"
+        },
+        "experiences": {
+          "description": "Experiences and feedback shared by registered Bridyra members after public authorization. This is not an official review board or a guaranteed-returns showcase.",
+          "heat": "Recommended heat",
+          "homeKicker": "MEMBER EXPERIENCES",
+          "homeTitle": "Experiences from registered members",
+          "homeViewAll": "View all experiences"
+        },
+        "faq": {
+          "a1": "Bridyra's business is based on eligible credit cases confirmed by partner institutions and meeting platform admission standards. The platform supports case review and standardization, risk assessment, intelligent funding matching, and digital settlement, enabling orderly coordination between short-term liquidity and long-term receivables capital at different business stages.",
+          "a2": "A seven-stage operating lifecycle that clearly separates short-term liquidity settlement from long-term receivables management, from institutional order intake through ongoing receivables management.",
+          "a3": "Partner institutions are responsible for reaching debt customers, collecting documentation, conducting preliminary reviews, submitting eligible credit cases, and providing subsequent customer service. Under the relevant cooperation agreements, Bridyra reviews and standardizes qualifying orders, assesses risk, matches capital, and supports digital settlement.",
+          "a4": "The platform classifies and manages different types of funds and their settlement records according to the relevant business arrangements. Specific fund uses, availability and restrictions are governed by the applicable agreements and platform rules.",
+          "a5": "Use the Contact page or the official mailbox published on this website for institutional partnerships, capital cooperation, or to request the whitepaper.",
+          "kicker": "FAQ",
+          "q1": "What is Bridyra?",
+          "q2": "How does Bridyra work?",
+          "q3": "Who originates the debt orders?",
+          "q4": "How are funds accounted for?",
+          "q5": "How can I contact Bridyra?",
+          "title": "Frequently Asked Questions"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD",
+          "copyright": "© 2026 Bridyra Pty Ltd. All rights reserved.",
+          "disclaimer": "The content of this website is provided solely to introduce Bridyra and related information. It does not constitute investment, financing, or transaction advice, nor any guarantee of returns or commitment regarding business outcomes. Specific business arrangements, rights and obligations, and related risks are governed by the applicable agreements and formal disclosure documents.",
+          "disclaimerTitle": "DISCLAIMER",
+          "iosDownload": "iOS Download",
+          "registration": "ACN 701 263 907 · Registered in Victoria, Australia"
+        },
+        "hero": {
+          "accent": "Opportunities with Capital",
+          "architecture": "System Architecture",
+          "cardLabel": "Institution-Sourced Credit Cases",
+          "description": "Bridyra's business is based on eligible credit cases confirmed by partner institutions and meeting platform admission standards. The platform supports case review and standardization, risk assessment, intelligent funding matching, and digital settlement, enabling orderly coordination between short-term liquidity and long-term receivables capital at different business stages.",
+          "eyebrow": "Institution-Sourced Credit Cases · Smart Liquidity Matching · USDT / USDC Settlement",
+          "model": "Institution-led model",
+          "networkKicker": "BRIDYRA NETWORK",
+          "networkTitle": "Institutional Credit Collaboration Network",
+          "primary": "Explore Platform",
+          "role1Desc": "Receive relevant services through partner institutions and fulfill the corresponding debt obligations under the applicable agreements.",
+          "role1Title": "Borrowers",
+          "role2Desc": "Responsible for customer outreach, document collection, preliminary review, and submission of eligible credit cases.",
+          "role2Title": "Partner Institutions",
+          "role3Desc": "Reviews and standardizes orders, assesses risk, intelligently matches capital, and supports digital settlement under the applicable cooperation agreements.",
+          "role3Title": "Bridyra",
+          "role4Desc": "Provide short-term liquidity or participate in long-term receivables capital arrangements, depending on the business stage and applicable agreements.",
+          "role4Title": "Capital Providers",
+          "secondary": "Institutional Partnerships",
+          "synergyDesc": "Each participant processes orders, coordinates funding, and carries out subsequent management around eligible credit cases in accordance with the relevant agreements and allocation of responsibilities.",
+          "synergyTitle": "Four-Party Collaboration · Based on Actual Orders",
+          "title": "Connecting Institution-Sourced Credit"
+        },
+        "how": {
+          "description": "A seven-stage operating lifecycle that clearly separates short-term liquidity settlement from long-term receivables management.",
+          "kicker": "02 / HOW IT WORKS",
+          "step1Desc": "Partner institutions acquire customers, conduct preliminary reviews, obtain the required authorizations, and submit debt orders that meet the applicable standards.",
+          "step1Title": "Institutional Case Submission",
+          "step2Desc": "Bridyra reviews debt authenticity, identity information, repayment capacity, and order completeness.",
+          "step2Title": "Credit Information Verification",
+          "step3Desc": "Orders are matched with funding sources based on amount, risk tier, funding term, cost, and available capacity.",
+          "step3Title": "Intelligent Funding Matching",
+          "step4Desc": "Under the applicable agreement, matched funds are used to address existing credit-card balances or complete the relevant debt arrangement.",
+          "step4Title": "Existing Debt Processing",
+          "step5Desc": "A new long-term receivable is created under a formal agreement, with the principal, term, and ongoing repayment obligations clearly defined.",
+          "step5Title": "Creation of a Long-Term Receivable",
+          "step6Desc": "Once the order is completed and the agreed conditions are met, the short-term liquidity funding is settled.",
+          "step6Title": "Short-Term Liquidity Settlement",
+          "step7Desc": "Partner institutions and Bridyra manage the performance of long-term receivables, account status, and related risks on an ongoing basis, in line with their respective responsibilities.",
+          "step7Title": "Ongoing Receivables Management",
+          "title": "From Institutional Order Intake to Long-Term Receivables Management"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "AUSTRALIAN ACN",
+          "certificate": "View Official Registration Records",
+          "date": "11 Aug 2026",
+          "dateLabel": "REGISTRATION DATE",
+          "entity": "BRIDYRA PTY LTD",
+          "entityLabel": "LEGAL ENTITY",
+          "jurisdiction": "Victoria",
+          "jurisdictionLabel": "REGISTERED IN",
+          "msbRegistrationLabel": "Registration Number",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "Search FinCEN Registry",
+          "msbTitle": "U.S. FinCEN MSB Registration",
+          "view": "View Full Size"
+        },
+        "market": {
+          "description": "Bridyra sits at the intersection of fintech, credit-card debt management, private credit, and Web3-based digital settlement, using institutional order channels to create a more standardized entry point for debt assets.",
+          "kicker": "07 / MARKET OPPORTUNITY",
+          "metric1": "Global Credit-Card Debt",
+          "metric2": "Historical Indicator of Credit-Card Delinquency Risk",
+          "metric3": "Average APRs in Major Economies",
+          "reference2025": "2025 MARKET REFERENCE",
+          "title": "Changes in the Credit-Card Debt Market Highlight the Need for Institutional Financial Infrastructure",
+          "whitepaperReference": "WHITEPAPER MARKET REFERENCE"
+        },
+        "member": {
+          "description": "A 7-tier membership program reflecting verified order volume, account stability, compliance track record, and access privilege. Bridyra does not issue native tokens."
+        },
+        "metrics": {
+          "description": "From institution-sourced credit cases to digital-asset settlement, Bridyra connects institutional credit operations with capital resources through structured business collaboration, intelligent funding matching, and digital settlement technology. The figures below show the scale, reach, and technical performance of the associated business network.",
+          "footnote": "Data as of September 1, 2026. The applicable statistical definitions and data sources should be confirmed against relevant business records, collaboration-network data, and technical monitoring results. Debt-order opportunity value does not equal completed order value, and the number of accounts and wallets may not represent unique users. Technical indicators are reported according to the applicable monitoring periods and measurement methods.",
+          "kicker": "NETWORK AT A GLANCE",
+          "primary1Title": "Cumulative Debt Order Opportunity Value",
+          "primary2Title": "Cumulative Digital Asset Settlement Value",
+          "primary3Title": "Connected Accounts and Wallets",
+          "primary4Title": "Business and Partnership Regions",
+          "primary5Title": "Institutional and Ecosystem Partners",
+          "stat1Title": "24/7 Digital Settlement Support",
+          "stat2Title": "USDT / USDC Settlement Support",
+          "stat3Title": "Risk Assessment Indicators",
+          "stat4Title": "Intelligent Matching Response Time",
+          "stat4Value": "< 3 sec",
+          "stat5Title": "Platform Availability",
+          "stat6Meta": "Classic to Legend",
+          "stat6Title": "Member Growth Tiers",
+          "title": "Bridyra's Institutional Credit Network in Data"
+        },
+        "nav": {
+          "about": "Learn About Bridyra",
+          "business": "Business Model",
+          "capital": "Capital Structure",
+          "capitalMode": "Capital Partnerships",
+          "companyInfo": "Company Information",
+          "compliance": "Compliance & Risk",
+          "complianceRisk": "Compliance & Risk",
+          "contact": "Contact Us",
+          "experiencesFeedback": "User Experiences & Feedback",
+          "faq": "FAQ",
+          "how": "How It Works",
+          "metrics": "Network Metrics",
+          "network": "Platform Network",
+          "newsUpdates": "News & Updates",
+          "participants": "Participants",
+          "platform": "Platform",
+          "platformOverview": "Platform Overview",
+          "roadmap": "Roadmap",
+          "security": "Tech & Security",
+          "settlement": "Digital Settlement",
+          "support": "Support",
+          "techCompliance": "Tech & Compliance",
+          "updates": "Updates & Feedback"
+        },
+        "news": {
+          "all": "All",
+          "backToList": "Back to News & Updates",
+          "categories": "Categories",
+          "category": {
+            "announcements": "Announcements",
+            "company-news": "Company News",
+            "industry": "Industry Insights",
+            "product": "Product Updates"
+          },
+          "copyLink": "Copy link",
+          "description": "Official company news, platform announcements, product updates, and industry insights from Bridyra.",
+          "empty": "No articles in this category yet.",
+          "heat": "Recommended heat",
+          "homeKicker": "FROM THE NEWSROOM",
+          "homeTitle": "Latest official updates",
+          "homeViewAll": "View all news",
+          "kicker": "News & Updates",
+          "notFound": "This article is unavailable.",
+          "readMore": "Read more",
+          "related": "Related articles",
+          "title": "News & Updates",
+          "viewAll": "View all",
+          "views": "Views"
+        },
+        "platform": {
+          "boundary": "Business Boundary",
+          "boundaryDesc": "Partner institutions are responsible for reaching credit customers, collecting documentation, conducting preliminary reviews, submitting eligible credit cases, and providing subsequent customer service. Under the relevant cooperation agreements, Bridyra reviews and standardizes eligible credit cases that meet platform admission standards, assesses risk, matches funding, and supports digital settlement.",
+          "card1": "Institution-Sourced Credit Cases",
+          "card2": "Credit Information Verification",
+          "card3": "Tiered Capital Partnerships",
+          "card4": "Web3 Digital Settlement",
+          "description": "Bridyra operates on eligible credit cases submitted by partner institutions and meeting platform admission standards, providing case review and standardization, risk assessment, intelligent funding matching, and digital settlement support.",
+          "kicker": "01 / PLATFORM",
+          "model": "Institution-led model",
+          "title": "Institution-Sourced Credit Cases as the Entry Point, Connecting Technology, Liquidity, and Long-Term Capital"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "Scope of Application and Acceptance"
+            }
+          },
+          "title": "BRIDYRA Privacy Policy"
+        },
+        "roadmap": {
+          "kicker": "09 / ROADMAP",
+          "phase1": "R&D Phase",
+          "phase1Desc": "Core platform architecture, risk-assessment and credit-scoring algorithms, multi-jurisdiction research, and technical development.",
+          "phase2": "Pre-Launch Phase",
+          "phase2Desc": "Beta testing, security audits, risk-control validation, UI/UX optimization, and development of KYC/AML and institutional onboarding capabilities.",
+          "phase3": "Market Launch Phase",
+          "phase3Desc": "Legal entity established; global platform launch; onboarding of institution-sourced credit cases; and multi-currency, multi-region, and mobile deployment.",
+          "phase4": "Scaling & Expansion",
+          "phase4Desc": "Upgrade the AI risk model, deepen institutional partnerships, build long-term capital channels, and explore additional debt use cases.",
+          "phase5": "Global Network Scale",
+          "phase5Desc": "Build a multi-regional institutional order network and long-term capital framework; advance warehouse facilities, forward-flow arrangements, and institutional purchases of receivables.",
+          "title": "From Core R&D to a Global Debt Management Network"
+        },
+        "search": {
+          "empty": "No matches on this page",
+          "label": "Search page content",
+          "placeholder": "Search this page"
+        },
+        "security": {
+          "card1": "Institutional Order Intake & Standardization",
+          "card2": "Intelligent Matching Engine",
+          "card3": "Risk Assessment Framework",
+          "card4": "On-Chain Settlement Tracking",
+          "card5": "Multi-Layer Security Architecture",
+          "card6": "Secure Cloud Infrastructure",
+          "description": "Bridyra uses a hybrid technology architecture that integrates intelligent matching, risk assessment, digital settlement, and account security, while continuously improving its security and compliance capabilities.",
+          "kicker": "05 / TECHNOLOGY & SECURITY",
+          "title": "Greater Visibility and Control for Every Digital Settlement"
+        },
+        "team": {
+          "card1": "Fintech & Debt Management",
+          "card1Meta": "Fintech & Debt Operations",
+          "card2": "Blockchain & Distributed Systems",
+          "card2Meta": "Blockchain & Distributed Systems",
+          "card3": "Risk Management & Credit Scoring",
+          "card3Meta": "Risk & Credit Scoring",
+          "card4": "Capital & Institutional Partnerships",
+          "card4Meta": "Capital Markets & Institutional",
+          "card5": "International Financial Compliance",
+          "card5Meta": "International Compliance",
+          "card6": "Product & User Experience",
+          "card6Meta": "Product & UX Strategy",
+          "description": "Bridyra is built by a cross-disciplinary team, with advisory expertise spanning banking, fintech, credit assets, capital markets, and cross-border financial regulation.",
+          "kicker": "08 / TEAM & ADVISORS",
+          "title": "Expertise Across Finance, Risk, Capital, and Technology"
+        },
+        "terms": {
+          "title": "BRIDYRA Terms of Service"
+        }
+      }
+    }
+  },
+  "de-DE": {
+    "languageName": "Deutsch",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "Gebühren werden je Geschäftsphase nach den geltenden Vereinbarungen und Regeln berechnet und verteilt. Gebühren, Erträge und Risiken hängen von den jeweiligen Bedingungen ab; feste Erträge oder Gewinne werden nicht zugesagt. Einzelheiten enthält das Bridyra-Whitepaper.",
+          "kicker": "04/GESCHÄFTSMODELL",
+          "link": "Das Kapitel Geschäftsmodell im Bridyra-Whitepaper lesen",
+          "title": "Segmentierte Buchhaltung · Transparente Zuordnung"
+        },
+        "capital": {
+          "description": "Bridyra nutzt eine zweistufige Kapitalstruktur, um sofortige Auftragsliquidität von langfristigen Forderungen zu trennen, sodass unterschiedliche Kapitalquellen in klar definierten Rollen und Buchungsgrenzen zusammenarbeiten.",
+          "kicker": "03 / KAPITALSTRUKTUR",
+          "longDesc": "Langfristiges Kapital von Bridyra, Bank- und Institutsfinanzierung, Private Credit und institutionelle Forderungskäufe",
+          "longLabel": "LANGFRISTIG",
+          "longTitle": "Langfristiges Fremdkapital",
+          "principle": "Grundsätze der Fondsverwaltung",
+          "principleDesc": "Die Plattform verbucht und verwaltet unterschiedliche Mittelarten und ihre Abrechnungsdaten nach den jeweiligen Geschäftsvereinbarungen. Verwendung, Verfügbarkeit und Beschränkungen richten sich nach den geltenden Vereinbarungen und Plattformregeln.",
+          "shortDesc": "Eigenkapital von Bridyra, Finanzierungsmittel und Liquidität ausgewählter Institute",
+          "shortLabel": "KURZFRISTIG",
+          "shortTitle": "Kurzfristige Orderliquidität",
+          "title": "Kurzfristige Finanzierung unterstützt die Transaktionsausführung; langfristiges Kapital unterstützt das Forderungsmanagement"
+        },
+        "compliance": {
+          "card1": "Gewerbeanmeldung",
+          "card2": "Institutionelle Zulassung und KYB",
+          "card3": "Auftragsprüfung",
+          "card4": "KYC / AML",
+          "card5": "Sicherheit & Daten-Compliance",
+          "description": "Bridyra führt fortlaufend Compliance-Prüfungen und Risikomanagement in den Bereichen Zulassung von Partnerinstituten, Prüfung von Auftragsinformationen und erforderlichen Vollmachten, Kundenidentifizierung, Geldwäscheprävention und Datenschutz durch.",
+          "kicker": "06/EINHALTUNG VON VORSCHRIFTEN UND RISIKEN",
+          "status1": "abgeschlossen",
+          "status2": "Laufend",
+          "status3": "Laufend",
+          "status4": "Laufend",
+          "status5": "Laufende Verbesserung",
+          "title": "Mehrstufiges Risikomanagement von der Institutszulassung bis zur Auftragsprüfung"
+        },
+        "contact": {
+          "businessModelDescription": "Erfahren Sie, wie Bridyra institutionell eingebrachte Kreditfälle, intelligente Matching-Technologie und globale Liquidität verbindet."
+        },
+        "cta": {
+          "contact": "Kontaktiere das Team",
+          "description": "Wir begrüßen Anfragen von schuldenoriginierenden Instituten, Kapitalpartnern, Ökosystempartnern und Organisationen mit Produktinteresse. Kontaktieren Sie unser Team, um mehr zu erfahren.",
+          "kicker": "BRIDYRA/2026",
+          "title": "Von Institutionen stammende Kreditmöglichkeiten mit Kapital verbinden",
+          "whitepaper": "Plattformmodell kennenlernen"
+        },
+        "experiences": {
+          "description": "Erfahrungen und Feedback, die von registrierten Bridyra-Mitgliedern nach öffentlicher Freigabe geteilt wurden. Dies ist weder ein offizielles Bewertungsportal noch eine Präsentation garantierter Renditen.",
+          "heat": "Empfehlungswert",
+          "homeKicker": "MITGLIEDERERFAHRUNGEN",
+          "homeTitle": "Erfahrungen registrierter Mitglieder",
+          "homeViewAll": "Alle Erfahrungen anzeigen"
+        },
+        "faq": {
+          "a1": "Das Geschäft von Bridyra basiert auf zulässigen Kreditfällen, die von Partnerinstituten bestätigt wurden und die Zulassungsstandards der Plattform erfüllen. Die Plattform unterstützt die Prüfung und Standardisierung der Fälle, die Risikobewertung, das intelligente Finanzierungs-Matching und die digitale Abwicklung und ermöglicht so die geordnete Koordination zwischen kurzfristiger Liquidität und langfristigem Forderungskapital in verschiedenen Geschäftsphasen.",
+          "a2": "Ein siebenstufiger Betriebszyklus trennt klar die kurzfristige Liquiditätsabwicklung vom langfristigen Forderungsmanagement – von der Aufnahme institutioneller Aufträge bis zur laufenden Verwaltung.",
+          "a3": "Partnerinstitute sind für die Ansprache von Schuldnerkunden, die Dokumentenerhebung, die Vorprüfung, die Einreichung zulässiger Kreditfälle und die anschließende Kundenbetreuung verantwortlich. Bridyra prüft und standardisiert gemäß den entsprechenden Kooperationsvereinbarungen qualifizierte Aufträge, bewertet Risiken, ordnet Kapital zu und unterstützt die digitale Abwicklung.",
+          "a4": "Die Plattform verbucht und verwaltet unterschiedliche Mittelarten und ihre Abrechnungsdaten nach den jeweiligen Geschäftsvereinbarungen. Verwendung, Verfügbarkeit und Beschränkungen richten sich nach den geltenden Vereinbarungen und Plattformregeln.",
+          "a5": "Nutzen Sie die Kontaktseite oder das auf dieser Website veröffentlichte offizielle Postfach für institutionelle Partnerschaften, Kapitalkooperation oder die Anforderung des Whitepapers.",
+          "kicker": "FAQ",
+          "q1": "Was ist Bridyra?",
+          "q2": "Wie funktioniert Bridyra?",
+          "q3": "Wer originiert die Schuldenaufträge?",
+          "q4": "Wie werden die Mittel verbucht?",
+          "q5": "Wie kann ich Bridyra kontaktieren?",
+          "title": "Häufig gestellte Fragen"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD.",
+          "copyright": "© 2026 Bridyra Pty Ltd. Alle Rechte vorbehalten.",
+          "disclaimer": "Die Inhalte dieser Website dienen ausschließlich der Vorstellung von Bridyra und damit zusammenhängenden Informationen. Sie stellen weder eine Anlage-, Finanzierungs- oder Transaktionsberatung noch eine Ertragsgarantie oder Zusage zu Geschäftsergebnissen dar. Konkrete Geschäftsbedingungen, Rechte und Pflichten sowie die damit verbundenen Risiken richten sich nach den anwendbaren Vereinbarungen und formellen Offenlegungsunterlagen.",
+          "disclaimerTitle": "HAFTUNGSAUSSCHLUSS",
+          "iosDownload": "iOS-Download",
+          "registration": "ACN 701 263 907 · Registriert in Victoria, Australien"
+        },
+        "hero": {
+          "accent": "mit Kapital verbinden",
+          "architecture": "Systemarchitektur",
+          "cardLabel": "Von Institutionen eingebrachte Kreditfälle",
+          "description": "Das Geschäft von Bridyra basiert auf zulässigen Kreditfällen, die von Partnerinstituten bestätigt wurden und die Zulassungsstandards der Plattform erfüllen. Die Plattform unterstützt die Prüfung und Standardisierung der Fälle, die Risikobewertung, das intelligente Finanzierungs-Matching und die digitale Abwicklung und ermöglicht so die geordnete Koordination zwischen kurzfristiger Liquidität und langfristigem Forderungskapital in verschiedenen Geschäftsphasen.",
+          "eyebrow": "Von Institutionen eingebrachte Kreditfälle · Intelligentes Liquiditäts-Matching · USDT / USDC-Abwicklung",
+          "model": "Institutionsgeführtes Modell",
+          "networkKicker": "BRIDYRA-NETZWERK",
+          "networkTitle": "Institutionelles Kreditkooperationsnetzwerk",
+          "primary": "Erkunden Sie die Plattform",
+          "role1Desc": "Erhalten relevante Leistungen über Partnerinstitute und erfüllen ihre entsprechenden Schuldverpflichtungen gemäß den anwendbaren Vereinbarungen.",
+          "role1Title": "Kreditnehmer",
+          "role2Desc": "Verantwortlich für Kundenansprache, Dokumentenerhebung, Vorprüfung und Einreichung zulässiger Kreditfälle.",
+          "role2Title": "Kooperierende Agenturen",
+          "role3Desc": "Prüft und standardisiert Aufträge, bewertet Risiken, ordnet Kapital intelligent zu und unterstützt die digitale Abwicklung gemäß den Kooperationsvereinbarungen.",
+          "role3Title": "Bridyra",
+          "role4Desc": "Stellen je nach Geschäftsphase und den entsprechenden Vereinbarungen kurzfristige Liquidität bereit oder beteiligen sich an langfristigen Forderungskapitalstrukturen.",
+          "role4Title": "Finanzierungsanbieter",
+          "secondary": "Institutionelle Partnerschaften",
+          "synergyDesc": "Alle Beteiligten bearbeiten Fälle, koordinieren die Finanzierung und übernehmen die anschließende Verwaltung zulässiger Kreditfälle gemäß den relevanten Vereinbarungen und ihrer jeweiligen Aufgabenverteilung.",
+          "synergyTitle": "Vier-Parteien-Zusammenarbeit · auf Basis tatsächlicher Aufträge",
+          "title": "Von Institutionen stammende Kreditmöglichkeiten"
+        },
+        "how": {
+          "description": "Ein siebenstufiger Betriebszyklus, der die kurzfristige Liquiditätsabwicklung klar vom langfristigen Forderungsmanagement trennt.",
+          "kicker": "02/SO FUNKTIONIERT'S",
+          "step1Desc": "Partnerinstitute gewinnen Kunden, führen Vorprüfungen durch, holen die erforderlichen Vollmachten ein und reichen den Standards entsprechende Schuldenaufträge ein.",
+          "step1Title": "Einreichung institutioneller Kreditfälle",
+          "step2Desc": "Bridyra prüft die Echtheit der Forderung, Identitätsangaben, Rückzahlungsfähigkeit und Vollständigkeit des Auftrags.",
+          "step2Title": "Prüfung der Kreditinformationen",
+          "step3Desc": "Aufträge werden anhand von Betrag, Risikostufe, Finanzierungsdauer, Kosten und verfügbarer Kapazität mit Finanzierungsquellen abgeglichen.",
+          "step3Title": "Intelligentes Finanzierungs-Matching",
+          "step4Desc": "Im Rahmen der geltenden Vereinbarung werden zugeordnete Mittel zur Begleichung bestehender Kreditkartenstände oder zur Umsetzung der entsprechenden Schuldenregelung verwendet.",
+          "step4Title": "Bearbeitung bestehender Schulden",
+          "step5Desc": "Unter einer formellen Vereinbarung entsteht eine neue langfristige Forderung, in der Kapital, Laufzeit und laufende Rückzahlungsverpflichtungen klar festgelegt sind.",
+          "step5Title": "Entstehung einer langfristigen Forderung",
+          "step6Desc": "Sobald der Auftrag abgeschlossen ist und die vereinbarten Bedingungen erfüllt sind, wird die kurzfristige Liquiditätsfinanzierung abgewickelt.",
+          "step6Title": "Abwicklung der kurzfristigen Liquidität",
+          "step7Desc": "Partnerinstitute und Bridyra steuern laufend Leistung, Kontostatus und zugehörige Risiken langfristiger Forderungen entsprechend ihrer jeweiligen Verantwortung.",
+          "step7Title": "Laufendes Forderungsmanagement",
+          "title": "Von der institutionellen Auftragsaufnahme zum langfristigen Forderungsmanagement"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "AUSTRALISCHER ACN",
+          "certificate": "Offizielle Registereinträge ansehen",
+          "date": "11. August 2026",
+          "dateLabel": "DATUM DER REGISTRIERUNG",
+          "entity": "BRIDYRA PTY LTD.",
+          "entityLabel": "JURISTISCHE PERSON",
+          "jurisdiction": "Viktoria",
+          "jurisdictionLabel": "Registriert in",
+          "msbRegistrationLabel": "Registrierungsnummer",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "FinCEN-Register durchsuchen",
+          "msbTitle": "US-amerikanische FinCEN-MSB-Registrierung",
+          "view": "In voller Größe anzeigen"
+        },
+        "market": {
+          "description": "Bridyra steht an der Schnittstelle von Fintech, Kreditkarten-Schuldenmanagement, Private Credit und digitaler Web3-Abwicklung und schafft über institutionelle Auftragskanäle einen standardisierteren Einstieg für Schuldenassets.",
+          "kicker": "07 / MARKTCHANCE",
+          "metric1": "Globale Kreditkartenschulden",
+          "metric2": "Historischer Indikator für Kreditkarten-Zahlungsverzug",
+          "metric3": "Durchschnittliche APRs in großen Volkswirtschaften",
+          "reference2025": "MARKTREFERENZ 2025",
+          "title": "Veränderungen am Kreditkartenschuldenmarkt verdeutlichen den Bedarf an institutioneller Finanzinfrastruktur",
+          "whitepaperReference": "WHITEPAPER-MARKTREFERENZ"
+        },
+        "member": {
+          "description": "Das siebenstufige Mitgliedschaftssystem wird verwendet, um die tatsächliche Auftragsbeteiligung, Kontostabilität, Compliance-Leistung und umfassende Servicekompetenz des Finanzierers widerzuspiegeln. Bridyra gibt derzeit keine nativen Kryptowährungen aus."
+        },
+        "metrics": {
+          "description": "Von institutionell eingebrachten Kreditfällen bis zur Abwicklung digitaler Vermögenswerte verbindet Bridyra institutionelle Kreditgeschäfte durch strukturierte Zusammenarbeit, intelligentes Finanzierungs-Matching und digitale Abwicklungstechnologie mit Kapitalressourcen. Die folgenden Daten zeigen Größe, Reichweite und technische Leistung des zugehörigen Geschäftsnetzwerks.",
+          "footnote": "Datenstand: 1. September 2026. Die jeweiligen statistischen Definitionen und Datenquellen sind anhand der relevanten Geschäftsunterlagen, Daten des Kooperationsnetzwerks und technischen Überwachungsergebnisse zu bestätigen. Das Volumen potenzieller Schuldenaufträge entspricht nicht dem tatsächlich abgeschlossenen Auftragsvolumen; die Anzahl der Konten und Wallets muss nicht der Zahl eindeutiger Nutzer entsprechen. Technische Kennzahlen werden gemäß den jeweiligen Überwachungszeiträumen und Messmethoden ausgewiesen.",
+          "kicker": "NETZWERK AUF EINEN BLICK",
+          "primary1Title": "Kumulatives Volumen potenzieller Schuldenaufträge",
+          "primary2Title": "Kumulatives digitales Abwicklungsvolumen",
+          "primary3Title": "Verbundene Konten und Wallets",
+          "primary4Title": "Geschäfts- und Partnerregionen",
+          "primary5Title": "Institutionelle und Ökosystempartner",
+          "stat1Title": "Unterstützung digitaler Abwicklung rund um die Uhr",
+          "stat2Title": "Unterstützung für USDT-/USDC-Abwicklung",
+          "stat3Title": "Indikatoren zur Risikobewertung",
+          "stat4Title": "Reaktionszeit des intelligenten Matchings",
+          "stat4Value": "< 3 Sek.",
+          "stat5Title": "Plattformverfügbarkeit",
+          "stat6Meta": "Von Klassik bis Legende",
+          "stat6Title": "Wachstumsniveau der Mitglieder",
+          "title": "Das institutionelle Kreditnetzwerk von Bridyra in Zahlen"
+        },
+        "nav": {
+          "about": "Mehr über Bridyra erfahren",
+          "capital": "Kapitalstruktur",
+          "capitalMode": "Kapitalpartnerschaften",
+          "compliance": "Einhaltung von Vorschriften und Risikokontrolle",
+          "faq": "FAQ",
+          "how": "Betriebsmechanismus",
+          "metrics": "Netzwerkdaten",
+          "platform": "Plattformen",
+          "roadmap": "Entwicklungsplan",
+          "security": "Technologie und Sicherheit"
+        },
+        "news": {
+          "all": "Alle",
+          "backToList": "Zurück zu Neuigkeiten & Updates",
+          "categories": "Kategorien",
+          "category": {
+            "announcements": "Ankündigungen",
+            "company-news": "Unternehmensnachrichten",
+            "industry": "Branchenanalysen",
+            "product": "Produktupdates"
+          },
+          "copyLink": "Link kopieren",
+          "description": "Offizielle Unternehmensnachrichten, Plattformankündigungen, Produktupdates und Branchenanalysen von Bridyra.",
+          "empty": "In dieser Kategorie gibt es noch keine Artikel.",
+          "heat": "Empfehlungsgrad",
+          "homeKicker": "AUS DER REDAKTION",
+          "homeTitle": "Neueste offizielle Meldungen",
+          "homeViewAll": "Alle Nachrichten anzeigen",
+          "kicker": "Neuigkeiten & Updates",
+          "notFound": "Dieser Artikel ist nicht verfügbar.",
+          "readMore": "Weiterlesen",
+          "related": "Verwandte Artikel",
+          "title": "Neuigkeiten & Updates",
+          "viewAll": "Alle anzeigen",
+          "views": "Aufrufe"
+        },
+        "platform": {
+          "boundary": "Geschäftsgrenze",
+          "boundaryDesc": "Partnerinstitute sind für die Ansprache von Schuldnerkunden, die Dokumentenerhebung, die Vorprüfung, die Einreichung zulässiger Kreditfälle und die anschließende Kundenbetreuung verantwortlich. Bridyra prüft und standardisiert gemäß den entsprechenden Kooperationsvereinbarungen zulässige Kreditfälle, die die Zulassungsstandards der Plattform erfüllen, bewertet Risiken, ordnet Kapital zu und unterstützt die digitale Abwicklung.",
+          "card1": "Von Institutionen eingebrachte Kreditfälle",
+          "card2": "Prüfung der Kreditinformationen",
+          "card3": "Mehrstufige Kapitalpartnerschaften",
+          "card4": "Web3 digitale Abrechnung",
+          "description": "Bridyra arbeitet auf Grundlage zulässiger Kreditfälle, die von Partnerinstituten eingereicht wurden und die Zulassungsstandards der Plattform erfüllen. Die Plattform prüft und standardisiert die Fälle, bewertet Risiken, ordnet Finanzierungen intelligent zu und unterstützt die digitale Abwicklung.",
+          "kicker": "01/PLATTFORM",
+          "model": "Institutionsgeführtes Modell",
+          "title": "Von Institutionen eingebrachte Kreditfälle als Einstieg: Verbindung von Technologie, Liquidität und langfristigem Kapital"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "Geltungsbereich und Zustimmung"
+            }
+          },
+          "title": "BRIDYRA DATENSCHUTZRICHTLINIE"
+        },
+        "roadmap": {
+          "kicker": "09 / ROADMAP",
+          "phase1": "F&E-Phase",
+          "phase1Desc": "Kernplattformarchitektur, Risiko- und Credit-Scoring-Algorithmen, Forschung in mehreren Rechtsräumen und technische Entwicklung.",
+          "phase2": "Pre-Launch-Phase",
+          "phase2Desc": "Beta-Tests, Sicherheitsaudits, Validierung der Risikokontrollen, UI/UX-Optimierung sowie Aufbau von KYC/AML- und Instituts-Onboarding-Fähigkeiten.",
+          "phase3": "Markteinführungsphase",
+          "phase3Desc": "Rechtsträger gegründet; globaler Plattformstart; Onboarding von institutionell eingebrachten Kreditfällen; sowie Multi-Währungs-, Multi-Region- und Mobile-Bereitstellung.",
+          "phase4": "Expansionsphase",
+          "phase4Desc": "KI-Risikomodell weiterentwickeln, institutionelle Partnerschaften vertiefen, langfristige Kapitalkanäle aufbauen und weitere Schuldenanwendungsfälle erkunden.",
+          "phase5": "Globaler Maßstab",
+          "phase5Desc": "Aufbau eines multiregionalen institutionellen Auftragsnetzwerks und eines langfristigen Kapitalrahmens; Weiterentwicklung von Warehouse Facilities, Forward-Flow-Vereinbarungen und institutionellen Forderungskäufen.",
+          "title": "Von der Kernforschung zum globalen Schuldenmanagement-Netzwerk"
+        },
+        "search": {
+          "empty": "Keine Treffer auf dieser Seite",
+          "label": "Seiteninhalt durchsuchen",
+          "placeholder": "Diese Seite durchsuchen"
+        },
+        "security": {
+          "card1": "Aufnahme & Standardisierung institutioneller Aufträge",
+          "card2": "Intelligente Matching-Engine",
+          "card3": "Rahmen für die Risikobewertung",
+          "card4": "Nachverfolgung der Abrechnung auf der Kette",
+          "card5": "Mehrschichtige Sicherheit",
+          "card6": "Sichere Cloud-Infrastruktur",
+          "description": "Bridyra nutzt eine hybride Technologiearchitektur, die intelligente Zuordnung, Risikobewertung, digitale Abwicklung und Kontosicherheit integriert und Sicherheits- sowie Compliance-Fähigkeiten laufend verbessert.",
+          "kicker": "05/TECHNOLOGIE UND SICHERHEIT",
+          "title": "Mehr Sichtbarkeit und Kontrolle für jede digitale Abwicklung"
+        },
+        "team": {
+          "card1": "Fintech & Schuldenmanagement",
+          "card1Meta": "Fintech- und Schuldengeschäfte",
+          "card2": "Blockchain und verteilte Systeme",
+          "card2Meta": "Blockchain und verteilte Systeme",
+          "card3": "Risikomanagement & Credit Scoring",
+          "card3Meta": "Risiko- und Kreditbewertung",
+          "card4": "Kapital & institutionelle Partnerschaften",
+          "card4Meta": "Kapitalmärkte und Institutionen",
+          "card5": "Einhaltung internationaler Finanzvorschriften",
+          "card5Meta": "Internationale Konformität",
+          "card6": "Produkt & User Experience",
+          "card6Meta": "Produkt- und UX-Strategie",
+          "description": "Bridyra wird von einem interdisziplinären Team aufgebaut; die Beratung umfasst Banking, Fintech, Kreditassets, Kapitalmärkte und grenzüberschreitende Finanzregulierung.",
+          "kicker": "08 / TEAM & BERATER",
+          "title": "Expertise in Finanzen, Risiko, Kapital und Technologie"
+        },
+        "terms": {
+          "title": "BRIDYRA NUTZUNGSBEDINGUNGEN"
+        }
+      }
+    }
+  },
+  "ar-SA": {
+    "languageName": "عربي",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "تُحتسب الرسوم وتُوزع في مراحل الأعمال وفق الاتفاقيات والقواعد المعمول بها. وتعتمد الرسوم والعوائد والمخاطر على الترتيبات المحددة، ولا تعد المنصة بعوائد أو أرباح ثابتة. راجع الورقة البيضاء لـ Bridyra للتفاصيل.",
+          "kicker": "04/ نموذج الأعمال",
+          "link": "اقرأ قسم نموذج الأعمال في الورقة البيضاء لـ Bridyra",
+          "title": "محاسبة مجزأة · تخصيص شفاف"
+        },
+        "capital": {
+          "description": "تستخدم Bridyra هيكلاً رأسمالياً من مستويين لفصل سيولة الطلب الفورية عن المستحقات طويلة الأجل، بما يتيح لمصادر رأس المال المختلفة العمل معاً ضمن أدوار وحدود محاسبية واضحة.",
+          "kicker": "03/هندسة رأس المال",
+          "longDesc": "رأس مال Bridyra طويل الأجل، وتمويل البنوك والمؤسسات، والائتمان الخاص، والمشتريات المؤسسية للمستحقات",
+          "longLabel": "طويل الأجل",
+          "longTitle": "رأس مال الديون طويل الأجل",
+          "principle": "مبادئ إدارة الأموال",
+          "principleDesc": "تصنف المنصة أنواع الأموال المختلفة وسجلات تسويتها وتديرها وفق ترتيبات الأعمال ذات الصلة. وتخضع استخدامات الأموال وحالتها المتاحة والقيود عليها للاتفاقيات والقواعد المعمول بها.",
+          "shortDesc": "رأس مال Bridyra الذاتي، وعوائد التمويل، والسيولة المقدمة من مؤسسات مختارة",
+          "shortLabel": "المدى القصير",
+          "shortTitle": "سيولة الطلبات قصيرة الأجل",
+          "title": "التمويل قصير الأجل يدعم تنفيذ المعاملات؛ ورأس المال طويل الأجل يدعم إدارة المستحقات"
+        },
+        "compliance": {
+          "card1": "تسجيل الأعمال",
+          "card2": "القبول المؤسسي وKYB",
+          "card3": "مراجعة الطلبات",
+          "card4": "KYC / AML",
+          "card5": "الأمن وامتثال البيانات",
+          "description": "تجري Bridyra باستمرار مراجعات الامتثال وإدارة المخاطر بشأن قبول المؤسسات الشريكة والتحقق من معلومات الأوامر والتفويضات اللازمة وتحديد هوية العملاء وتدابير مكافحة غسل الأموال وحماية البيانات.",
+          "kicker": "06/ الامتثال والمخاطر",
+          "status1": "تم إنجازه",
+          "status2": "جارٍ",
+          "status3": "جارٍ",
+          "status4": "جارٍ",
+          "status5": "تحسين مستمر",
+          "title": "إدارة مخاطر متعددة المستويات من قبول المؤسسات إلى مراجعة الأوامر"
+        },
+        "contact": {
+          "businessModelDescription": "تعرّف على كيفية ربط Bridyra بين الحالات الائتمانية المقدمة من المؤسسات وتقنية المطابقة الذكية والسيولة العالمية."
+        },
+        "cta": {
+          "contact": "اتصل بالفريق",
+          "description": "نرحب بالاستفسارات من مؤسسات منشأ الدين، وشركاء رأس المال، وشركاء المنظومة، والجهات المهتمة بالمنتج. تواصل مع فريقنا لمعرفة المزيد.",
+          "kicker": "بريديرا/2026",
+          "title": "ربط الفرص الائتمانية المقدمة من المؤسسات برأس المال",
+          "whitepaper": "تعرّف على نموذج المنصة"
+        },
+        "experiences": {
+          "description": "تجارب وملاحظات شاركها أعضاء Bridyra المسجلون بعد الحصول على تفويض بالنشر. هذه ليست منصة مراجعات رسمية ولا عرضًا لعوائد مضمونة.",
+          "heat": "مؤشر التوصية",
+          "homeKicker": "تجارب الأعضاء",
+          "homeTitle": "تجارب الأعضاء المسجلين",
+          "homeViewAll": "عرض جميع التجارب"
+        },
+        "faq": {
+          "a1": "تعتمد أعمال Bridyra على حالات ائتمانية مؤهلة تؤكدها المؤسسات الشريكة وتستوفي معايير القبول في المنصة. وتدعم المنصة مراجعة الحالات وتوحيدها وتقييم المخاطر والمطابقة الذكية للتمويل والتسوية الرقمية، بما يتيح التنسيق المنظم بين السيولة قصيرة الأجل ورأس مال المستحقات طويلة الأجل في مراحل العمل المختلفة.",
+          "a2": "دورة تشغيل من سبع مراحل تفصل بوضوح تسوية السيولة قصيرة الأجل عن إدارة المستحقات طويلة الأجل، من استقبال الطلبات المؤسسية حتى الإدارة المستمرة للمستحقات.",
+          "a3": "تتولى المؤسسات الشريكة التواصل مع عملاء الدين وجمع المستندات والمراجعة الأولية وتقديم الحالات الائتمانية المؤهلة وخدمة العملاء اللاحقة. ووفقاً لاتفاقيات التعاون ذات الصلة، تراجع Bridyra الطلبات المؤهلة وتوحدها وتقيّم المخاطر وتطابق رأس المال وتدعم التسوية الرقمية.",
+          "a4": "تصنف المنصة أنواع الأموال المختلفة وسجلات تسويتها وتديرها وفق ترتيبات الأعمال ذات الصلة. وتخضع استخدامات الأموال وحالتها المتاحة والقيود عليها للاتفاقيات والقواعد المعمول بها.",
+          "a5": "استخدم صفحة الاتصال أو صندوق البريد الرسمي المنشور في هذا الموقع للشراكات المؤسسية أو التعاون الرأسمالي أو طلب الورقة البيضاء.",
+          "kicker": "الأسئلة الشائعة",
+          "q1": "ما هي Bridyra؟",
+          "q2": "كيف تعمل Bridyra؟",
+          "q3": "من يُنشئ أوامر الدين؟",
+          "q4": "كيف تُحسب الأموال؟",
+          "q5": "كيف يمكنني التواصل مع Bridyra؟",
+          "title": "الأسئلة المتكررة"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "شركة بريديرا المحدودة",
+          "copyright": "© 2026 شركة بريديرا المحدودة جميع الحقوق محفوظة.",
+          "disclaimer": "يُقدم محتوى هذا الموقع فقط للتعريف بأعمال Bridyra والمعلومات ذات الصلة، ولا يشكل مشورة استثمارية أو تمويلية أو بشأن المعاملات، ولا ضماناً لأي عائد أو التزاماً بنتائج الأعمال. تخضع ترتيبات الأعمال المحددة والحقوق والالتزامات والمخاطر ذات الصلة للاتفاقيات السارية ووثائق الإفصاح الرسمية.",
+          "disclaimerTitle": "إخلاء المسؤولية",
+          "iosDownload": "تنزيل iOS",
+          "registration": "ACN 701 263 907 · مسجل في فيكتوريا، أستراليا"
+        },
+        "hero": {
+          "accent": "برأس المال",
+          "architecture": "بنية النظام",
+          "cardLabel": "حالات ائتمانية مقدمة من المؤسسات",
+          "description": "تعتمد أعمال Bridyra على حالات ائتمانية مؤهلة تؤكدها المؤسسات الشريكة وتستوفي معايير القبول في المنصة. وتدعم المنصة مراجعة الحالات وتوحيدها وتقييم المخاطر والمطابقة الذكية للتمويل والتسوية الرقمية، بما يتيح التنسيق المنظم بين السيولة قصيرة الأجل ورأس مال المستحقات طويلة الأجل في مراحل العمل المختلفة.",
+          "eyebrow": "حالات ائتمانية مقدمة من المؤسسات · مطابقة ذكية للسيولة · تسوية USDT / USDC",
+          "model": "نموذج تقوده المؤسسات",
+          "networkKicker": "شبكة بريديرا",
+          "networkTitle": "شبكة التعاون الائتماني المؤسسي",
+          "primary": "اكتشف المنصة",
+          "role1Desc": "الحصول على الخدمات ذات الصلة من خلال المؤسسات الشريكة والوفاء بالتزامات الدين المقابلة وفقاً للاتفاقيات السارية.",
+          "role1Title": "المقترضون",
+          "role2Desc": "مسؤولة عن التواصل مع العملاء وجمع المستندات والمراجعة الأولية وتقديم الحالات الائتمانية المؤهلة.",
+          "role2Title": "الوكالات المتعاونة",
+          "role3Desc": "تراجع الأوامر وتوحدها وتقيّم المخاطر وتطابق رأس المال بذكاء وتدعم التسوية الرقمية وفقاً لاتفاقيات التعاون.",
+          "role3Title": "Bridyra",
+          "role4Desc": "تقدم السيولة قصيرة الأجل أو تشارك في ترتيبات رأس مال المستحقات طويلة الأجل بحسب مرحلة العمل والاتفاقيات ذات الصلة.",
+          "role4Title": "مزود التمويل",
+          "secondary": "شراكات مؤسسية",
+          "synergyDesc": "يعالج كل طرف الحالات وينسق التمويل ويتولى الإدارة اللاحقة للحالات الائتمانية المؤهلة وفق الاتفاقيات ذات الصلة وتوزيع المسؤوليات.",
+          "synergyTitle": "تعاون رباعي الأطراف · استناداً إلى أوامر فعلية",
+          "title": "ربط الفرص الائتمانية المقدمة من المؤسسات"
+        },
+        "how": {
+          "description": "دورة تشغيل من سبع مراحل تفصل بوضوح تسوية السيولة قصيرة الأجل عن إدارة المستحقات طويلة الأجل.",
+          "kicker": "02/كيف يعمل",
+          "step1Desc": "تحصل المؤسسات الشريكة على العملاء، وتجري المراجعات الأولية، وتستكمل التفويضات المطلوبة، ثم تقدم أوامر دين تستوفي المعايير المعمول بها.",
+          "step1Title": "تقديم الحالات الائتمانية المؤسسية",
+          "step2Desc": "تراجع Bridyra صحة الدين ومعلومات الهوية والقدرة على السداد واكتمال الطلب.",
+          "step2Title": "التحقق من المعلومات الائتمانية",
+          "step3Desc": "تُطابق الطلبات مع مصادر التمويل حسب المبلغ ومستوى المخاطر ومدة التمويل والتكلفة والسعة المتاحة.",
+          "step3Title": "المطابقة الذكية للتمويل",
+          "step4Desc": "بموجب الاتفاق المعمول به، تُستخدم الأموال المطابقة لمعالجة أرصدة بطاقات الائتمان القائمة أو لإتمام ترتيب الدين ذي الصلة.",
+          "step4Title": "معالجة الدين القائم",
+          "step5Desc": "يُنشأ مستحق جديد طويل الأجل بموجب اتفاق رسمي، مع تحديد أصل الدين والمدة والتزامات السداد المستمرة بوضوح.",
+          "step5Title": "إنشاء مستحق طويل الأجل",
+          "step6Desc": "بعد اكتمال الطلب واستيفاء الشروط المتفق عليها، تُسوّى تمويل السيولة قصيرة الأجل.",
+          "step6Title": "تسوية السيولة قصيرة الأجل",
+          "step7Desc": "تدير المؤسسات الشريكة وBridyra أداء المستحقات طويلة الأجل وحالة الحساب والمخاطر المرتبطة بها بشكل مستمر، وفق مسؤوليات كل طرف.",
+          "step7Title": "إدارة المستحقات المستمرة",
+          "title": "من استقبال الأوامر المؤسسية إلى إدارة المستحقات طويلة الأجل"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "رقم الشركة الأسترالي (ACN)",
+          "certificate": "عرض سجلات التسجيل الرسمية",
+          "date": "11 أغسطس 2026",
+          "dateLabel": "تاريخ التسجيل",
+          "entity": "شركة بريديرا المحدودة",
+          "entityLabel": "كيان قانوني",
+          "jurisdiction": "فيكتوريا",
+          "jurisdictionLabel": "مسجل في",
+          "msbRegistrationLabel": "رقم التسجيل",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "البحث في سجل FinCEN",
+          "msbTitle": "تسجيل شركة خدمات مالية (MSB) لدى FinCEN الأمريكية",
+          "view": "عرض بالحجم الكامل"
+        },
+        "market": {
+          "description": "تقع Bridyra عند تقاطع التكنولوجيا المالية وإدارة ديون بطاقات الائتمان والائتمان الخاص والتسوية الرقمية عبر Web3، وتستخدم قنوات الأوامر المؤسسية لإنشاء نقطة دخول أكثر توحيداً لأصول الدين.",
+          "kicker": "07 / فرصة السوق",
+          "metric1": "ديون بطاقات الائتمان العالمية",
+          "metric2": "مؤشر تاريخي لمخاطر التأخر في سداد بطاقات الائتمان",
+          "metric3": "متوسط معدلات APR في الاقتصادات الرئيسية",
+          "reference2025": "مرجع السوق لعام 2025",
+          "title": "تغيرات سوق ديون بطاقات الائتمان تبرز الحاجة إلى بنية تحتية مالية مؤسسية",
+          "whitepaperReference": "مرجع سوق الورقة البيضاء"
+        },
+        "member": {
+          "description": "يتم استخدام نظام العضوية المكون من سبعة مستويات ليعكس المشاركة الحقيقية في الطلب واستقرار الحساب وأداء الامتثال وسلطة الخدمة الشاملة لمزود التمويل. لا تصدر Bridyra حاليًا عملات مشفرة أصلية."
+        },
+        "metrics": {
+          "description": "من الحالات الائتمانية المقدمة من المؤسسات إلى تسوية الأصول الرقمية، تربط Bridyra عمليات الائتمان المؤسسي بموارد رأس المال من خلال تعاون منظم ومطابقة ذكية للتمويل وتقنية التسوية الرقمية. وتوضح البيانات أدناه حجم شبكة الأعمال المرتبطة ونطاقها وأداءها التقني.",
+          "footnote": "البيانات حتى 1 سبتمبر 2026. ينبغي تأكيد التعريفات الإحصائية ومصادر البيانات وفقاً لسجلات الأعمال ذات الصلة وبيانات شبكة التعاون ونتائج المراقبة التقنية. لا تعادل قيمة فرص أوامر الدين قيمة الأوامر المنجزة فعلياً، وقد لا يمثل عدد الحسابات والمحافظ عدد المستخدمين الفريدين. تُفصح المؤشرات التقنية وفق فترات المراقبة وطرق القياس المعتمدة.",
+          "kicker": "نظرة سريعة على الشبكة",
+          "primary1Title": "القيمة التراكمية لفرص أوامر الدين",
+          "primary2Title": "القيمة التراكمية لتسوية الأصول الرقمية",
+          "primary3Title": "الحسابات والمحافظ المتصلة",
+          "primary4Title": "مناطق الأعمال والشراكات",
+          "primary5Title": "الشركاء المؤسسيون وشركاء المنظومة",
+          "stat1Title": "دعم التسوية الرقمية على مدار الساعة",
+          "stat2Title": "دعم التسوية بعملتي USDT وUSDC",
+          "stat3Title": "مؤشرات تقييم المخاطر",
+          "stat4Title": "زمن استجابة المطابقة الذكية",
+          "stat4Value": "< 3 ثوانٍ",
+          "stat5Title": "توافر المنصة",
+          "stat6Meta": "من الكلاسيكية إلى الأسطورة",
+          "stat6Title": "مستوى نمو الأعضاء",
+          "title": "شبكة Bridyra الائتمانية المؤسسية بالأرقام"
+        },
+        "nav": {
+          "about": "تعرّف على Bridyra",
+          "capital": "هيكل رأس المال",
+          "capitalMode": "شراكات رأس المال",
+          "compliance": "الامتثال والتحكم في المخاطر",
+          "faq": "الأسئلة الشائعة",
+          "how": "آلية التشغيل",
+          "metrics": "بيانات الشبكة",
+          "platform": "منصات",
+          "roadmap": "خارطة الطريق",
+          "security": "التكنولوجيا والسلامة"
+        },
+        "news": {
+          "all": "الكل",
+          "backToList": "العودة إلى الأخبار والتحديثات",
+          "categories": "الفئات",
+          "category": {
+            "announcements": "الإعلانات",
+            "company-news": "أخبار الشركة",
+            "industry": "رؤى القطاع",
+            "product": "تحديثات المنتجات"
+          },
+          "copyLink": "نسخ الرابط",
+          "description": "أخبار الشركة الرسمية وإعلانات المنصة وتحديثات المنتجات ورؤى القطاع من Bridyra.",
+          "empty": "لا توجد مقالات في هذه الفئة بعد.",
+          "heat": "مستوى التوصية",
+          "homeKicker": "من غرفة الأخبار",
+          "homeTitle": "أحدث التحديثات الرسمية",
+          "homeViewAll": "عرض جميع الأخبار",
+          "kicker": "الأخبار والتحديثات",
+          "notFound": "هذا المقال غير متاح.",
+          "readMore": "قراءة المزيد",
+          "related": "مقالات ذات صلة",
+          "title": "الأخبار والتحديثات",
+          "viewAll": "عرض الكل",
+          "views": "المشاهدات"
+        },
+        "platform": {
+          "boundary": "حدود الأعمال",
+          "boundaryDesc": "تتولى المؤسسات الشريكة التواصل مع عملاء الدين وجمع المستندات والمراجعة الأولية وتقديم الحالات الائتمانية المؤهلة وخدمة العملاء اللاحقة. ووفقاً لاتفاقيات التعاون ذات الصلة، تراجع Bridyra الحالات الائتمانية المؤهلة المستوفية لمعايير قبول المنصة وتوحدها وتقيّم مخاطرها وتطابقها مع رأس المال وتدعم التسوية الرقمية.",
+          "card1": "حالات ائتمانية مقدمة من المؤسسات",
+          "card2": "التحقق من المعلومات الائتمانية",
+          "card3": "شراكات رأس مال متعددة المستويات",
+          "card4": "التسوية الرقمية عبر Web3",
+          "description": "تعمل Bridyra على أساس حالات ائتمانية مؤهلة تقدمها المؤسسات الشريكة وتستوفي معايير قبول المنصة، فتراجع الحالات وتوحدها وتقيّم المخاطر وتطابق التمويل بذكاء وتدعم التسوية الرقمية.",
+          "kicker": "01/منصة",
+          "model": "نموذج تقوده المؤسسات",
+          "title": "الحالات الائتمانية المقدمة من المؤسسات كنقطة دخول تربط التقنية والسيولة ورأس المال طويل الأجل"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "نطاق التطبيق والقبول"
+            }
+          },
+          "title": "سياسة الخصوصية الخاصة بـ BRIDYRA"
+        },
+        "roadmap": {
+          "kicker": "09 / خارطة الطريق",
+          "phase1": "مرحلة البحث والتطوير",
+          "phase1Desc": "هندسة المنصة الأساسية، وخوارزميات تقييم المخاطر وتصنيف الائتمان، والبحث متعدد الولايات القضائية، والتطوير التقني.",
+          "phase2": "مرحلة ما قبل الإطلاق",
+          "phase2Desc": "اختبار تجريبي، وتدقيقات أمنية، والتحقق من ضوابط المخاطر، وتحسين واجهة وتجربة المستخدم، وتطوير قدرات KYC/AML وقبول المؤسسات.",
+          "phase3": "مرحلة إطلاق السوق",
+          "phase3Desc": "تأسيس الكيان القانوني؛ إطلاق المنصة عالمياً؛ إدخال الحالات الائتمانية المقدمة من المؤسسات؛ والنشر متعدد العملات والمناطق وعلى الأجهزة المحمولة.",
+          "phase4": "مرحلة التوسعة",
+          "phase4Desc": "ترقية نموذج مخاطر الذكاء الاصطناعي، وتعميق الشراكات المؤسسية، وبناء قنوات رأس المال طويل الأجل، واستكشاف حالات استخدام دين إضافية.",
+          "phase5": "النطاق العالمي",
+          "phase5Desc": "بناء شبكة أوامر مؤسسية متعددة المناطق وإطار لرأس المال طويل الأجل؛ والتقدم في تسهيلات المستودعات وترتيبات التدفق الآجل والمشتريات المؤسسية للمستحقات.",
+          "title": "من البحث والتطوير الأساسي إلى شبكة عالمية لإدارة الديون"
+        },
+        "search": {
+          "empty": "لا توجد نتائج مطابقة في هذه الصفحة",
+          "label": "البحث في محتوى الصفحة",
+          "placeholder": "البحث في هذه الصفحة"
+        },
+        "security": {
+          "card1": "استقبال الأوامر المؤسسية وتوحيدها",
+          "card2": "محرك المطابقة الذكية",
+          "card3": "إطار تقييم المخاطر",
+          "card4": "تتبع التسوية على السلسلة",
+          "card5": "أمان متعدد الطبقات",
+          "card6": "بنية سحابية آمنة",
+          "description": "تستخدم Bridyra بنية تقنية هجينة تدمج المطابقة الذكية وتقييم المخاطر والتسوية الرقمية وأمن الحسابات، مع التحسين المستمر لقدرات الأمن والامتثال.",
+          "kicker": "05/ التكنولوجيا والأمن",
+          "title": "رؤية وتحكم أكبر لكل تسوية رقمية"
+        },
+        "team": {
+          "card1": "التكنولوجيا المالية وإدارة الديون",
+          "card1Meta": "عمليات التكنولوجيا المالية والديون",
+          "card2": "البلوك تشين والأنظمة الموزعة",
+          "card2Meta": "البلوك تشين والأنظمة الموزعة",
+          "card3": "إدارة المخاطر وتصنيف الائتمان",
+          "card3Meta": "تقييم المخاطر والائتمان",
+          "card4": "رأس المال والشراكات المؤسسية",
+          "card4Meta": "أسواق رأس المال والمؤسسات",
+          "card5": "الامتثال المالي الدولي",
+          "card5Meta": "الامتثال الدولي",
+          "card6": "المنتج وتجربة المستخدم",
+          "card6Meta": "استراتيجية المنتج وتجربة المستخدم",
+          "description": "تُبنى Bridyra بواسطة فريق متعدد التخصصات، مع خبرة استشارية تغطي البنوك والتكنولوجيا المالية وأصول الائتمان وأسواق رأس المال والتنظيم المالي عبر الحدود.",
+          "kicker": "08 / الفريق والمستشارون",
+          "title": "خبرة عبر التمويل والمخاطر ورأس المال والتقنية"
+        },
+        "terms": {
+          "title": "شروط خدمة BRIDYRA"
+        }
+      }
+    }
+  },
+  "fr-FR": {
+    "languageName": "français",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "Les frais sont calculés et répartis à chaque étape selon les accords et règles applicables. Les frais, les rendements et les risques dépendent des modalités précises ; la plateforme ne promet aucun rendement ni profit fixe. Consultez le livre blanc Bridyra.",
+          "kicker": "04/MODÈLE ÉCONOMIQUE",
+          "link": "Lire la section Modèle économique du livre blanc Bridyra",
+          "title": "Comptabilité segmentée · Allocation transparente"
+        },
+        "capital": {
+          "description": "Bridyra utilise une structure de capital à deux niveaux pour séparer la liquidité immédiate des ordres des créances à long terme, afin que différentes sources de capital collaborent dans des rôles et des frontières comptables clairement définis.",
+          "kicker": "03 / STRUCTURE DU CAPITAL",
+          "longDesc": "Capital à long terme de Bridyra, financements bancaires et institutionnels, private credit et achats institutionnels de créances",
+          "longLabel": "À LONG TERME",
+          "longTitle": "Capitaux d'emprunt à long terme",
+          "principle": "Principes de gestion des fonds",
+          "principleDesc": "La plateforme classe et gère les différents types de fonds et leurs écritures de règlement selon les modalités commerciales applicables. Leur utilisation, leur disponibilité et leurs restrictions dépendent des accords et des règles de la plateforme.",
+          "shortDesc": "Fonds propres de Bridyra, produits de financement et liquidité fournie par des institutions sélectionnées",
+          "shortLabel": "À COURT TERME",
+          "shortTitle": "Liquidité des ordres à court terme",
+          "title": "Le financement à court terme soutient l’exécution des transactions ; le capital à long terme soutient la gestion des créances"
+        },
+        "compliance": {
+          "card1": "Enregistrement des entreprises",
+          "card2": "Admissions institutionnelles et KYB",
+          "card3": "Examen des ordres",
+          "card4": "KYC / AML",
+          "card5": "Sécurité et conformité des données",
+          "description": "Bridyra mène en continu des contrôles de conformité et une gestion des risques portant sur l’admission des institutions partenaires, la vérification des informations relatives aux ordres et des autorisations requises, l’identification des clients, les mesures de lutte contre le blanchiment et la protection des données.",
+          "kicker": "06/CONFORMITÉ ET RISQUE",
+          "status1": "terminé",
+          "status2": "En cours",
+          "status3": "En cours",
+          "status4": "En cours",
+          "status5": "Amélioration continue",
+          "title": "Gestion des risques à plusieurs niveaux, de l’admission des institutions à l’examen des ordres"
+        },
+        "contact": {
+          "businessModelDescription": "Découvrez comment Bridyra relie les dossiers de crédit provenant d’institutions, la technologie d’appariement intelligent et la liquidité mondiale."
+        },
+        "cta": {
+          "contact": "Contactez l'équipe",
+          "description": "Nous accueillons les demandes d’institutions originatrices de dette, de partenaires de capital, de partenaires de l’écosystème et d’organisations intéressées par le produit. Contactez notre équipe pour en savoir plus.",
+          "kicker": "BRIDYRA / 2026",
+          "title": "Relier les opportunités de crédit provenant d’institutions au capital",
+          "whitepaper": "Découvrir le modèle de la plateforme"
+        },
+        "experiences": {
+          "description": "Expériences et commentaires partagés par des membres Bridyra inscrits après autorisation de publication. Il ne s’agit ni d’un espace d’avis officiel ni d’une présentation de rendements garantis.",
+          "heat": "Indice de recommandation",
+          "homeKicker": "EXPÉRIENCES DES MEMBRES",
+          "homeTitle": "Expériences de membres inscrits",
+          "homeViewAll": "Voir toutes les expériences"
+        },
+        "faq": {
+          "a1": "L’activité de Bridyra repose sur des dossiers de crédit admissibles confirmés par des institutions partenaires et conformes aux critères d’admission de la plateforme. Celle-ci prend en charge l’examen et la standardisation des dossiers, l’évaluation des risques, l’appariement intelligent des financements et le règlement numérique, afin de coordonner de manière ordonnée la liquidité à court terme et le capital de créances à long terme aux différentes étapes de l’activité.",
+          "a2": "Un cycle d’exploitation en sept étapes sépare clairement le règlement de liquidité à court terme de la gestion des créances à long terme, de l’admission des ordres institutionnels jusqu’au suivi continu.",
+          "a3": "Les institutions partenaires sont responsables de la prise de contact avec les clients débiteurs, de la collecte des documents, de l’examen préliminaire, de la soumission des dossiers de crédit admissibles et du service client ultérieur. Conformément aux accords de coopération applicables, Bridyra examine et standardise les ordres admissibles, évalue les risques, apparie les capitaux et prend en charge le règlement numérique.",
+          "a4": "La plateforme classe et gère les différents types de fonds et leurs écritures de règlement selon les modalités commerciales applicables. Leur utilisation, leur disponibilité et leurs restrictions dépendent des accords et des règles de la plateforme.",
+          "a5": "Utilisez la page Contact ou la boîte mail officielle indiquée sur ce site pour les partenariats institutionnels, la coopération en capital ou la demande du livre blanc.",
+          "kicker": "FAQ",
+          "q1": "Qu’est-ce que Bridyra ?",
+          "q2": "Comment fonctionne Bridyra ?",
+          "q3": "Qui est à l’origine des ordres de dette ?",
+          "q4": "Comment les fonds sont-ils comptabilisés ?",
+          "q5": "Comment contacter Bridyra ?",
+          "title": "Questions fréquentes"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD",
+          "copyright": "© 2026 Bridyra Pty Ltd. Tous droits réservés.",
+          "disclaimer": "Le contenu de ce site est fourni uniquement pour présenter Bridyra et les informations connexes. Il ne constitue aucun conseil en investissement, en financement ou en transaction, ni aucune garantie de rendement ou promesse de résultat commercial. Les modalités commerciales précises, les droits et obligations ainsi que les risques associés sont régis par les accords applicables et les documents d’information officiels.",
+          "disclaimerTitle": "AVERTISSEMENT",
+          "iosDownload": "Téléchargement iOS",
+          "registration": "ACN 701 263 907 · Enregistrée à Victoria, Australie"
+        },
+        "hero": {
+          "accent": "au capital",
+          "architecture": "Architecture du système",
+          "cardLabel": "Dossiers de crédit provenant d’institutions",
+          "description": "L’activité de Bridyra repose sur des dossiers de crédit admissibles confirmés par des institutions partenaires et conformes aux critères d’admission de la plateforme. Celle-ci prend en charge l’examen et la standardisation des dossiers, l’évaluation des risques, l’appariement intelligent des financements et le règlement numérique, afin de coordonner de manière ordonnée la liquidité à court terme et le capital de créances à long terme aux différentes étapes de l’activité.",
+          "eyebrow": "Dossiers de crédit provenant d’institutions · Appariement intelligent des liquidités · Règlement USDT / USDC",
+          "model": "Modèle piloté par les institutions",
+          "networkKicker": "RÉSEAU BRIDYRA",
+          "networkTitle": "Réseau de coopération de crédit institutionnel",
+          "primary": "Explorez la plateforme",
+          "role1Desc": "Reçoivent les services concernés par l’intermédiaire des institutions partenaires et s’acquittent de leurs obligations de dette conformément aux accords applicables.",
+          "role1Title": "Emprunteurs",
+          "role2Desc": "Responsables de la prospection des clients, de la collecte des documents, de l’examen préliminaire et de la soumission des dossiers de crédit admissibles.",
+          "role2Title": "Agences coopérantes",
+          "role3Desc": "Examine et standardise les ordres, évalue les risques, apparie intelligemment les capitaux et prend en charge le règlement numérique conformément aux accords de coopération.",
+          "role3Title": "Bridyra",
+          "role4Desc": "Fournissent de la liquidité à court terme ou participent à des dispositifs de capital de créances à long terme, selon l’étape de l’activité et les accords applicables.",
+          "role4Title": "Fournisseur de financement",
+          "secondary": "Partenariats institutionnels",
+          "synergyDesc": "Chaque partie traite les dossiers, coordonne le financement et assure la gestion ultérieure des dossiers de crédit admissibles conformément aux accords applicables et à la répartition des responsabilités.",
+          "synergyTitle": "Collaboration à quatre parties · fondée sur des ordres réels",
+          "title": "Relier les opportunités de crédit provenant d’institutions"
+        },
+        "how": {
+          "description": "Un cycle opérationnel en sept étapes qui sépare clairement le règlement de la liquidité à court terme de la gestion des créances à long terme.",
+          "kicker": "02/ COMMENT ÇA MARCHE",
+          "step1Desc": "Les institutions partenaires acquièrent des clients, procèdent à des examens préliminaires, obtiennent les autorisations requises et soumettent des ordres de dette conformes aux normes applicables.",
+          "step1Title": "Soumission de dossiers de crédit institutionnels",
+          "step2Desc": "Bridyra examine l’authenticité de la dette, les informations d’identité, la capacité de remboursement et l’exhaustivité de l’ordre.",
+          "step2Title": "Vérification des informations de crédit",
+          "step3Desc": "Les ordres sont appariés aux sources de financement selon le montant, le niveau de risque, la durée, le coût et la capacité disponible.",
+          "step3Title": "Appariement intelligent des financements",
+          "step4Desc": "Conformément à l’accord applicable, les fonds appariés servent à traiter les soldes de cartes de crédit existants ou à réaliser l’arrangement de dette correspondant.",
+          "step4Title": "Traitement de la dette existante",
+          "step5Desc": "Une nouvelle créance à long terme est créée en vertu d’un accord formel, avec un principal, une durée et des obligations de remboursement continues clairement définis.",
+          "step5Title": "Création d’une créance à long terme",
+          "step6Desc": "Une fois l’ordre achevé et les conditions convenues remplies, le financement de liquidité à court terme est réglé.",
+          "step6Title": "Règlement de la liquidité à court terme",
+          "step7Desc": "Les institutions partenaires et Bridyra gèrent en continu la performance des créances à long terme, l’état des comptes et les risques associés, conformément à leurs responsabilités respectives.",
+          "step7Title": "Gestion continue des créances",
+          "title": "De la réception d’ordres institutionnels à la gestion des créances à long terme"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "ACN AUSTRALIEN",
+          "certificate": "Consulter les inscriptions officielles",
+          "date": "11 août 2026",
+          "dateLabel": "DATE D'INSCRIPTION",
+          "entity": "BRIDYRA PTY LTD",
+          "entityLabel": "ENTITÉ LÉGALE",
+          "jurisdiction": "Victoria",
+          "jurisdictionLabel": "Immatriculée en",
+          "msbRegistrationLabel": "Numéro d’enregistrement",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "Rechercher dans le registre FinCEN",
+          "msbTitle": "Enregistrement MSB auprès du FinCEN américain",
+          "view": "Voir en taille réelle"
+        },
+        "market": {
+          "description": "Bridyra se situe à l’intersection de la fintech, de la gestion des dettes de cartes de crédit, du private credit et du règlement numérique Web3, et utilise les canaux d’ordres institutionnels pour créer un point d’entrée plus standardisé pour les actifs de dette.",
+          "kicker": "07 / OPPORTUNITÉ DE MARCHÉ",
+          "metric1": "Dette mondiale de cartes de crédit",
+          "metric2": "Indicateur historique du risque d’impayé sur cartes de crédit",
+          "metric3": "APR moyens dans les principales économies",
+          "reference2025": "RÉFÉRENCE DE MARCHÉ 2025",
+          "title": "L’évolution du marché de la dette de cartes de crédit souligne le besoin d’infrastructures financières institutionnelles",
+          "whitepaperReference": "LIVRE BLANC DE RÉFÉRENCE SUR LE MARCHÉ"
+        },
+        "member": {
+          "description": "Le système d'adhésion à sept niveaux est utilisé pour refléter la participation réelle aux commandes, la stabilité du compte, les performances de conformité et l'autorité de service globale du fournisseur de financement. Bridyra n'émet actuellement pas de cryptomonnaies natives."
+        },
+        "metrics": {
+          "description": "Des dossiers de crédit provenant d’institutions au règlement d’actifs numériques, Bridyra relie les activités de crédit institutionnel aux ressources en capital grâce à une coopération structurée, à l’appariement intelligent des financements et à la technologie de règlement numérique. Les données ci-dessous présentent l’échelle, la couverture et les performances techniques du réseau d’activité concerné.",
+          "footnote": "Données arrêtées au 1er septembre 2026. Les définitions statistiques et les sources de données applicables doivent être confirmées à partir des dossiers d’activité concernés, des données du réseau de coopération et des résultats de la surveillance technique. La valeur des opportunités d’ordres de dette ne correspond pas à la valeur des ordres effectivement réalisés, et le nombre de comptes et de portefeuilles ne représente pas nécessairement des utilisateurs uniques. Les indicateurs techniques sont publiés selon les périodes de suivi et les méthodes de mesure applicables.",
+          "kicker": "LE RÉSEAU EN UN COUP D'ŒIL",
+          "primary1Title": "Valeur cumulée des opportunités d’ordres de dette",
+          "primary2Title": "Valeur cumulée des règlements d’actifs numériques",
+          "primary3Title": "Comptes et portefeuilles connectés",
+          "primary4Title": "Régions d’activité et de partenariat",
+          "primary5Title": "Partenaires institutionnels et de l’écosystème",
+          "stat1Title": "Prise en charge du règlement numérique 24 h/24 et 7 j/7",
+          "stat2Title": "Prise en charge du règlement en USDT / USDC",
+          "stat3Title": "Indicateurs d’évaluation des risques",
+          "stat4Title": "Temps de réponse de l’appariement intelligent",
+          "stat4Value": "< 3 s",
+          "stat5Title": "Disponibilité de la plateforme",
+          "stat6Meta": "Du classique à la légende",
+          "stat6Title": "Niveau de croissance des membres",
+          "title": "Le réseau de crédit institutionnel de Bridyra en chiffres"
+        },
+        "nav": {
+          "about": "Découvrir Bridyra",
+          "capital": "Structure du capital",
+          "capitalMode": "Partenariats de capitaux",
+          "compliance": "Conformité et contrôle des risques",
+          "faq": "FAQ",
+          "how": "Mécanisme de fonctionnement",
+          "metrics": "données réseau",
+          "platform": "plateformes",
+          "roadmap": "feuille de route",
+          "security": "Technologie et sécurité"
+        },
+        "news": {
+          "all": "Toutes",
+          "backToList": "Retour aux actualités",
+          "categories": "Catégories",
+          "category": {
+            "announcements": "Annonces",
+            "company-news": "Actualités de l’entreprise",
+            "industry": "Analyses du secteur",
+            "product": "Mises à jour produit"
+          },
+          "copyLink": "Copier le lien",
+          "description": "Actualités officielles de l’entreprise, annonces de la plateforme, mises à jour des produits et analyses du secteur publiées par Bridyra.",
+          "empty": "Aucun article dans cette catégorie pour le moment.",
+          "heat": "Niveau de recommandation",
+          "homeKicker": "À LA UNE",
+          "homeTitle": "Dernières actualités officielles",
+          "homeViewAll": "Voir toutes les actualités",
+          "kicker": "Actualités et mises à jour",
+          "notFound": "Cet article n’est pas disponible.",
+          "readMore": "Lire la suite",
+          "related": "Articles associés",
+          "title": "Actualités et mises à jour",
+          "viewAll": "Tout afficher",
+          "views": "Vues"
+        },
+        "platform": {
+          "boundary": "Limite commerciale",
+          "boundaryDesc": "Les institutions partenaires sont responsables de la prise de contact avec les clients débiteurs, de la collecte des documents, de l’examen préliminaire, de la soumission des dossiers de crédit admissibles et du service client ultérieur. Conformément aux accords de coopération applicables, Bridyra examine et standardise les dossiers de crédit admissibles conformes aux critères d’admission de la plateforme, évalue les risques, apparie les capitaux et prend en charge le règlement numérique.",
+          "card1": "Dossiers de crédit provenant d’institutions",
+          "card2": "Vérification des informations de crédit",
+          "card3": "Partenariats de capitaux à plusieurs niveaux",
+          "card4": "Règlement numérique Web3",
+          "description": "Bridyra intervient sur la base de dossiers de crédit admissibles soumis par des institutions partenaires et conformes aux critères d’admission de la plateforme. Elle examine et standardise les dossiers, évalue les risques, apparie intelligemment les financements et prend en charge le règlement numérique.",
+          "kicker": "01/PLATEFORME",
+          "model": "Modèle piloté par les institutions",
+          "title": "Les dossiers de crédit provenant d’institutions comme point d’entrée, reliant technologie, liquidité et capital à long terme"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "Champ d'application et acceptation"
+            }
+          },
+          "title": "POLITIQUE DE CONFIDENTIALITÉ DE BRIDYRA"
+        },
+        "roadmap": {
+          "kicker": "09 / FEUILLE DE ROUTE",
+          "phase1": "Phase R&D",
+          "phase1Desc": "Architecture de plateforme, algorithmes d’évaluation des risques et de credit scoring, recherche multi-juridictionnelle et développement technique.",
+          "phase2": "Phase pré-lancement",
+          "phase2Desc": "Tests bêta, audits de sécurité, validation des contrôles de risque, optimisation UI/UX et développement des capacités KYC/AML et d’onboarding institutionnel.",
+          "phase3": "Phase de lancement marché",
+          "phase3Desc": "Entité juridique constituée ; lancement mondial de la plateforme ; intégration de dossiers de crédit provenant d’institutions ; déploiement multi-devises, multi-régions et mobile.",
+          "phase4": "Phase d'expansion",
+          "phase4Desc": "Faire évoluer le modèle de risque IA, approfondir les partenariats institutionnels, construire des canaux de capital à long terme et explorer d’autres cas d’usage de dette.",
+          "phase5": "Échelle mondiale",
+          "phase5Desc": "Construire un réseau d’ordres institutionnels multi-régional et un cadre de capital à long terme ; faire progresser les warehouse facilities, les accords de forward flow et les achats institutionnels de créances.",
+          "title": "De la R&D fondamentale à un réseau mondial de gestion de la dette"
+        },
+        "search": {
+          "empty": "Aucun résultat sur cette page",
+          "label": "Rechercher dans le contenu de la page",
+          "placeholder": "Rechercher sur cette page"
+        },
+        "security": {
+          "card1": "Réception et standardisation des ordres institutionnels",
+          "card2": "Moteur d’appariement intelligent",
+          "card3": "Cadre d’évaluation des risques",
+          "card4": "Suivi des règlements en chaîne",
+          "card5": "Sécurité multicouche",
+          "card6": "Infrastructure cloud sécurisée",
+          "description": "Bridyra utilise une architecture technologique hybride qui intègre l’appariement intelligent, l’évaluation des risques, le règlement numérique et la sécurité des comptes, tout en renforçant en continu ses capacités de sécurité et de conformité.",
+          "kicker": "05/TECHNOLOGIE ET SÉCURITÉ",
+          "title": "Plus de visibilité et de contrôle pour chaque règlement numérique"
+        },
+        "team": {
+          "card1": "Fintech et gestion de la dette",
+          "card1Meta": "FinTech et opérations de dette",
+          "card2": "Blockchain et systèmes distribués",
+          "card2Meta": "Blockchain et systèmes distribués",
+          "card3": "Gestion des risques et credit scoring",
+          "card3Meta": "Cote de risque et de crédit",
+          "card4": "Capital et partenariats institutionnels",
+          "card4Meta": "Marchés des capitaux et institutions",
+          "card5": "Conformité financière internationale",
+          "card5Meta": "Conformité internationale",
+          "card6": "Produit et expérience utilisateur",
+          "card6Meta": "Stratégie de produit et d'expérience utilisateur",
+          "description": "Bridyra est construite par une équipe pluridisciplinaire, avec une expertise conseil couvrant la banque, la fintech, les actifs de crédit, les marchés de capitaux et la régulation financière transfrontalière.",
+          "kicker": "08 / ÉQUIPE & CONSEILLERS",
+          "title": "Expertise en finance, risque, capital et technologie"
+        },
+        "terms": {
+          "title": "CONDITIONS D'UTILISATION DE BRIDYRA"
+        }
+      }
+    }
+  },
+  "pt-BR": {
+    "languageName": "português",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "As taxas são calculadas e distribuídas em cada etapa conforme os acordos e as regras aplicáveis. Taxas, retornos e riscos dependem das condições específicas; a plataforma não promete retornos ou lucros fixos. Consulte o whitepaper da Bridyra.",
+          "kicker": "04/MODELO DE NEGÓCIOS",
+          "link": "Ler a seção Modelo de Negócios do whitepaper da Bridyra",
+          "title": "Contabilidade segmentada · Alocação transparente"
+        },
+        "capital": {
+          "description": "A Bridyra usa uma estrutura de capital em dois níveis para separar a liquidez imediata das ordens dos recebíveis de longo prazo, permitindo que diferentes fontes de capital atuem juntas com papéis e limites contábeis claramente definidos.",
+          "kicker": "03/ARQUITETURA DE CAPITAL",
+          "longDesc": "Capital de longo prazo da Bridyra, financiamento bancário e institucional, private credit e compras institucionais de recebíveis",
+          "longLabel": "LONGO PRAZO",
+          "longTitle": "Capital de dívida de longo prazo",
+          "principle": "Princípios de gestão de fundos",
+          "principleDesc": "A plataforma classifica e gerencia diferentes tipos de fundos e seus registros de liquidação conforme os acordos comerciais pertinentes. Os usos, a disponibilidade e as restrições seguem os acordos aplicáveis e as regras da plataforma.",
+          "shortDesc": "Capital próprio da Bridyra, recursos de financiamento e liquidez fornecida por instituições selecionadas",
+          "shortLabel": "CURTO PRAZO",
+          "shortTitle": "Liquidez de pedidos de curto prazo",
+          "title": "O financiamento de curto prazo apoia a execução das transações; o capital de longo prazo apoia a gestão de recebíveis"
+        },
+        "compliance": {
+          "card1": "Registro comercial",
+          "card2": "Admissões institucionais e KYB",
+          "card3": "Revisão de ordens",
+          "card4": "KYC / AML",
+          "card5": "Segurança e conformidade de dados",
+          "description": "A Bridyra realiza continuamente análises de conformidade e gestão de riscos envolvendo a admissão de instituições parceiras, a verificação das informações das ordens e das autorizações necessárias, a identificação de clientes, medidas de prevenção à lavagem de dinheiro e proteção de dados.",
+          "kicker": "06/CONFORMIDADE E RISCO",
+          "status1": "concluído",
+          "status2": "Em andamento",
+          "status3": "Em andamento",
+          "status4": "Em andamento",
+          "status5": "Melhoria contínua",
+          "title": "Gestão de risco em várias camadas, da admissão institucional à revisão de ordens"
+        },
+        "contact": {
+          "businessModelDescription": "Saiba como a Bridyra conecta casos de crédito originados por instituições, tecnologia de correspondência inteligente e liquidez global."
+        },
+        "cta": {
+          "contact": "Entre em contato com a equipe",
+          "description": "Recebemos consultas de instituições originadoras de dívida, parceiros de capital, parceiros de ecossistema e organizações interessadas no produto. Fale com nossa equipe para saber mais.",
+          "kicker": "BRIDYRA/2026",
+          "title": "Conectando oportunidades de crédito originadas por instituições ao capital",
+          "whitepaper": "Conheça o modelo da plataforma"
+        },
+        "experiences": {
+          "description": "Experiências e feedback compartilhados por membros registrados da Bridyra após autorização de publicação. Este não é um painel oficial de avaliações nem uma vitrine de retornos garantidos.",
+          "heat": "Índice de recomendação",
+          "homeKicker": "EXPERIÊNCIAS DOS MEMBROS",
+          "homeTitle": "Experiências de membros registrados",
+          "homeViewAll": "Ver todas as experiências"
+        },
+        "faq": {
+          "a1": "Os negócios da Bridyra se baseiam em casos de crédito elegíveis confirmados por instituições parceiras e em conformidade com os critérios de admissão da plataforma. A plataforma oferece revisão e padronização dos casos, avaliação de risco, correspondência inteligente de financiamento e liquidação digital, promovendo a coordenação ordenada entre liquidez de curto prazo e capital de recebíveis de longo prazo nas diferentes etapas do negócio.",
+          "a2": "Um ciclo operacional em sete etapas separa com clareza a liquidação de liquidez de curto prazo da gestão de recebíveis de longo prazo, da captação de ordens institucionais até a gestão contínua.",
+          "a3": "As instituições parceiras são responsáveis pela captação de clientes de dívida, coleta de documentos, revisão preliminar, envio de casos de crédito elegíveis e atendimento posterior ao cliente. Conforme os acordos de cooperação pertinentes, a Bridyra revisa e padroniza ordens qualificadas, avalia riscos, faz a correspondência de capital e oferece suporte à liquidação digital.",
+          "a4": "A plataforma classifica e gerencia diferentes tipos de fundos e seus registros de liquidação conforme os acordos comerciais pertinentes. Os usos, a disponibilidade e as restrições seguem os acordos aplicáveis e as regras da plataforma.",
+          "a5": "Use a página de contato ou o e-mail oficial publicado neste site para parcerias institucionais, cooperação de capital ou solicitação do whitepaper.",
+          "kicker": "FAQ",
+          "q1": "O que é a Bridyra?",
+          "q2": "Como a Bridyra funciona?",
+          "q3": "Quem origina as ordens de dívida?",
+          "q4": "Como os fundos são contabilizados?",
+          "q5": "Como posso contactar a Bridyra?",
+          "title": "Perguntas frequentes"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD",
+          "copyright": "© 2026 Bridyra Pty Ltd. Todos os direitos reservados.",
+          "disclaimer": "O conteúdo deste site destina-se exclusivamente a apresentar a Bridyra e informações relacionadas. Não constitui aconselhamento de investimento, financiamento ou transação, nem garantia de retorno ou compromisso quanto a resultados comerciais. Os acordos comerciais específicos, direitos e obrigações e riscos relacionados são regidos pelos contratos aplicáveis e pelos documentos formais de divulgação.",
+          "disclaimerTitle": "AVISO LEGAL",
+          "iosDownload": "Download para iOS",
+          "registration": "ACN 701 263 907 · Registrado em Victoria, Austrália"
+        },
+        "hero": {
+          "accent": "ao capital",
+          "architecture": "Arquitetura do sistema",
+          "cardLabel": "Casos de crédito originados por instituições",
+          "description": "Os negócios da Bridyra se baseiam em casos de crédito elegíveis confirmados por instituições parceiras e em conformidade com os critérios de admissão da plataforma. A plataforma oferece revisão e padronização dos casos, avaliação de risco, correspondência inteligente de financiamento e liquidação digital, promovendo a coordenação ordenada entre liquidez de curto prazo e capital de recebíveis de longo prazo nas diferentes etapas do negócio.",
+          "eyebrow": "Casos de crédito originados por instituições · Correspondência inteligente de liquidez · Liquidação em USDT / USDC",
+          "model": "Modelo liderado por instituições",
+          "networkKicker": "REDE BRIDYRA",
+          "networkTitle": "Rede de colaboração de crédito institucional",
+          "primary": "Explore a plataforma",
+          "role1Desc": "Recebem os serviços pertinentes por meio de instituições parceiras e cumprem as obrigações de dívida correspondentes conforme os acordos aplicáveis.",
+          "role1Title": "Mutuários",
+          "role2Desc": "Responsáveis pela captação de clientes, coleta de documentos, revisão preliminar e envio de casos de crédito elegíveis.",
+          "role2Title": "Agências cooperantes",
+          "role3Desc": "Revisa e padroniza ordens, avalia riscos, faz a correspondência inteligente de capital e oferece suporte à liquidação digital conforme os acordos de cooperação.",
+          "role3Title": "Bridyra",
+          "role4Desc": "Fornecem liquidez de curto prazo ou participam de estruturas de capital de recebíveis de longo prazo, conforme a etapa do negócio e os acordos aplicáveis.",
+          "role4Title": "Provedor de financiamento",
+          "secondary": "Parcerias institucionais",
+          "synergyDesc": "Cada participante processa os casos, coordena o financiamento e realiza a gestão posterior dos casos de crédito elegíveis conforme os acordos pertinentes e a divisão de responsabilidades.",
+          "synergyTitle": "Colaboração entre quatro partes · baseada em ordens reais",
+          "title": "Conectando oportunidades de crédito originadas por instituições"
+        },
+        "how": {
+          "description": "Um ciclo operacional de sete etapas que separa com clareza a liquidação da liquidez de curto prazo da gestão de recebíveis de longo prazo.",
+          "kicker": "02/COMO FUNCIONA",
+          "step1Desc": "As instituições parceiras captam clientes, fazem revisões preliminares, obtêm as autorizações necessárias e submetem ordens de dívida que atendem aos padrões aplicáveis.",
+          "step1Title": "Envio de casos de crédito institucionais",
+          "step2Desc": "A Bridyra revisa a autenticidade da dívida, as informações de identidade, a capacidade de pagamento e a integridade da ordem.",
+          "step2Title": "Verificação de informações de crédito",
+          "step3Desc": "As ordens são correspondidas a fontes de funding com base em valor, faixa de risco, prazo, custo e capacidade disponível.",
+          "step3Title": "Correspondência inteligente de financiamento",
+          "step4Desc": "Nos termos do acordo aplicável, os recursos correspondidos são usados para tratar saldos existentes de cartão de crédito ou concluir o arranjo de dívida pertinente.",
+          "step4Title": "Processamento da dívida existente",
+          "step5Desc": "Um novo recebível de longo prazo é criado sob um acordo formal, com principal, prazo e obrigações contínuas de pagamento claramente definidos.",
+          "step5Title": "Criação de um recebível de longo prazo",
+          "step6Desc": "Quando a ordem é concluída e as condições acordadas são atendidas, o funding de liquidez de curto prazo é liquidado.",
+          "step6Title": "Liquidação da liquidez de curto prazo",
+          "step7Desc": "As instituições parceiras e a Bridyra gerenciam de forma contínua o desempenho dos recebíveis de longo prazo, o status das contas e os riscos relacionados, de acordo com suas respectivas responsabilidades.",
+          "step7Title": "Gestão contínua de recebíveis",
+          "title": "Da recepção de ordens institucionais à gestão de recebíveis de longo prazo"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "Número de empresa australiana (ACN)",
+          "certificate": "Ver registros oficiais de inscrição",
+          "date": "11 de agosto de 2026",
+          "dateLabel": "DATA DE REGISTRO",
+          "entity": "BRIDYRA PTY LTD",
+          "entityLabel": "PESSOA JURÍDICA",
+          "jurisdiction": "Victoria, Austrália",
+          "jurisdictionLabel": "Registrada em",
+          "msbRegistrationLabel": "Número de registro",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "Consultar o registro da FinCEN",
+          "msbTitle": "Registro de MSB no FinCEN dos EUA",
+          "view": "Ver em tamanho real"
+        },
+        "market": {
+          "description": "A Bridyra está na interseção de fintech, gestão de dívidas de cartão de crédito, private credit e liquidação digital Web3, usando canais de ordens institucionais para criar um ponto de entrada mais padronizado para ativos de dívida.",
+          "kicker": "07 / OPORTUNIDADE DE MERCADO",
+          "metric1": "Dívida global de cartão de crédito",
+          "metric2": "Indicador histórico de risco de atraso em cartão de crédito",
+          "metric3": "APRs médios nas principais economias",
+          "reference2025": "REFERÊNCIA DE MERCADO DE 2025",
+          "title": "Mudanças no mercado de dívida de cartão de crédito destacam a necessidade de infraestrutura financeira institucional",
+          "whitepaperReference": "REFERÊNCIA DE MERCADO DE WHITEPAPER"
+        },
+        "member": {
+          "description": "O sistema de associação de sete níveis é usado para refletir a participação real do pedido, a estabilidade da conta, o desempenho de conformidade e a autoridade de serviço abrangente do provedor de financiamento. Atualmente, a Bridyra não emite criptomoedas nativas."
+        },
+        "metrics": {
+          "description": "Dos casos de crédito originados por instituições à liquidação de ativos digitais, a Bridyra conecta operações de crédito institucional a recursos de capital por meio de colaboração estruturada, correspondência inteligente de financiamento e tecnologia de liquidação digital. Os dados abaixo apresentam a escala, a cobertura e o desempenho técnico da rede de negócios relacionada.",
+          "footnote": "Dados até 1º de setembro de 2026. As definições estatísticas e as fontes de dados aplicáveis devem ser confirmadas com base nos registros de negócios pertinentes, nos dados da rede de colaboração e nos resultados de monitoramento técnico. O valor das oportunidades de ordens de dívida não equivale ao valor das ordens efetivamente concluídas, e o número de contas e carteiras pode não representar usuários únicos. Os indicadores técnicos são divulgados conforme os respectivos períodos de monitoramento e métodos de medição.",
+          "kicker": "VISÃO GERAL DA REDE",
+          "primary1Title": "Valor acumulado de oportunidades de ordens de dívida",
+          "primary2Title": "Valor acumulado de liquidação de ativos digitais",
+          "primary3Title": "Contas e carteiras conectadas",
+          "primary4Title": "Regiões de negócios e parcerias",
+          "primary5Title": "Parceiros institucionais e do ecossistema",
+          "stat1Title": "Suporte à liquidação digital 24 horas por dia, 7 dias por semana",
+          "stat2Title": "Suporte à liquidação em USDT / USDC",
+          "stat3Title": "Indicadores de avaliação de risco",
+          "stat4Title": "Tempo de resposta da correspondência inteligente",
+          "stat4Value": "< 3 s",
+          "stat5Title": "Disponibilidade da plataforma",
+          "stat6Meta": "Do clássico ao lendário",
+          "stat6Title": "Nível de crescimento de membros",
+          "title": "A rede de crédito institucional da Bridyra em números"
+        },
+        "nav": {
+          "about": "Conheça a Bridyra",
+          "capital": "Estrutura de capital",
+          "capitalMode": "Parcerias de capital",
+          "compliance": "Conformidade e controle de riscos",
+          "faq": "Perguntas frequentes",
+          "how": "Mecanismo de operação",
+          "metrics": "dados de rede",
+          "platform": "plataformas",
+          "roadmap": "roteiro",
+          "security": "Tecnologia e segurança"
+        },
+        "news": {
+          "all": "Todas",
+          "backToList": "Voltar para Notícias e atualizações",
+          "categories": "Categorias",
+          "category": {
+            "announcements": "Anúncios",
+            "company-news": "Notícias da empresa",
+            "industry": "Análises do setor",
+            "product": "Atualizações de produtos"
+          },
+          "copyLink": "Copiar link",
+          "description": "Notícias oficiais da empresa, anúncios da plataforma, atualizações de produtos e análises do setor da Bridyra.",
+          "empty": "Ainda não há artigos nesta categoria.",
+          "heat": "Nível de recomendação",
+          "homeKicker": "DA REDAÇÃO",
+          "homeTitle": "Últimas atualizações oficiais",
+          "homeViewAll": "Ver todas as notícias",
+          "kicker": "Notícias e atualizações",
+          "notFound": "Este artigo não está disponível.",
+          "readMore": "Ler mais",
+          "related": "Artigos relacionados",
+          "title": "Notícias e atualizações",
+          "viewAll": "Ver tudo",
+          "views": "Visualizações"
+        },
+        "platform": {
+          "boundary": "Limite de negócios",
+          "boundaryDesc": "As instituições parceiras são responsáveis pela captação de clientes de dívida, coleta de documentos, revisão preliminar, envio de casos de crédito elegíveis e atendimento posterior ao cliente. Conforme os acordos de cooperação pertinentes, a Bridyra revisa e padroniza os casos de crédito elegíveis que atendem aos critérios de admissão da plataforma, avalia riscos, faz a correspondência de capital e oferece suporte à liquidação digital.",
+          "card1": "Casos de crédito originados por instituições",
+          "card2": "Verificação de informações de crédito",
+          "card3": "Parcerias de capital em múltiplos níveis",
+          "card4": "Liquidação digital Web3",
+          "description": "A Bridyra atua com base em casos de crédito elegíveis enviados por instituições parceiras e que atendem aos critérios de admissão da plataforma, realizando revisão e padronização, avaliação de risco, correspondência inteligente de financiamento e suporte à liquidação digital.",
+          "kicker": "01//PLATAFORMA",
+          "model": "Modelo liderado por instituições",
+          "title": "Casos de crédito originados por instituições como ponto de entrada, conectando tecnologia, liquidez e capital de longo prazo"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "Âmbito de aplicação e aceitação"
+            }
+          },
+          "title": "POLÍTICA DE PRIVACIDADE DA BRIDYRA"
+        },
+        "roadmap": {
+          "kicker": "09 / ROTEIRO",
+          "phase1": "Fase de P&D",
+          "phase1Desc": "Arquitetura da plataforma, algoritmos de avaliação de risco e credit scoring, pesquisa em múltiplas jurisdições e desenvolvimento técnico.",
+          "phase2": "Fase pré-lançamento",
+          "phase2Desc": "Testes beta, auditorias de segurança, validação de controles de risco, otimização de UI/UX e desenvolvimento de capacidades de KYC/AML e onboarding institucional.",
+          "phase3": "Fase de lançamento no mercado",
+          "phase3Desc": "Entidade jurídica constituída; lançamento global da plataforma; onboarding de casos de crédito originados por instituições; e implantação multimoeda, multirregional e móvel.",
+          "phase4": "Fase de expansão",
+          "phase4Desc": "Atualizar o modelo de risco de IA, aprofundar parcerias institucionais, construir canais de capital de longo prazo e explorar casos adicionais de dívida.",
+          "phase5": "Escala global",
+          "phase5Desc": "Construir uma rede institucional de ordens multirregional e um quadro de capital de longo prazo; avançar warehouse facilities, acordos de forward flow e compras institucionais de recebíveis.",
+          "title": "Da P&D essencial a uma rede global de gestão de dívidas"
+        },
+        "search": {
+          "empty": "Nenhum resultado nesta página",
+          "label": "Pesquisar no conteúdo da página",
+          "placeholder": "Pesquisar nesta página"
+        },
+        "security": {
+          "card1": "Recepção e padronização de ordens institucionais",
+          "card2": "Motor de correspondência inteligente",
+          "card3": "Estrutura de avaliação de risco",
+          "card4": "Rastreamento de liquidação em cadeia",
+          "card5": "Segurança multicamada",
+          "card6": "Infraestrutura em nuvem segura",
+          "description": "A Bridyra usa uma arquitetura tecnológica híbrida que integra correspondência inteligente, avaliação de risco, liquidação digital e segurança de contas, aprimorando continuamente as capacidades de segurança e conformidade.",
+          "kicker": "05/TECNOLOGIA E SEGURANÇA",
+          "title": "Mais visibilidade e controle para cada liquidação digital"
+        },
+        "team": {
+          "card1": "Fintech e gestão de dívidas",
+          "card1Meta": "Fintech e operações de dívida",
+          "card2": "Blockchain e sistemas distribuídos",
+          "card2Meta": "Blockchain e sistemas distribuídos",
+          "card3": "Gestão de risco e credit scoring",
+          "card3Meta": "Pontuação de risco e crédito",
+          "card4": "Capital e parcerias institucionais",
+          "card4Meta": "Mercados de capitais e institucionais",
+          "card5": "Conformidade financeira internacional",
+          "card5Meta": "Conformidade internacional",
+          "card6": "Produto e experiência do usuário",
+          "card6Meta": "Estratégia de produto e UX",
+          "description": "A Bridyra é construída por uma equipe multidisciplinar, com expertise consultiva que abrange banking, fintech, ativos de crédito, mercados de capitais e regulação financeira transfronteiriça.",
+          "kicker": "08 / EQUIPE E CONSULTORES",
+          "title": "Expertise em finanças, risco, capital e tecnologia"
+        },
+        "terms": {
+          "title": "TERMOS DE SERVIÇO DA BRIDYRA"
+        }
+      }
+    }
+  },
+  "es-ES": {
+    "languageName": "Español",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "Las comisiones se calculan y distribuyen en cada etapa según los acuerdos y las normas aplicables. Las comisiones, los rendimientos y los riesgos dependen de las condiciones concretas; la plataforma no promete rendimientos ni beneficios fijos. Consulte el whitepaper de Bridyra.",
+          "kicker": "04/MODELO DE NEGOCIO",
+          "link": "Leer la sección Modelo de negocio del whitepaper de Bridyra",
+          "title": "Contabilidad segmentada · Asignación transparente"
+        },
+        "capital": {
+          "description": "Bridyra usa una estructura de capital de dos niveles para separar la liquidez inmediata de las órdenes de los créditos a largo plazo, de modo que distintas fuentes de capital colaboren con roles y límites contables claramente definidos.",
+          "kicker": "03/ARQUITECTURA CAPITAL",
+          "longDesc": "Capital a largo plazo de Bridyra, financiación bancaria e institucional, crédito privado y compras institucionales de créditos",
+          "longLabel": "A LARGO PLAZO",
+          "longTitle": "Capital de deuda a largo plazo",
+          "principle": "Principios de gestión de fondos",
+          "principleDesc": "La plataforma clasifica y gestiona los distintos tipos de fondos y sus registros de liquidación según los acuerdos comerciales aplicables. Los usos, la disponibilidad y las restricciones se rigen por los acuerdos y las normas de la plataforma.",
+          "shortDesc": "Capital propio de Bridyra, fondos de financiación y liquidez aportada por instituciones seleccionadas",
+          "shortLabel": "A CORTO PLAZO",
+          "shortTitle": "Liquidez a corto plazo para órdenes",
+          "title": "La financiación a corto plazo respalda la ejecución de transacciones; el capital a largo plazo respalda la gestión de créditos"
+        },
+        "compliance": {
+          "card1": "Registro de empresas",
+          "card2": "Admisiones institucionales y KYB",
+          "card3": "Revisión de órdenes",
+          "card4": "KYC / AML",
+          "card5": "Seguridad y cumplimiento de datos",
+          "description": "Bridyra realiza de forma continua revisiones de cumplimiento y gestión de riesgos sobre la admisión de instituciones asociadas, la verificación de la información de las órdenes y las autorizaciones necesarias, la identificación de clientes, las medidas contra el blanqueo de capitales y la protección de datos.",
+          "kicker": "06/CUMPLIMIENTO Y RIESGO",
+          "status1": "completado",
+          "status2": "En curso",
+          "status3": "En curso",
+          "status4": "En curso",
+          "status5": "Mejora continua",
+          "title": "Gestión de riesgos en varias capas, desde la admisión institucional hasta la revisión de órdenes"
+        },
+        "contact": {
+          "businessModelDescription": "Descubra cómo Bridyra conecta casos de crédito originados por instituciones, tecnología de asignación inteligente y liquidez global."
+        },
+        "cta": {
+          "contact": "Póngase en contacto con el equipo",
+          "description": "Recibimos consultas de instituciones originadoras de deuda, socios de capital, socios del ecosistema y organizaciones interesadas en el producto. Contacte con nuestro equipo para saber más.",
+          "kicker": "BRIDYRA/2026",
+          "title": "Conectar oportunidades de crédito originadas por instituciones con capital",
+          "whitepaper": "Conoce el modelo de la plataforma"
+        },
+        "experiences": {
+          "description": "Experiencias y comentarios compartidos por miembros registrados de Bridyra tras autorizar su publicación. Este no es un panel oficial de reseñas ni una muestra de rendimientos garantizados.",
+          "heat": "Índice de recomendación",
+          "homeKicker": "EXPERIENCIAS DE MIEMBROS",
+          "homeTitle": "Experiencias de miembros registrados",
+          "homeViewAll": "Ver todas las experiencias"
+        },
+        "faq": {
+          "a1": "La actividad de Bridyra se basa en casos de crédito elegibles confirmados por instituciones asociadas y que cumplen los criterios de admisión de la plataforma. La plataforma ofrece revisión y estandarización de los casos, evaluación de riesgos, asignación inteligente de financiación y liquidación digital, facilitando la coordinación ordenada entre la liquidez a corto plazo y el capital de créditos a largo plazo en las distintas etapas del negocio.",
+          "a2": "Un ciclo operativo de siete etapas separa con claridad la liquidación de liquidez a corto plazo de la gestión de créditos a largo plazo, desde la admisión de órdenes institucionales hasta la gestión continua.",
+          "a3": "Las instituciones asociadas se encargan del contacto con los clientes de deuda, la recopilación de documentos, la revisión preliminar, la presentación de casos de crédito elegibles y el servicio posterior al cliente. Conforme a los acuerdos de cooperación aplicables, Bridyra revisa y estandariza las órdenes admisibles, evalúa los riesgos, asigna el capital y presta apoyo a la liquidación digital.",
+          "a4": "La plataforma clasifica y gestiona los distintos tipos de fondos y sus registros de liquidación según los acuerdos comerciales aplicables. Los usos, la disponibilidad y las restricciones se rigen por los acuerdos y las normas de la plataforma.",
+          "a5": "Use la página de contacto o el buzón oficial publicado en este sitio para alianzas institucionales, cooperación de capital o solicitar el whitepaper.",
+          "kicker": "FAQ",
+          "q1": "¿Qué es Bridyra?",
+          "q2": "¿Cómo funciona Bridyra?",
+          "q3": "¿Quién origina las órdenes de deuda?",
+          "q4": "¿Cómo se contabilizan los fondos?",
+          "q5": "¿Cómo puedo contactar con Bridyra?",
+          "title": "Preguntas frecuentes"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD",
+          "copyright": "© 2026 Bridyra Pty Ltd. Todos los derechos reservados.",
+          "disclaimer": "El contenido de este sitio web se facilita únicamente para presentar Bridyra y la información relacionada. No constituye asesoramiento de inversión, financiación o transacción, ni garantía de rentabilidad o compromiso sobre resultados comerciales. Los acuerdos comerciales concretos, los derechos y obligaciones y los riesgos relacionados se rigen por los contratos aplicables y los documentos formales de divulgación.",
+          "disclaimerTitle": "AVISO LEGAL",
+          "iosDownload": "Descarga para iOS",
+          "registration": "ACN 701 263 907 · Registrado en Victoria, Australia"
+        },
+        "hero": {
+          "accent": "con capital",
+          "architecture": "Arquitectura del sistema",
+          "cardLabel": "Casos de crédito originados por instituciones",
+          "description": "La actividad de Bridyra se basa en casos de crédito elegibles confirmados por instituciones asociadas y que cumplen los criterios de admisión de la plataforma. La plataforma ofrece revisión y estandarización de los casos, evaluación de riesgos, asignación inteligente de financiación y liquidación digital, facilitando la coordinación ordenada entre la liquidez a corto plazo y el capital de créditos a largo plazo en las distintas etapas del negocio.",
+          "eyebrow": "Casos de crédito originados por instituciones · Asignación inteligente de liquidez · Liquidación en USDT / USDC",
+          "model": "Modelo liderado por instituciones",
+          "networkKicker": "RED BRIDYRA",
+          "networkTitle": "Red de colaboración de crédito institucional",
+          "primary": "Explore la plataforma",
+          "role1Desc": "Reciben los servicios correspondientes a través de instituciones asociadas y cumplen sus obligaciones de deuda conforme a los acuerdos aplicables.",
+          "role1Title": "Prestatarios",
+          "role2Desc": "Responsables de la captación de clientes, la recopilación de documentos, la revisión preliminar y la presentación de casos de crédito elegibles.",
+          "role2Title": "Organismos cooperantes",
+          "role3Desc": "Revisa y estandariza las órdenes, evalúa los riesgos, asigna capital de forma inteligente y presta apoyo a la liquidación digital conforme a los acuerdos de cooperación.",
+          "role3Title": "Bridyra",
+          "role4Desc": "Aportan liquidez a corto plazo o participan en estructuras de capital de créditos a largo plazo, según la etapa del negocio y los acuerdos aplicables.",
+          "role4Title": "Proveedor de fondos",
+          "secondary": "Alianzas institucionales",
+          "synergyDesc": "Cada participante procesa los casos, coordina la financiación y realiza la gestión posterior de los casos de crédito elegibles conforme a los acuerdos pertinentes y al reparto de responsabilidades.",
+          "synergyTitle": "Colaboración de cuatro partes · basada en órdenes reales",
+          "title": "Conectar oportunidades de crédito originadas por instituciones"
+        },
+        "how": {
+          "description": "Un ciclo operativo de siete etapas que separa con claridad la liquidación de liquidez a corto plazo de la gestión de créditos a largo plazo.",
+          "kicker": "02/CÓMO FUNCIONA",
+          "step1Desc": "Las instituciones asociadas captan clientes, realizan revisiones preliminares, obtienen las autorizaciones requeridas y presentan órdenes de deuda que cumplen los estándares aplicables.",
+          "step1Title": "Presentación de casos de crédito institucionales",
+          "step2Desc": "Bridyra revisa la autenticidad de la deuda, la información de identidad, la capacidad de pago y la integridad de la orden.",
+          "step2Title": "Verificación de la información crediticia",
+          "step3Desc": "Las órdenes se emparejan con fuentes de financiación según importe, tramo de riesgo, plazo, coste y capacidad disponible.",
+          "step3Title": "Asignación inteligente de financiación",
+          "step4Desc": "Según el acuerdo aplicable, los fondos emparejados se usan para atender saldos existentes de tarjetas de crédito o completar el acuerdo de deuda correspondiente.",
+          "step4Title": "Tratamiento de la deuda existente",
+          "step5Desc": "Se crea un nuevo crédito a largo plazo bajo un acuerdo formal, con el principal, el plazo y las obligaciones de pago continuas claramente definidos.",
+          "step5Title": "Creación de un crédito a largo plazo",
+          "step6Desc": "Una vez completada la orden y cumplidas las condiciones pactadas, se liquida la financiación de liquidez a corto plazo.",
+          "step6Title": "Liquidación de la liquidez a corto plazo",
+          "step7Desc": "Las instituciones asociadas y Bridyra gestionan de forma continua el desempeño de los créditos a largo plazo, el estado de las cuentas y los riesgos relacionados, según sus respectivas responsabilidades.",
+          "step7Title": "Gestión continua de créditos",
+          "title": "Desde la recepción de órdenes institucionales hasta la gestión de créditos a largo plazo"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "Número de empresa australiana (ACN)",
+          "certificate": "Ver registros oficiales de inscripción",
+          "date": "11 de agosto de 2026",
+          "dateLabel": "FECHA DE REGISTRO",
+          "entity": "BRIDYRA PTY LTD",
+          "entityLabel": "ENTIDAD JURÍDICA",
+          "jurisdiction": "Victoria",
+          "jurisdictionLabel": "Registrada en",
+          "msbRegistrationLabel": "Número de registro",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "Consultar el registro de FinCEN",
+          "msbTitle": "Registro MSB ante la FinCEN de EE. UU.",
+          "view": "Ver a tamaño completo"
+        },
+        "market": {
+          "description": "Bridyra se sitúa en la intersección de fintech, gestión de deuda de tarjetas de crédito, crédito privado y liquidación digital Web3, y usa canales de órdenes institucionales para crear un punto de entrada más estandarizado para activos de deuda.",
+          "kicker": "07 / OPORTUNIDAD DE MERCADO",
+          "metric1": "Deuda global de tarjetas de crédito",
+          "metric2": "Indicador histórico del riesgo de morosidad de tarjetas de crédito",
+          "metric3": "APR medios en las principales economías",
+          "reference2025": "REFERENCIA DEL MERCADO 2025",
+          "title": "Los cambios en el mercado de deuda de tarjetas de crédito ponen de relieve la necesidad de infraestructura financiera institucional",
+          "whitepaperReference": "DOCUMENTO TÉCNICO DE REFERENCIA DE MERCADO"
+        },
+        "member": {
+          "description": "El sistema de membresía de siete niveles se utiliza para reflejar la participación real en el pedido, la estabilidad de la cuenta, el desempeño de cumplimiento y la autoridad de servicio integral del proveedor de fondos. Bridyra actualmente no emite criptomonedas nativas."
+        },
+        "metrics": {
+          "description": "Desde los casos de crédito originados por instituciones hasta la liquidación de activos digitales, Bridyra conecta las operaciones de crédito institucional con recursos de capital mediante colaboración estructurada, asignación inteligente de financiación y tecnología de liquidación digital. Los datos siguientes muestran la escala, la cobertura y el rendimiento técnico de la red de negocio correspondiente.",
+          "footnote": "Datos a 1 de septiembre de 2026. Las definiciones estadísticas y las fuentes de datos aplicables deben confirmarse con los registros de negocio pertinentes, los datos de la red de colaboración y los resultados de supervisión técnica. El valor de las oportunidades de órdenes de deuda no equivale al valor de las órdenes realmente completadas, y el número de cuentas y monederos puede no representar usuarios únicos. Los indicadores técnicos se divulgan conforme a los periodos de supervisión y métodos de medición aplicables.",
+          "kicker": "LA RED DE UN VISTAZO",
+          "primary1Title": "Valor acumulado de oportunidades de órdenes de deuda",
+          "primary2Title": "Valor acumulado de liquidación de activos digitales",
+          "primary3Title": "Cuentas y monederos conectados",
+          "primary4Title": "Regiones de negocio y colaboración",
+          "primary5Title": "Socios institucionales y del ecosistema",
+          "stat1Title": "Soporte de liquidación digital 24/7",
+          "stat2Title": "Soporte de liquidación en USDT / USDC",
+          "stat3Title": "Indicadores de evaluación de riesgos",
+          "stat4Title": "Tiempo de respuesta de la asignación inteligente",
+          "stat4Value": "< 3 s",
+          "stat5Title": "Disponibilidad de la plataforma",
+          "stat6Meta": "De clásico a leyenda",
+          "stat6Title": "Nivel de crecimiento de miembros",
+          "title": "La red de crédito institucional de Bridyra en cifras"
+        },
+        "nav": {
+          "about": "Conoce Bridyra",
+          "capital": "Estructura de capital",
+          "capitalMode": "Alianzas de capital",
+          "compliance": "Cumplimiento y control de riesgos",
+          "faq": "Preguntas frecuentes",
+          "how": "Mecanismo de operación",
+          "metrics": "datos de red",
+          "platform": "plataformas",
+          "roadmap": "Hoja de ruta",
+          "security": "Tecnología y seguridad"
+        },
+        "news": {
+          "all": "Todas",
+          "backToList": "Volver a Noticias y novedades",
+          "categories": "Categorías",
+          "category": {
+            "announcements": "Anuncios",
+            "company-news": "Noticias de la empresa",
+            "industry": "Análisis del sector",
+            "product": "Actualizaciones de producto"
+          },
+          "copyLink": "Copiar enlace",
+          "description": "Noticias oficiales de la empresa, anuncios de la plataforma, actualizaciones de productos y análisis del sector de Bridyra.",
+          "empty": "Todavía no hay artículos en esta categoría.",
+          "heat": "Nivel de recomendación",
+          "homeKicker": "DESDE LA REDACCIÓN",
+          "homeTitle": "Últimas novedades oficiales",
+          "homeViewAll": "Ver todas las noticias",
+          "kicker": "Noticias y novedades",
+          "notFound": "Este artículo no está disponible.",
+          "readMore": "Leer más",
+          "related": "Artículos relacionados",
+          "title": "Noticias y novedades",
+          "viewAll": "Ver todo",
+          "views": "Visualizaciones"
+        },
+        "platform": {
+          "boundary": "Límite empresarial",
+          "boundaryDesc": "Las instituciones asociadas se encargan del contacto con los clientes de deuda, la recopilación de documentos, la revisión preliminar, la presentación de casos de crédito elegibles y el servicio posterior al cliente. Conforme a los acuerdos de cooperación aplicables, Bridyra revisa y estandariza los casos de crédito elegibles que cumplen los criterios de admisión de la plataforma, evalúa los riesgos, asigna el capital y presta apoyo a la liquidación digital.",
+          "card1": "Casos de crédito originados por instituciones",
+          "card2": "Verificación de la información crediticia",
+          "card3": "Alianzas de capital multinivel",
+          "card4": "Liquidación digital Web3",
+          "description": "Bridyra opera sobre la base de casos de crédito elegibles presentados por instituciones asociadas y que cumplen los criterios de admisión de la plataforma, realizando su revisión y estandarización, evaluación de riesgos, asignación inteligente de financiación y soporte de liquidación digital.",
+          "kicker": "01/PLATAFORMA",
+          "model": "Modelo liderado por instituciones",
+          "title": "Casos de crédito originados por instituciones como punto de entrada, conectando tecnología, liquidez y capital a largo plazo"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "Ámbito de aplicación y aceptación"
+            }
+          },
+          "title": "POLÍTICA DE PRIVACIDAD DE BRIDYRA"
+        },
+        "roadmap": {
+          "kicker": "09 / HOJA DE RUTA",
+          "phase1": "Fase de I+D",
+          "phase1Desc": "Arquitectura de la plataforma, algoritmos de evaluación de riesgo y credit scoring, investigación en múltiples jurisdicciones y desarrollo técnico.",
+          "phase2": "Fase previa al lanzamiento",
+          "phase2Desc": "Pruebas beta, auditorías de seguridad, validación de controles de riesgo, optimización de UI/UX y desarrollo de capacidades KYC/AML y de admisión institucional.",
+          "phase3": "Fase de lanzamiento al mercado",
+          "phase3Desc": "Entidad jurídica constituida; lanzamiento global de la plataforma; incorporación de casos de crédito originados por instituciones; y despliegue multidivisa, multirregional y móvil.",
+          "phase4": "Fase de expansión",
+          "phase4Desc": "Mejorar el modelo de riesgo de IA, profundizar las alianzas institucionales, construir canales de capital a largo plazo y explorar más casos de uso de deuda.",
+          "phase5": "Escala global",
+          "phase5Desc": "Construir una red institucional de órdenes multirregional y un marco de capital a largo plazo; avanzar warehouse facilities, acuerdos de forward flow y compras institucionales de créditos.",
+          "title": "De la I+D esencial a una red global de gestión de deuda"
+        },
+        "search": {
+          "empty": "No hay resultados en esta página",
+          "label": "Buscar en el contenido de la página",
+          "placeholder": "Buscar en esta página"
+        },
+        "security": {
+          "card1": "Recepción y estandarización de órdenes institucionales",
+          "card2": "Motor de emparejamiento inteligente",
+          "card3": "Marco de evaluación de riesgos",
+          "card4": "Seguimiento de liquidaciones en cadena",
+          "card5": "Seguridad multicapa",
+          "card6": "Infraestructura cloud segura",
+          "description": "Bridyra usa una arquitectura tecnológica híbrida que integra emparejamiento inteligente, evaluación de riesgos, liquidación digital y seguridad de cuentas, y mejora de forma continua sus capacidades de seguridad y cumplimiento.",
+          "kicker": "05/TECNOLOGÍA Y SEGURIDAD",
+          "title": "Mayor visibilidad y control para cada liquidación digital"
+        },
+        "team": {
+          "card1": "Fintech y gestión de deuda",
+          "card1Meta": "Operaciones de fintech y deuda",
+          "card2": "Blockchain y sistemas distribuidos",
+          "card2Meta": "Blockchain y sistemas distribuidos",
+          "card3": "Gestión de riesgos y credit scoring",
+          "card3Meta": "Calificación crediticia y de riesgo",
+          "card4": "Capital y alianzas institucionales",
+          "card4Meta": "Mercados de capitales e institucionales",
+          "card5": "Cumplimiento financiero internacional",
+          "card5Meta": "Cumplimiento internacional",
+          "card6": "Producto y experiencia de usuario",
+          "card6Meta": "Estrategia de producto y experiencia de usuario",
+          "description": "Bridyra está construida por un equipo interdisciplinar, con expertise asesora que abarca banca, fintech, activos de crédito, mercados de capitales y regulación financiera transfronteriza.",
+          "kicker": "08 / EQUIPO Y ASESORES",
+          "title": "Experiencia en finanzas, riesgo, capital y tecnología"
+        },
+        "terms": {
+          "title": "CONDICIONES DE SERVICIO DE BRIDYRA"
+        }
+      }
+    }
+  },
+  "ru-RU": {
+    "languageName": "Русский",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "Комиссии рассчитываются и распределяются на каждом этапе согласно применимым соглашениям и правилам. Комиссии, доходность и риски зависят от конкретных условий; платформа не обещает фиксированной доходности или прибыли. Подробнее — в whitepaper Bridyra.",
+          "kicker": "04/БИЗНЕС-МОДЕЛЬ",
+          "link": "Читать раздел бизнес-модели в whitepaper Bridyra",
+          "title": "Сегментированный учет · Прозрачное распределение"
+        },
+        "capital": {
+          "description": "Bridyra использует двухуровневую структуру капитала, чтобы отделить немедленную ликвидность заказов от долгосрочной дебиторской задолженности и дать разным источникам капитала работать вместе в четко определенных ролях и учетных границах.",
+          "kicker": "03 / СТРУКТУРА КАПИТАЛА",
+          "longDesc": "Долгосрочный капитал Bridyra, банковское и институциональное финансирование, private credit и институциональная покупка дебиторской задолженности",
+          "longLabel": "ДОЛГОСРОЧНЫЙ",
+          "longTitle": "Долгосрочный долговой капитал",
+          "principle": "Принципы управления средствами",
+          "principleDesc": "Платформа ведет раздельный учет по категориям средств и расчетных записей в соответствии с условиями бизнеса. Назначение, доступность и ограничения использования средств определяются применимыми соглашениями и правилами платформы.",
+          "shortDesc": "Собственный капитал Bridyra, средства финансирования и ликвидность отдельных учреждений",
+          "shortLabel": "КРАТКОСРОЧНЫЙ",
+          "shortTitle": "Ликвидность краткосрочных заказов",
+          "title": "Краткосрочное финансирование поддерживает проведение транзакций; долгосрочный капитал поддерживает управление дебиторской задолженностью"
+        },
+        "compliance": {
+          "card1": "Регистрация бизнеса",
+          "card2": "Допуск организаций и KYB",
+          "card3": "Проверка заказов",
+          "card4": "KYC / AML",
+          "card5": "Безопасность и соответствие данных",
+          "description": "Bridyra постоянно проводит комплаенс-проверки и управление рисками в части допуска партнерских учреждений, проверки сведений о заказах и необходимых полномочий, идентификации клиентов, мер по противодействию отмыванию денег и защиты данных.",
+          "kicker": "06/СООТВЕТСТВИЕ ТРЕБОВАНИЯМ И РИСКИ",
+          "status1": "Завершено",
+          "status2": "В процессе",
+          "status3": "В процессе",
+          "status4": "В процессе",
+          "status5": "Постоянное совершенствование",
+          "title": "Многоуровневое управление рисками от допуска учреждений до проверки заказов"
+        },
+        "contact": {
+          "businessModelDescription": "Узнайте, как Bridyra связывает кредитные кейсы от учреждений, технологии интеллектуального подбора и глобальную ликвидность."
+        },
+        "cta": {
+          "contact": "Свяжитесь с командой",
+          "description": "Мы открыты для запросов от учреждений, формирующих долговые заказы, капитальных партнеров, партнеров экосистемы и организаций, интересующихся продуктом. Свяжитесь с командой, чтобы узнать больше.",
+          "kicker": "БРАДИРА/2026",
+          "title": "Связываем кредитные возможности от учреждений с капиталом",
+          "whitepaper": "Узнать о модели платформы"
+        },
+        "experiences": {
+          "description": "Опыт и отзывы зарегистрированных участников Bridyra, опубликованные с их разрешения. Это не официальная площадка отзывов и не демонстрация гарантированной доходности.",
+          "heat": "Рейтинг рекомендаций",
+          "homeKicker": "ОПЫТ УЧАСТНИКОВ",
+          "homeTitle": "Опыт зарегистрированных участников",
+          "homeViewAll": "Посмотреть все истории"
+        },
+        "faq": {
+          "a1": "Деятельность Bridyra основана на подходящих кредитных кейсах, подтвержденных партнерскими учреждениями и соответствующих критериям допуска платформы. Платформа обеспечивает проверку и стандартизацию кейсов, оценку рисков, интеллектуальный подбор финансирования и цифровые расчеты, способствуя упорядоченной координации краткосрочной ликвидности и долгосрочного капитала требований на разных этапах бизнеса.",
+          "a2": "Семиэтапный операционный цикл четко отделяет краткосрочный расчет ликвидности от долгосрочного управления дебиторской задолженностью — от приема институциональных заказов до текущего сопровождения.",
+          "a3": "Партнерские учреждения отвечают за взаимодействие с долговыми клиентами, сбор документов, предварительную проверку, подачу подходящих кредитных кейсов и последующее обслуживание клиентов. В соответствии с применимыми соглашениями о сотрудничестве Bridyra проверяет и стандартизирует подходящие заказы, оценивает риски, сопоставляет капитал и поддерживает цифровые расчеты.",
+          "a4": "Платформа ведет раздельный учет по категориям средств и расчетных записей в соответствии с условиями бизнеса. Назначение, доступность и ограничения использования средств определяются применимыми соглашениями и правилами платформы.",
+          "a5": "Для институционального партнерства, сотрудничества по капиталу или запроса whitepaper используйте страницу контактов или официальный почтовый ящик, указанный на этом сайте.",
+          "kicker": "FAQ",
+          "q1": "Что такое Bridyra?",
+          "q2": "Как работает Bridyra?",
+          "q3": "Кто формирует долговые заказы?",
+          "q4": "Как учитываются средства?",
+          "q5": "Как связаться с Bridyra?",
+          "title": "Часто задаваемые вопросы"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD",
+          "copyright": "© 2026 Bridyra Pty Ltd. Все права защищены.",
+          "disclaimer": "Содержимое этого сайта предназначено исключительно для представления Bridyra и связанной информации. Оно не является инвестиционной, финансовой или транзакционной рекомендацией, гарантией доходности либо обещанием делового результата. Конкретные условия бизнеса, права, обязанности и связанные риски определяются применимыми соглашениями и официальными документами о раскрытии информации.",
+          "disclaimerTitle": "ОТКАЗ ОТ ОТВЕТСТВЕННОСТИ",
+          "iosDownload": "Скачать для iOS",
+          "registration": "ACN 701 263 907 · Зарегистрировано в Виктории, Австралия"
+        },
+        "hero": {
+          "accent": "с капиталом",
+          "architecture": "Архитектура системы",
+          "cardLabel": "Кредитные кейсы от учреждений",
+          "description": "Деятельность Bridyra основана на подходящих кредитных кейсах, подтвержденных партнерскими учреждениями и соответствующих критериям допуска платформы. Платформа обеспечивает проверку и стандартизацию кейсов, оценку рисков, интеллектуальный подбор финансирования и цифровые расчеты, способствуя упорядоченной координации краткосрочной ликвидности и долгосрочного капитала требований на разных этапах бизнеса.",
+          "eyebrow": "Кредитные кейсы от учреждений · Интеллектуальный подбор ликвидности · Расчеты в USDT / USDC",
+          "model": "Модель под руководством организаций",
+          "networkKicker": "СЕТЬ BRIDYRA",
+          "networkTitle": "Сеть институционального кредитного сотрудничества",
+          "primary": "Изучите платформу",
+          "role1Desc": "Получают соответствующие услуги через партнерские учреждения и исполняют долговые обязательства согласно применимым соглашениям.",
+          "role1Title": "Заемщики",
+          "role2Desc": "Отвечают за привлечение клиентов, сбор документов, предварительную проверку и подачу подходящих кредитных кейсов.",
+          "role2Title": "Сотрудничающие агентства",
+          "role3Desc": "Проверяет и стандартизирует заказы, оценивает риски, интеллектуально сопоставляет капитал и поддерживает цифровые расчеты в соответствии с соглашениями о сотрудничестве.",
+          "role3Title": "Bridyra",
+          "role4Desc": "Предоставляют краткосрочную ликвидность или участвуют в структурах долгосрочного капитала требований в зависимости от этапа бизнеса и применимых соглашений.",
+          "role4Title": "Поставщик финансирования",
+          "secondary": "Институциональные партнерства",
+          "synergyDesc": "Каждый участник обрабатывает кейсы, координирует финансирование и ведет последующее управление подходящими кредитными кейсами в соответствии с применимыми соглашениями и распределением обязанностей.",
+          "synergyTitle": "Сотрудничество четырех сторон · на основе фактических заказов",
+          "title": "Связываем кредитные возможности от учреждений"
+        },
+        "how": {
+          "description": "Семиэтапный операционный цикл, который четко отделяет краткосрочный расчет ликвидности от долгосрочного управления дебиторской задолженностью.",
+          "kicker": "02/КАК ЭТО РАБОТАЕТ",
+          "step1Desc": "Партнерские учреждения привлекают клиентов, проводят предварительную проверку, получают необходимые полномочия и подают долговые заказы, соответствующие применимым стандартам.",
+          "step1Title": "Подача институциональных кредитных кейсов",
+          "step2Desc": "Bridyra проверяет подлинность долга, идентификационные данные, платежеспособность и полноту заказа.",
+          "step2Title": "Проверка кредитной информации",
+          "step3Desc": "Заказы сопоставляются с источниками финансирования по сумме, уровню риска, сроку, стоимости и доступной емкости.",
+          "step3Title": "Интеллектуальный подбор финансирования",
+          "step4Desc": "В рамках применимого соглашения сопоставленные средства используются для погашения существующих остатков по кредитным картам или завершения соответствующего долгового соглашения.",
+          "step4Title": "Обработка существующего долга",
+          "step5Desc": "На основании формального соглашения создается новая долгосрочная дебиторская задолженность с четко определенными суммой основного долга, сроком и текущими обязательствами по погашению.",
+          "step5Title": "Формирование долгосрочной дебиторской задолженности",
+          "step6Desc": "После завершения заказа и выполнения согласованных условий краткосрочное финансирование ликвидности рассчитывается.",
+          "step6Title": "Расчет краткосрочной ликвидности",
+          "step7Desc": "Партнерские учреждения и Bridyra на постоянной основе управляют исполнением долгосрочной дебиторской задолженности, состоянием счетов и связанными рисками в соответствии со своими обязанностями.",
+          "step7Title": "Текущее управление дебиторской задолженностью",
+          "title": "От приема институциональных заказов к долгосрочному управлению дебиторской задолженностью"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "Австралийский номер компании (ACN)",
+          "certificate": "Посмотреть официальные регистрационные записи",
+          "date": "11 августа 2026 г.",
+          "dateLabel": "ДАТА РЕГИСТРАЦИИ",
+          "entity": "BRIDYRA PTY LTD",
+          "entityLabel": "ЮРИДИЧЕСКОЕ ЛИЦО",
+          "jurisdiction": "Виктория",
+          "jurisdictionLabel": "Зарегистрирована в",
+          "msbRegistrationLabel": "Регистрационный номер",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "Найти в реестре FinCEN",
+          "msbTitle": "Регистрация MSB в FinCEN США",
+          "view": "Открыть в полном размере"
+        },
+        "market": {
+          "description": "Bridyra находится на пересечении финтеха, управления задолженностью по кредитным картам, private credit и цифрового Web3-расчета и использует институциональные каналы заказов, чтобы создать более стандартизированную точку входа для долговых активов.",
+          "kicker": "07 / РЫНОЧНАЯ ВОЗМОЖНОСТЬ",
+          "metric1": "Глобальная задолженность по кредитным картам",
+          "metric2": "Исторический показатель риска просрочки по кредитным картам",
+          "metric3": "Средние APR в крупных экономиках",
+          "reference2025": "ОБЗОР РЫНКА 2025 ГОДА",
+          "title": "Изменения на рынке задолженности по кредитным картам подчеркивают потребность в институциональной финансовой инфраструктуре",
+          "whitepaperReference": "СПРАВОЧНИК ПО РЫНКУ"
+        },
+        "member": {
+          "description": "Семиуровневая система членства используется для отражения реального участия в заказах, стабильности счета, соответствия требованиям и всеобъемлющих полномочий поставщика услуг, предоставляющего финансирование. В настоящее время Bridyra не выпускает собственные криптовалюты."
+        },
+        "metrics": {
+          "description": "От кредитных кейсов, поступающих от учреждений, до расчетов по цифровым активам Bridyra связывает институциональные кредитные операции с ресурсами капитала посредством структурированного сотрудничества, интеллектуального подбора финансирования и технологий цифровых расчетов. Эти данные показывают масштаб, охват и технические показатели соответствующей деловой сети.",
+          "footnote": "Данные по состоянию на 1 сентября 2026 года. Применимые методики подсчета и источники данных следует подтверждать по соответствующим деловым записям, данным сети сотрудничества и результатам технического мониторинга. Стоимость потенциальных долговых заказов не равна стоимости фактически завершенных заказов, а число счетов и кошельков может не соответствовать числу уникальных пользователей. Технические показатели раскрываются в соответствии с применимыми периодами мониторинга и методами измерения.",
+          "kicker": "КРАТКИЙ ОБЗОР СЕТИ",
+          "primary1Title": "Совокупная стоимость потенциальных долговых заказов",
+          "primary2Title": "Совокупный объем расчетов в цифровых активах",
+          "primary3Title": "Подключенные счета и кошельки",
+          "primary4Title": "Регионы деятельности и партнерства",
+          "primary5Title": "Институциональные партнеры и партнеры экосистемы",
+          "stat1Title": "Круглосуточная поддержка цифровых расчетов",
+          "stat2Title": "Поддержка расчетов в USDT / USDC",
+          "stat3Title": "Показатели оценки рисков",
+          "stat4Title": "Время отклика интеллектуального сопоставления",
+          "stat4Value": "< 3 с",
+          "stat5Title": "Доступность платформы",
+          "stat6Meta": "От классики к легенде",
+          "stat6Title": "Уровень роста участников",
+          "title": "Институциональная кредитная сеть Bridyra в цифрах"
+        },
+        "nav": {
+          "about": "Узнайте о Bridyra",
+          "capital": "Структура капитала",
+          "capitalMode": "Партнерства с капиталом",
+          "compliance": "Соответствие нормативным требованиям и контроль рисков",
+          "faq": "Часто задаваемые вопросы",
+          "how": "Операционный механизм",
+          "metrics": "сетевые данные",
+          "platform": "платформ",
+          "roadmap": "Дорожная карта",
+          "security": "Технологии и безопасность"
+        },
+        "news": {
+          "all": "Все",
+          "backToList": "Назад к новостям и обновлениям",
+          "categories": "Категории",
+          "category": {
+            "announcements": "Объявления",
+            "company-news": "Новости компании",
+            "industry": "Отраслевые материалы",
+            "product": "Обновления продукта"
+          },
+          "copyLink": "Копировать ссылку",
+          "description": "Официальные новости компании, объявления платформы, обновления продуктов и отраслевые материалы Bridyra.",
+          "empty": "В этой категории пока нет статей.",
+          "heat": "Уровень рекомендации",
+          "homeKicker": "ИЗ РЕДАКЦИИ",
+          "homeTitle": "Последние официальные обновления",
+          "homeViewAll": "Смотреть все новости",
+          "kicker": "Новости и обновления",
+          "notFound": "Эта статья недоступна.",
+          "readMore": "Читать далее",
+          "related": "Похожие статьи",
+          "title": "Новости и обновления",
+          "viewAll": "Смотреть все",
+          "views": "Просмотры"
+        },
+        "platform": {
+          "boundary": "Граница бизнеса",
+          "boundaryDesc": "Партнерские учреждения отвечают за взаимодействие с долговыми клиентами, сбор документов, предварительную проверку, подачу подходящих кредитных кейсов и последующее обслуживание клиентов. В соответствии с применимыми соглашениями о сотрудничестве Bridyra проверяет и стандартизирует подходящие кредитные кейсы, отвечающие критериям допуска платформы, оценивает риски, сопоставляет капитал и поддерживает цифровые расчеты.",
+          "card1": "Кредитные кейсы от учреждений",
+          "card2": "Проверка кредитной информации",
+          "card3": "Многоуровневые партнерства с капиталом",
+          "card4": "Цифровое урегулирование Web3",
+          "description": "Bridyra работает на основе подходящих кредитных кейсов, поданных партнерскими учреждениями и соответствующих критериям допуска платформы. Платформа проверяет и стандартизирует кейсы, оценивает риски, интеллектуально подбирает финансирование и поддерживает цифровые расчеты.",
+          "kicker": "01/ПЛАТФОРМА",
+          "model": "Модель под руководством организаций",
+          "title": "Кредитные кейсы от учреждений как точка входа, соединяющая технологии, ликвидность и долгосрочный капитал"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "Сфера применения и согласие"
+            }
+          },
+          "title": "ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ BRIDYRA"
+        },
+        "roadmap": {
+          "kicker": "09 / ДОРОЖНАЯ КАРТА",
+          "phase1": "Этап НИОКР",
+          "phase1Desc": "Архитектура платформы, алгоритмы оценки рисков и кредитного скоринга, исследования в нескольких юрисдикциях и техническая разработка.",
+          "phase2": "Предзапусковый этап",
+          "phase2Desc": "Бета-тестирование, аудиты безопасности, проверка риск-контроля, оптимизация UI/UX и развитие возможностей KYC/AML и институционального онбординга.",
+          "phase3": "Этап выхода на рынок",
+          "phase3Desc": "Создание юридического лица; глобальный запуск платформы; подключение кредитных кейсов от учреждений; развертывание для нескольких валют, регионов и мобильных устройств.",
+          "phase4": "Фаза расширения",
+          "phase4Desc": "Обновить ИИ-модель рисков, углубить институциональные партнерства, выстроить каналы долгосрочного капитала и изучить дополнительные долговые сценарии.",
+          "phase5": "Глобальный масштаб",
+          "phase5Desc": "Построить мультирегиональную институциональную сеть заказов и рамку долгосрочного капитала; развивать warehouse facilities, forward-flow-соглашения и институциональную покупку дебиторской задолженности.",
+          "title": "От ключевой разработки к глобальной сети управления задолженностью"
+        },
+        "search": {
+          "empty": "На этой странице нет совпадений",
+          "label": "Поиск по содержимому страницы",
+          "placeholder": "Поиск по странице"
+        },
+        "security": {
+          "card1": "Прием и стандартизация институциональных заказов",
+          "card2": "Интеллектуальный движок сопоставления",
+          "card3": "Система оценки рисков",
+          "card4": "Отслеживание расчетов в сети",
+          "card5": "Многоуровневая защита",
+          "card6": "Безопасная облачная инфраструктура",
+          "description": "Bridyra использует гибридную технологическую архитектуру, объединяющую интеллектуальное сопоставление, оценку рисков, цифровой расчет и безопасность счетов, и постоянно усиливает возможности безопасности и комплаенса.",
+          "kicker": "05/ТЕХНОЛОГИИ И БЕЗОПАСНОСТЬ",
+          "title": "Больше прозрачности и контроля для каждого цифрового расчета"
+        },
+        "team": {
+          "card1": "Финтех и управление задолженностью",
+          "card1Meta": "Финансовые технологии и долговые операции",
+          "card2": "Блокчейн и распределенные системы",
+          "card2Meta": "Блокчейн и распределенные системы",
+          "card3": "Управление рисками и кредитный скоринг",
+          "card3Meta": "Оценка рисков и кредитоспособности",
+          "card4": "Капитал и институциональные партнерства",
+          "card4Meta": "Рынки капитала и институциональная структура",
+          "card5": "Соответствие международным финансовым требованиям",
+          "card5Meta": "Соответствие международным стандартам",
+          "card6": "Продукт и пользовательский опыт",
+          "card6Meta": "Стратегия продукта и UX",
+          "description": "Bridyra создается междисциплинарной командой; консультативная экспертиза охватывает банки, финтех, кредитные активы, рынки капитала и трансграничное финансовое регулирование.",
+          "kicker": "08 / КОМАНДА И СОВЕТНИКИ",
+          "title": "Экспертиза в финансах, рисках, капитале и технологиях"
+        },
+        "terms": {
+          "title": "УСЛОВИЯ ОБСЛУЖИВАНИЯ BRIDYRA"
+        }
+      }
+    }
+  },
+  "zh-CN": {
+    "languageName": "中文简体",
+    "messages": {
+      "official": {
+        "business": {
+          "description": "不同业务环节依据相应协议与适用规则进行费用核算和分配。相关费用、收益及风险取决于具体业务安排，平台不承诺固定收益或利润。详细说明请参阅《Bridyra 白皮书》。",
+          "kicker": "04 / BUSINESS MODEL",
+          "link": "查阅《Bridyra 白皮书》商业模型详章",
+          "title": "分层核算 · 透明分配"
+        },
+        "capital": {
+          "description": "Bridyra 通过两层资本结构区分订单即时流动性与长期债权期限，使不同资本在更清晰的角色和账务边界下协同。",
+          "kicker": "03 / CAPITAL ARCHITECTURE",
+          "longDesc": "平台长期资本、银行及机构融资、私募信贷与机构债权购买",
+          "longLabel": "LONG-TERM",
+          "longTitle": "长期债权资本",
+          "principle": "资金管理原则",
+          "principleDesc": "平台按照相关业务安排，对不同性质的资金及其结算记录进行分类核算与管理。具体资金用途、可用状态和限制条件以适用协议及平台规则为准。",
+          "shortDesc": "平台自有资本、融资资金及部分机构流动性资金",
+          "shortLabel": "SHORT-TERM",
+          "shortTitle": "短期订单流动性",
+          "title": "短期完成订单，长期承接债权。"
+        },
+        "compliance": {
+          "card1": "企业注册",
+          "card2": "机构准入与 KYB",
+          "card3": "订单复核",
+          "card4": "KYC / AML",
+          "card5": "安全与数据合规",
+          "description": "Bridyra 围绕合作机构准入、订单信息与必要授权核验、客户身份识别、反洗钱措施及数据保护，持续开展合规审查与风险管理。",
+          "kicker": "06 / COMPLIANCE & RISK",
+          "status1": "已完成",
+          "status2": "持续实施",
+          "status3": "持续实施",
+          "status4": "持续实施",
+          "status5": "持续完善",
+          "title": "从机构准入到订单复核，实施多层风险管理。"
+        },
+        "contact": {
+          "businessModelDescription": "了解 Bridyra 如何连接机构债务订单、智能匹配技术与全球流动性。"
+        },
+        "cta": {
+          "contact": "联系团队",
+          "description": "如需了解机构订单合作、资金协作或平台业务资料，欢迎通过 Bridyra 官方渠道联系我们。",
+          "kicker": "BRIDYRA / 2026",
+          "title": "探索机构信用与资金协作的更多可能",
+          "whitepaper": "了解平台模式"
+        },
+        "experiences": {
+          "description": "来自已注册 Bridyra 会员、并经公开授权后展示的体验与反馈。本板块不是官方评价榜，也不应理解为已认证收益案例。",
+          "heat": "推荐热度",
+          "homeKicker": "会员体验",
+          "homeTitle": "来自注册会员的真实体验",
+          "homeViewAll": "查看全部体验"
+        },
+        "faq": {
+          "a1": "Bridyra 的业务以经合作机构确认并符合平台准入标准的实际债务订单为基础。平台提供订单复核与标准化、风险评估、智能资金匹配及数字结算支持，促进短期流动性资金与长期债权资本在不同业务阶段的有序衔接。",
+          "a2": "七个阶段形成完整业务闭环，并清晰区分短期流动性结算与长期债权管理，覆盖从机构订单接入到持续债权管理。",
+          "a3": "合作机构负责债务客户的触达、资料收集、初步审核、实际债务订单提交及后续客户服务；Bridyra 依据相关合作协议，对符合平台准入标准的实际债务订单开展复核、标准化、风险评估及资金匹配，并提供数字结算支持。",
+          "a4": "平台按照相关业务安排，对不同性质的资金及其结算记录进行分类核算与管理。具体资金用途、可用状态和限制条件以适用协议及平台规则为准。",
+          "a5": "如需了解机构订单合作、资金协作或平台业务资料，欢迎通过本站联系页或网站公示的官方邮箱与团队联系。",
+          "kicker": "常见问题",
+          "q1": "Bridyra 是什么？",
+          "q2": "Bridyra 如何运作？",
+          "q3": "债务订单由谁接入？",
+          "q4": "资金如何核算？",
+          "q5": "如何联系 Bridyra？",
+          "title": "常见问题"
+        },
+        "footer": {
+          "androidDownload": "Android / Google Play",
+          "company": "BRIDYRA PTY LTD",
+          "copyright": "© 2026 Bridyra Pty Ltd. All rights reserved.",
+          "disclaimer": "本网站内容仅用于介绍 Bridyra 的业务及相关信息，不构成投资、融资或交易建议，亦不构成任何收益保证或业务结果承诺。具体业务安排、权利义务及相关风险以适用协议和正式披露文件为准。",
+          "disclaimerTitle": "免责声明",
+          "iosDownload": "iOS 下载",
+          "registration": "ACN 701 263 907 · Registered in Victoria, Australia"
+        },
+        "hero": {
+          "accent": "信贷机会与资本",
+          "architecture": "系统架构",
+          "cardLabel": "机构提供的信贷案例",
+          "description": "Bridyra 的业务以经合作机构确认并符合平台准入标准的实际债务订单为基础。平台提供订单复核与标准化、风险评估、智能资金匹配及数字结算支持，促进短期流动性资金与长期债权资本在不同业务阶段的有序衔接。",
+          "eyebrow": "机构债务订单 · 智能资金匹配 · 数字结算",
+          "model": "机构主导模式",
+          "networkKicker": "BRIDYRA NETWORK",
+          "networkTitle": "机构信用协作网络",
+          "primary": "探索平台",
+          "role1Desc": "通过合作机构获得相关服务，并按照适用协议履行相应债务义务。",
+          "role1Title": "债务客户",
+          "role2Desc": "负责客户触达、资料收集、初步审核及实际债务订单提交。",
+          "role2Title": "机构合作伙伴",
+          "role3Desc": "依据合作协议开展订单复核、标准化、风险评估及智能资金匹配，并提供数字结算支持。",
+          "role3Title": "Bridyra",
+          "role4Desc": "根据业务阶段及相关协议，提供短期流动性资金或参与长期债权资本安排。",
+          "role4Title": "资金参与方",
+          "secondary": "机构合作",
+          "synergyDesc": "各参与方围绕实际债务订单，依据相关协议及职责分工开展订单处理、资金协作与后续管理。",
+          "synergyTitle": "机构协作 · 实际订单驱动",
+          "title": "连接机构提供的"
+        },
+        "how": {
+          "description": "七个阶段形成完整业务闭环，并清晰区分短期流动性结算与长期债权管理。",
+          "kicker": "02 / HOW IT WORKS",
+          "step1Desc": "合作机构负责客户触达、资料收集、初步审核及必要授权，并按约定向平台提交符合准入标准的债务订单。",
+          "step1Title": "机构提交订单",
+          "step2Desc": "Bridyra 按照合作约定，对订单资料、必要授权、相关风险要素及信息完整性开展复核与标准化处理。",
+          "step2Title": "复核与标准化",
+          "step3Desc": "结合订单金额、风险类别、资金期限及适用业务条件，匹配符合要求的资金来源。",
+          "step3Title": "智能资金匹配",
+          "step4Desc": "根据相关协议及必要授权，由约定的责任主体执行原信用卡账单处理或相应债务安排。",
+          "step4Title": "原债务安排与执行",
+          "step5Desc": "根据适用的正式协议明确后续债权关系、期限及持续履约义务，相关债权进入约定的长期管理安排。",
+          "step5Title": "形成长期债权",
+          "step6Desc": "订单完成并满足约定条件后，短期流动性资金按照约定完成结算。",
+          "step6Title": "短期资金退出",
+          "step7Desc": "合作机构与 Bridyra 按照约定职责，持续跟进长期债权的履约情况、账户状态及相关风险。",
+          "step7Title": "持续债权管理",
+          "title": "从机构订单接入，到长期债权管理。"
+        },
+        "legal": {
+          "acn": "701 263 907",
+          "acnLabel": "澳大利亚公司编号（ACN）",
+          "certificate": "查看官方登记记录",
+          "date": "11 Aug 2026",
+          "dateLabel": "注册日期",
+          "entity": "BRIDYRA PTY LTD",
+          "entityLabel": "公司主体",
+          "jurisdiction": "澳大利亚维多利亚州",
+          "jurisdictionLabel": "注册地",
+          "msbRegistrationLabel": "登记编号",
+          "msbRegistrationNumber": "31000340602259",
+          "msbRegistryLink": "查看 FinCEN 登记信息",
+          "msbTitle": "美国 FinCEN MSB 登记",
+          "view": "查看大图"
+        },
+        "market": {
+          "description": "Bridyra 位于金融科技、信用卡债务管理、私募信贷与 Web3 数字结算的交汇点，并以机构订单渠道建立更标准化的资产入口。",
+          "kicker": "07 / MARKET OPPORTUNITY",
+          "metric1": "全球信用卡债务总额",
+          "metric2": "信用卡逾期风险历史指标",
+          "metric3": "主要经济体平均 APR",
+          "reference2025": "2025 MARKET REFERENCE",
+          "title": "信用卡债务市场变化，凸显机构金融基础设施需求。",
+          "whitepaperReference": "WHITEPAPER MARKET REFERENCE"
+        },
+        "member": {
+          "description": "七级会员体系用于反映资金提供方的真实订单参与、账户稳定性、合规表现与综合服务权限。Bridyra 目前不发行原生加密货币。"
+        },
+        "metrics": {
+          "description": "从机构债务订单到数字资产结算，Bridyra 通过结构化的业务协作、智能资金匹配及数字结算技术，连接机构信用业务与资金资源。以下数据展示相关业务网络的规模、覆盖范围与技术运行表现。",
+          "footnote": "以上数据截至2026年9月1日，具体统计口径及数据来源应依据相关业务记录、合作网络数据及技术监测结果确认。债务订单机会金额不等同于实际完成的订单金额，账户及钱包数量不一定代表独立用户人数。技术指标按照相应监测周期及测量方法披露。",
+          "kicker": "NETWORK AT A GLANCE",
+          "primary1Title": "累计债务订单机会金额",
+          "primary2Title": "累计数字资产结算金额",
+          "primary3Title": "累计连接账户及钱包",
+          "primary4Title": "业务及合作覆盖地区",
+          "primary5Title": "机构与生态合作伙伴",
+          "stat1Title": "全天候数字结算支持",
+          "stat2Title": "支持 USDT / USDC 结算",
+          "stat3Title": "风险评估指标",
+          "stat4Title": "智能匹配响应时间",
+          "stat4Value": "< 3 秒",
+          "stat5Title": "平台运行可用率",
+          "stat6Meta": "Classic to Legend",
+          "stat6Title": "会员成长等级",
+          "title": "以数据呈现 Bridyra 的机构信用网络"
+        },
+        "nav": {
+          "about": "了解 Bridyra",
+          "business": "业务模式",
+          "capital": "资本结构",
+          "capitalMode": "资金协作模式",
+          "companyInfo": "企业信息",
+          "compliance": "合规与风控",
+          "complianceRisk": "合规与风险",
+          "contact": "联系我们",
+          "experiencesFeedback": "用户体验与反馈",
+          "faq": "常见问题",
+          "how": "运作机制",
+          "metrics": "网络数据",
+          "network": "平台网络",
+          "newsUpdates": "新闻与动态",
+          "participants": "业务参与方",
+          "platform": "平台",
+          "platformOverview": "平台概览",
+          "roadmap": "路线图",
+          "security": "技术与安全",
+          "settlement": "数字结算",
+          "support": "支持",
+          "techCompliance": "技术与合规",
+          "updates": "动态与反馈"
+        },
+        "news": {
+          "all": "全部",
+          "backToList": "返回新闻与动态",
+          "categories": "分类",
+          "category": {
+            "announcements": "平台公告",
+            "company-news": "公司动态",
+            "industry": "行业观点",
+            "product": "产品更新"
+          },
+          "copyLink": "复制链接",
+          "description": "发布 Bridyra 官方公司动态、平台公告、产品更新与行业观点。",
+          "empty": "该分类暂无内容。",
+          "heat": "推荐热度",
+          "homeKicker": "官方动态",
+          "homeTitle": "最新官方更新",
+          "homeViewAll": "查看全部新闻",
+          "kicker": "新闻与动态",
+          "notFound": "该文章暂不可用。",
+          "readMore": "查看详情",
+          "related": "相关文章",
+          "title": "新闻与动态",
+          "viewAll": "查看全部",
+          "views": "浏览"
+        },
+        "platform": {
+          "boundary": "Business Boundary",
+          "boundaryDesc": "合作机构负责债务客户的触达、资料收集、初步审核、实际债务订单提交及后续客户服务；Bridyra 依据相关合作协议，对符合平台准入标准的实际债务订单开展复核、标准化、风险评估及资金匹配，并提供数字结算支持。",
+          "card1": "机构提供的信贷案例",
+          "card2": "订单核验与标准化",
+          "card3": "分层资金协作",
+          "card4": "数字结算",
+          "description": "Bridyra 以合作机构提交并符合平台准入标准的实际债务订单为基础，开展订单复核与标准化、风险评估及智能资金匹配，并提供数字结算支持。",
+          "kicker": "01 / PLATFORM",
+          "model": "机构主导模式",
+          "title": "以机构提供的信贷案例为入口，连接技术、流动性与长期资本"
+        },
+        "privacy": {
+          "sections": {
+            "scope": {
+              "content": "...",
+              "title": "适用范围与接受"
+            }
+          },
+          "title": "BRIDYRA 隐私政策"
+        },
+        "roadmap": {
+          "kicker": "09 / ROADMAP",
+          "phase1": "研发阶段",
+          "phase1Desc": "核心平台架构、风险评估与信用评分算法、多司法管辖区研究及技术开发。",
+          "phase2": "预上线阶段",
+          "phase2Desc": "Beta 测试、安全审计、风控验证、UI / UX 优化、KYC / AML 与机构接入建设。",
+          "phase3": "市场启动阶段",
+          "phase3Desc": "法律实体成立；全球平台发布；机构债务订单接入；多币种、多区域及移动端部署。",
+          "phase4": "扩展阶段",
+          "phase4Desc": "升级 AI 风险模型，深化机构合作，建设长期资本渠道并探索更多债务场景。",
+          "phase5": "全球规模化",
+          "phase5Desc": "建设多区域机构订单网络与长期资本体系，推进 Warehouse Facility、Forward Flow 及机构债权购买。",
+          "title": "从核心研发，走向全球债务管理网络。"
+        },
+        "search": {
+          "empty": "本页没有匹配内容",
+          "label": "搜索页面内容",
+          "placeholder": "搜索本页内容"
+        },
+        "security": {
+          "card1": "机构订单接入与标准化",
+          "card2": "智能匹配引擎",
+          "card3": "风险评估体系",
+          "card4": "链上结算追踪",
+          "card5": "多层安全防护",
+          "card6": "安全云基础设施",
+          "description": "Bridyra 采用混合技术架构，整合智能匹配、风险评估、数字结算与账户安全，并持续完善安全与合规能力。",
+          "kicker": "05 / TECHNOLOGY & SECURITY",
+          "title": "让每一笔数字结算更可见、更可控。"
+        },
+        "team": {
+          "card1": "金融科技与债务管理",
+          "card1Meta": "Fintech & Debt Operations",
+          "card2": "区块链与分布式系统",
+          "card2Meta": "Blockchain & Distributed Systems",
+          "card3": "风险管理与信用评分",
+          "card3Meta": "Risk & Credit Scoring",
+          "card4": "资本与机构合作",
+          "card4Meta": "Capital Markets & Institutional",
+          "card5": "国际金融合规",
+          "card5Meta": "International Compliance",
+          "card6": "产品与用户体验",
+          "card6Meta": "Product & UX Strategy",
+          "description": "Bridyra 由跨学科团队打造，顾问方向覆盖银行、金融科技、信用资产、资本市场及跨境金融监管法律。",
+          "kicker": "08 / TEAM & ADVISORS",
+          "title": "跨越金融、风险、资本与技术的专业能力。"
+        },
+        "terms": {
+          "title": "BRIDYRA 服务条款"
+        }
+      }
+    }
+  }
+}
