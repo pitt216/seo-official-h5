@@ -21,6 +21,8 @@ Excluded or disabled:
 The disabled integrations return empty data or no-op results. They are outside the SEO review scope.
 Use `.env.example` only for public site metadata values. Never add credentials or private endpoints.
 
+The generated `robots.txt` explicitly allows PerplexityBot, GPTBot and ClaudeBot, followed by a wildcard rule that allows other public crawlers. The SEO checker verifies the complete generated file. CDN bot controls or response transformations can still block a crawler or alter the online file, so verify the production response separately.
+
 Useful commands:
 
 ```bash

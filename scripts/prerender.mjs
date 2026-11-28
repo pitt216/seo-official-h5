@@ -32,7 +32,7 @@ for (const path of [...paths, ...errorPaths]) {
 }
 
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((path) => `  <url><loc>${siteOrigin}${path}</loc></url>`).join('\n')}\n</urlset>\n`)
-await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`)
+await writeFile('dist/robots.txt', `User-agent: PerplexityBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`)
 await writeFile('dist/500.html', '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Service Unavailable | Bridyra</title></head><body><main><h1>Service temporarily unavailable</h1><p>Please try again later.</p><a href="/">Bridyra</a></main></body></html>')
 await writeFile('dist/published-paths.json', `${JSON.stringify(paths, null, 2)}\n`)
 console.log(`Prerendered ${paths.length} indexable pages, error pages, robots.txt and sitemap.xml.`)

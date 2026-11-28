@@ -139,5 +139,6 @@ for (const path of detailPaths) {
 const sitemap = await readFile('dist/sitemap.xml', 'utf8')
 for (const path of publishedPaths) assert.ok(sitemap.includes(`<loc>${siteOrigin}${path}</loc>`), `${path}: sitemap entry`)
 assert.ok(!sitemap.includes('404') && !sitemap.includes('privacy-policy'))
-assert.ok((await readFile('dist/robots.txt', 'utf8')).includes(`Sitemap: ${siteOrigin}/sitemap.xml`))
-console.log(`SEO checks passed for ${paths.length} base pages and ${detailPaths.length} static news pages: metadata, language links, schema, assets, anchors, sitemap and noindex error page.`)
+const expectedRobots = `User-agent: PerplexityBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`
+assert.equal(await readFile('dist/robots.txt', 'utf8'), expectedRobots, 'robots.txt crawler policy')
+console.log(`SEO checks passed for ${paths.length} base pages and ${detailPaths.length} static news pages: metadata, language links, schema, assets, anchors, sitemap, robots.txt and noindex error page.`)
