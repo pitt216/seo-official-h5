@@ -4,6 +4,7 @@ import { resolve } from 'node:path'
 import { parse, parseFragment } from 'parse5'
 import { loadNews } from '../src/data/news.js'
 import { localePrefixes, locales, newsDetailPath, pageContext, pageKeys, pagePath, publishedPaths, siteOrigin, withUiLocale } from '../src/seo/site.js'
+import { lastModified, llmsTxt, robotsTxt } from '../src/seo/crawl-files.js'
 
 function elements(node, predicate) {
   return [...(predicate(node) ? [node] : []), ...(node.childNodes || []).flatMap((child) => elements(child, predicate))]
@@ -139,6 +140,14 @@ for (const path of detailPaths) {
 const sitemap = await readFile('dist/sitemap.xml', 'utf8')
 for (const path of publishedPaths) assert.ok(sitemap.includes(`<loc>${siteOrigin}${path}</loc>`), `${path}: sitemap entry`)
 assert.ok(!sitemap.includes('404') && !sitemap.includes('privacy-policy'))
-const expectedRobots = `User-agent: PerplexityBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`
-assert.equal(await readFile('dist/robots.txt', 'utf8'), expectedRobots, 'robots.txt crawler policy')
-console.log(`SEO checks passed for ${paths.length} base pages and ${detailPaths.length} static news pages: metadata, language links, schema, assets, anchors, sitemap, robots.txt and noindex error page.`)
+for (const path of publishedPaths) {
+  const lastmod = lastModified(path)
+  if (lastmod) assert.ok(sitemap.includes(`<loc>${siteOrigin}${path}</loc><lastmod>${lastmod}</lastmod>`), `${path}: sitemap lastmod`)
+}
+const robots = await readFile('dist/robots.txt', 'utf8')
+assert.equal(robots, robotsTxt(), 'robots.txt crawler policy')
+assert.ok(!/^Disallow:\s*\/\s*$/m.test(robots), 'robots.txt must not block the whole site')
+const llms = await readFile('dist/llms.txt', 'utf8')
+assert.equal(llms, llmsTxt(), 'llms.txt content')
+assert.ok(llms.startsWith('# Bridyra\n\n> '), 'llms.txt title and summary')
+console.log(`SEO checks passed for ${paths.length} base pages and ${detailPaths.length} static news pages: metadata, language links, schema, assets, anchors, sitemap, robots.txt, llms.txt and noindex error page.`)
