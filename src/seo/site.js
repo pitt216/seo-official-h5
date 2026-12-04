@@ -36,7 +36,13 @@ const notFoundLabels = {
   'ru-RU': 'Страница не найдена',
   'zh-CN': '页面不存在',
 }
-const organizationSameAs = []
+const organizationSameAs = [
+  'https://x.com/Bridyra',
+  'https://www.youtube.com/@Bridyra',
+  'https://www.tiktok.com/@bridyra',
+  'https://www.instagram.com/bridyra',
+  'https://t.me/Bridyra',
+]
 
 export function pagePath(page = 'home', locale = 'en-US') {
   const segment = localePrefixes[locale] || ''
@@ -168,8 +174,10 @@ export function structuredData(page, locale, logo, options = {}) {
     url: siteOrigin,
     logo,
     email: 'business@bridyra.com',
+    foundingDate: '2026-08-11',
     identifier: { '@type': 'PropertyValue', propertyID: 'ACN', value: '701 263 907' },
-    address: { '@type': 'PostalAddress', addressRegion: 'Victoria', addressCountry: 'AU' },
+    address: { '@type': 'PostalAddress', streetAddress: '120 Collins St', addressLocality: 'Melbourne', addressRegion: 'VIC', postalCode: '3000', addressCountry: 'AU' },
+    contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'business@bridyra.com', url: `${siteOrigin}${pagePath('contact', 'en-US')}` },
   }
   if (organizationSameAs.length) organization.sameAs = organizationSameAs
   const graph = [organization, { '@type': 'WebSite', '@id': `${siteOrigin}/#website`, url: siteOrigin, name: 'Bridyra', publisher: { '@id': organization['@id'] }, inLanguage: locales }]
