@@ -175,7 +175,10 @@ export function structuredData(page, locale, logo, options = {}) {
     logo,
     email: 'business@bridyra.com',
     foundingDate: '2026-08-11',
-    identifier: { '@type': 'PropertyValue', propertyID: 'ACN', value: '701 263 907' },
+    identifier: [
+      { '@type': 'PropertyValue', propertyID: 'ACN', value: '701 263 907' },
+      { '@type': 'PropertyValue', propertyID: 'FinCEN Money Services Business (MSB) registration number', value: '31000340602259' },
+    ],
     address: { '@type': 'PostalAddress', streetAddress: '120 Collins St', addressLocality: 'Melbourne', addressRegion: 'VIC', postalCode: '3000', addressCountry: 'AU' },
     contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'business@bridyra.com', url: `${siteOrigin}${pagePath('contact', 'en-US')}` },
   }
@@ -189,6 +192,18 @@ export function structuredData(page, locale, logo, options = {}) {
       url: data.canonical,
       inLanguage: locale,
       mainEntity: faqItems(locale).map((item) => ({ '@type': 'Question', name: item.name, acceptedAnswer: { '@type': 'Answer', text: item.text } })),
+    })
+  }
+  if (page === 'home') {
+    const platform = (officialMessages[locale] || officialMessages['en-US']).official.platform
+    graph.push({
+      '@type': 'Service',
+      '@id': `${data.canonical}#service`,
+      name: platform.title,
+      description: platform.description,
+      url: data.canonical,
+      inLanguage: locale,
+      provider: { '@id': organization['@id'] },
     })
   }
   if (page === 'news-detail' && data.article) {

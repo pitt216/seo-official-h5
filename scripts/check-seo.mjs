@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 import { parse, parseFragment } from 'parse5'
 import { loadNews } from '../src/data/news.js'
 import { localePrefixes, locales, newsDetailPath, pageContext, pageKeys, pagePath, publishedPaths, siteOrigin, withUiLocale } from '../src/seo/site.js'
-import { lastModified, llmsTxt, robotsTxt } from '../src/seo/crawl-files.js'
+import { alternateLinks, lastModified, llmsTxt, robotsTxt } from '../src/seo/crawl-files.js'
 
 function elements(node, predicate) {
   return [...(predicate(node) ? [node] : []), ...(node.childNodes || []).flatMap((child) => elements(child, predicate))]
@@ -73,6 +73,9 @@ for (const { path, locale } of paths) {
     assert.deepEqual(renderedQuestions, schemaQuestions, `${path}: rendered FAQ questions must match FAQPage schema`)
   }
   const organization = schema['@graph'].find((item) => item['@type'] === 'Organization')
+  assert.ok(organization.identifier.some((item) => item.propertyID === 'ACN'), `${path}: ACN identifier`)
+  assert.ok(organization.identifier.some((item) => item.value === '31000340602259'), `${path}: FinCEN MSB identifier`)
+  if (path === pagePath('home', locale)) assert.equal(schema['@graph'].filter((item) => item['@type'] === 'Service').length, 1, `${path}: Service schema`)
   if (organization.sameAs) assert.ok(organization.sameAs.every((url) => String(url).startsWith('https://')), `${path}: sameAs`)
   for (const node of elements(doc, (node) => ['img', 'script', 'link'].includes(node.tagName))) {
     const source = attr(node, 'src') || (['stylesheet', 'icon', 'modulepreload'].includes(attr(node, 'rel')) ? attr(node, 'href') : '')
@@ -143,6 +146,9 @@ assert.ok(!sitemap.includes('404') && !sitemap.includes('privacy-policy'))
 for (const path of publishedPaths) {
   const lastmod = lastModified(path)
   if (lastmod) assert.ok(sitemap.includes(`<loc>${siteOrigin}${path}</loc><lastmod>${lastmod}</lastmod>`), `${path}: sitemap lastmod`)
+}
+for (const path of publishedPaths) {
+  for (const link of alternateLinks(path)) assert.ok(sitemap.includes(`<xhtml:link rel="alternate" hreflang="${link.hreflang}" href="${link.href}"/>`), `${path}: sitemap hreflang ${link.hreflang}`)
 }
 const robots = await readFile('dist/robots.txt', 'utf8')
 assert.equal(robots, robotsTxt(), 'robots.txt crawler policy')
