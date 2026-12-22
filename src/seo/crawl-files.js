@@ -1,8 +1,8 @@
 // Build-time generators for robots.txt, sitemap.xml and llms.txt.
 // Shared by scripts/prerender.mjs (writes the files) and scripts/check-seo.mjs (verifies them).
 import { officialMessages } from '../i18n/messages.js'
-import { loadNews } from '../data/news.js'
-import { locales, newsDetailPath, pageContext, pagePath, siteOrigin } from './site.js'
+import { getNewsByNoticeId, loadNews } from '../data/news.js'
+import { locales, newsContentLocales, newsDetailPath, pageContext, pagePath, siteOrigin } from './site.js'
 
 // Search and AI crawlers that are named explicitly so CDN or bot-management rules
 // can be audited against this list. Every group allows the whole public site.
@@ -46,12 +46,31 @@ export function lastModified(path) {
   return ''
 }
 
+// Same alternate-language rule as the <link rel="alternate" hreflang> tags rendered in <head> (renderHead in site.js).
+export function alternateLinks(path, origin = siteOrigin) {
+  const context = pageContext(path)
+  let links
+  if (context.page === 'news-detail') {
+    const article = loadNews(context.locale).find((item) => item.slug === context.slug)
+    if (!article) return []
+    links = newsContentLocales.flatMap((hreflang) => {
+      const translated = getNewsByNoticeId(article.noticesId, hreflang)
+      return translated ? [{ hreflang, href: `${origin}${newsDetailPath(translated.slug, hreflang)}` }] : []
+    })
+  } else {
+    links = locales.map((hreflang) => ({ hreflang, href: `${origin}${pagePath(context.page, hreflang)}` }))
+  }
+  const english = links.find((link) => link.hreflang === 'en-US')
+  return [...links, { hreflang: 'x-default', href: english ? english.href : `${origin}${path}` }]
+}
+
 export function sitemapXml(paths, origin = siteOrigin) {
   const entries = paths.map((path) => {
     const lastmod = lastModified(path)
-    return `  <url><loc>${origin}${path}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`
+    const alternates = alternateLinks(path, origin).map((link) => `<xhtml:link rel="alternate" hreflang="${link.hreflang}" href="${link.href}"/>`).join('')
+    return `  <url><loc>${origin}${path}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${alternates}</url>`
   })
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`
 }
 
 const oneLine = (value) => String(value || '').replace(/\s+/g, ' ').trim()
